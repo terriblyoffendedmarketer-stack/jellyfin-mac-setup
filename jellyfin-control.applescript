@@ -223,18 +223,27 @@ end troubleshoot
 
 on checkTV()
 	set appRes to (POSIX path of (path to me)) & "Contents/Resources/"
+	set appIcon to alias (POSIX file "/Applications/Jellyfin.app/Contents/Resources/AppIcon.icns" as text)
 	repeat
-		set report to do shell script "bash " & quoted form of (appRes & "jellyfin-network-check.sh") & " 2>&1"
-		set verdict to last paragraph of report
-		set body to text 1 thru -((length of verdict) + 2) of report
+		set report to do shell script "/usr/bin/python3 -I " & quoted form of (appRes & "jellyfin-network-check.py") & " 2>&1"
+		set AppleScript's text item delimiters to "@@DETAILS@@"
+		set summaryText to text item 1 of report
+		set restText to text item 2 of report
+		set AppleScript's text item delimiters to "@@VERDICT@@ "
+		set detailsText to text item 1 of restText
+		set verdict to text item 2 of restText
+		set AppleScript's text item delimiters to ""
 		if verdict is "GREEN" then
 			set headline to "🟢  GREEN: safe to connect from the TV now."
 		else if verdict is "YELLOW" then
-			set headline to "🟡  Server is fine, but the Fire Stick didn't answer." & return & "Wake it with the remote, then Check Again."
+			set headline to "🟡  Server is fine, but no device answered." & return & "Wake the TV/stick with its remote, then Check Again."
 		else
 			set headline to "🔴  Not ready. Fix the ❌ item below first."
 		end if
-		set choice to button returned of (display dialog headline & return & return & body buttons {"Check Again", "OK"} default button "OK" with title "Jellyfin: TV Connection" with icon alias (POSIX file "/Applications/Jellyfin.app/Contents/Resources/AppIcon.icns" as text))
+		set choice to button returned of (display dialog headline & return & return & summaryText buttons {"Details", "Check Again", "OK"} default button "OK" with title "Jellyfin: TV Connection" with icon appIcon)
+		if choice is "Details" then
+			set choice to button returned of (display dialog detailsText buttons {"Check Again", "OK"} default button "OK" with title "Jellyfin: Device Details" with icon appIcon)
+		end if
 		if choice is "OK" then exit repeat
 	end repeat
 end checkTV

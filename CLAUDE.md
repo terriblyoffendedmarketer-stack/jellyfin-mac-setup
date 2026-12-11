@@ -179,11 +179,12 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 
 ### Jellyfin Control.app + "Check TV Connection" (2026-12-11)
 - Installed app: `~/Documents/Jellyfin Control.app` (menu: Check TV Connection, Show URL, Scan, Drive/Travel mode, Eject, Stop,
-  Troubleshoot). Source: repo `jellyfin-control.applescript` + `jellyfin-{drive,travel,eject,network-check}.sh` (copied into
+  Troubleshoot). Source: repo `jellyfin-control.applescript` + `jellyfin-{drive,travel,eject}.sh` + `jellyfin-network-check.py` (copied into
   the app's Contents/Resources). Rebuild: `osacompile` the .applescript over Contents/Resources/Scripts/main.scpt, then
   `codesign --force --deep --sign -` the app. The copy on the drive root is an older version.
 - **Fire Stick "Unable to connect to server":** run Check TV Connection. It pings the whole network so the Fire Stick
-  finds the Mac and shows GREEN when the Fire Stick answers (found by its MAC address `80:6d:71:ed:15:14`). Never tell the user to add http://.
+  finds the Mac. Works on any Wi-Fi. Lists every device with a name (TV announcement, router list, Bonjour; your Fire Stick by MAC
+  `80:6d:71:ed:15:14` in KNOWN), plus a Details view (IP, hardware address, name source). Never tell the user to add http://.
 
 ### Architecture
 - One Seagate drive = one Jellyfin setup
