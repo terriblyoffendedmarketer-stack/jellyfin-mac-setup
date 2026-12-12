@@ -185,6 +185,8 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - **Fire Stick "Unable to connect to server":** run Check TV Connection. It pings the whole network so the Fire Stick
   finds the Mac. Works on any Wi-Fi. Lists every device with a name (TV announcement, router list, Bonjour; your Fire Stick by MAC
   `80:6d:71:ed:15:14` in KNOWN), plus a Details view (IP, hardware address, name source). Never tell the user to add http://.
+- The check runs as the on-demand LaunchAgent `com.jellyfin.netcheck` (repo plist, installed in ~/Library/LaunchAgents),
+  because macOS Local Network privacy blocks the app's own pings. After rebuilding the app nothing else is needed.
 
 ### Architecture
 - One Seagate drive = one Jellyfin setup

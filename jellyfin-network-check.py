@@ -16,6 +16,9 @@
 #     Stick gives none of these, so it is recognised by its hardware address in KNOWN below.
 #   - Phones and laptops often use a random ("private") hardware address. Those are flagged, not matched to a vendor.
 #   - Sweeps the Mac's /24 (e.g. 192.168.1.1-254). Hotel Wi-Fi that isolates devices returns nothing; that shows YELLOW.
+#   - Runs as the launchd job com.jellyfin.netcheck (the app kickstarts it, reads ~/.jellyfin-netcheck.out): macOS
+#     Local Network privacy blocked pings started by the app itself (0 devices found), and AppleScript apps can't be
+#     added to that list. launchd runs jobs throttled, so 500 ping processes took ~90 s; one UDP packet per address does the same job in ~20 s.
 #   - Never print the address with "http://" in front. The user doesn't want it.
 import re, socket, subprocess, threading, time, urllib.request
 
@@ -109,13 +112,19 @@ def main():
     except Exception:
         server_ok = False
 
-    # 1. ping everything twice: this is what makes each device learn where the Mac is
+    # 1. reach every address twice: this is what makes each device learn where the Mac is. Sending one empty UDP
+    #    packet to each address makes the Mac ask "who has this address?" for all of them, the same as a ping
+    #    does. Done from Python, not 254 ping processes: under launchd (background, throttled) those took ~90 s.
+    u = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     for _ in range(2):
-        procs = [subprocess.Popen(["ping", "-c", "1", "-t", "1", "%s.%d" % (prefix, i)],
-                                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-                 for i in range(1, 255) if "%s.%d" % (prefix, i) != ip]
-        for p in procs:
-            p.wait()
+        for i in range(1, 255):
+            if "%s.%d" % (prefix, i) != ip:
+                try:
+                    u.sendto(b"", ("%s.%d" % (prefix, i), 9))
+                except OSError:
+                    pass
+        time.sleep(1.5)
+    u.close()
 
     # 2. who answered
     devices = {}

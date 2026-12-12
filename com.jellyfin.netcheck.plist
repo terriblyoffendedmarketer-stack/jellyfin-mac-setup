@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- com.jellyfin.netcheck — runs jellyfin-network-check.py ON DEMAND for Jellyfin Control > Check TV Connection.
+     Never runs by itself (no RunAtLoad / interval). The app starts it with `launchctl kickstart` and reads the output file.
+     Why a background job: macOS Local Network privacy blocked the app's own pings (it found 0 devices while the same
+     script from a terminal found 7), and an AppleScript app can't be added to that list. Jobs started by launchd aren't blocked.
+     Install: cp to ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.jellyfin.netcheck.plist -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key><string>com.jellyfin.netcheck</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string><string>-I</string><string>-u</string>
+        <string>/Users/apple/jellyfin-mac-setup/jellyfin-network-check.py</string>
+    </array>
+    <key>StandardOutPath</key><string>/Users/apple/.jellyfin-netcheck.out</string>
+    <key>StandardErrorPath</key><string>/Users/apple/.jellyfin-netcheck.out</string>
+</dict>
+</plist>

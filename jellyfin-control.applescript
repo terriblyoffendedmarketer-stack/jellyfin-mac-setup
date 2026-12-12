@@ -225,7 +225,9 @@ on checkTV()
 	set appRes to (POSIX path of (path to me)) & "Contents/Resources/"
 	set appIcon to alias (POSIX file "/Applications/Jellyfin.app/Contents/Resources/AppIcon.icns" as text)
 	repeat
-		set report to do shell script "/usr/bin/python3 -I " & quoted form of (appRes & "jellyfin-network-check.py") & " 2>&1"
+		-- Runs as the background job com.jellyfin.netcheck: macOS Local Network privacy blocks pings started by this app
+		-- (it found 0 devices while the same script from a terminal found 7), and launchd jobs aren't blocked.
+		set report to do shell script "OUT=$HOME/.jellyfin-netcheck.out; rm -f \"$OUT\"; launchctl kickstart -k gui/$(id -u)/com.jellyfin.netcheck >/dev/null 2>&1 || { echo 'Background check job is not installed (com.jellyfin.netcheck).'; echo '@@DETAILS@@'; echo '@@VERDICT@@ RED'; exit 0; }; for i in $(seq 1 60); do grep -q '@@VERDICT@@' \"$OUT\" 2>/dev/null && break; sleep 1; done; cat \"$OUT\" 2>/dev/null || { echo 'Check timed out.'; echo '@@DETAILS@@'; echo '@@VERDICT@@ RED'; }"
 		set AppleScript's text item delimiters to "@@DETAILS@@"
 		set summaryText to text item 1 of report
 		set restText to text item 2 of report
