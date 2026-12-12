@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-12T13:49:04Z",
+  "synced_at": "2026-12-12T13:54:15Z",
   "drive_online": true,
   "total_count": 560,
   "items": [
@@ -5549,10 +5549,9 @@
       "year": 2018,
       "type": "Movie",
       "genres": [
-        "Short",
-        "Comedy"
+        "Drama"
       ],
-      "rating": null,
+      "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Mulk (2018)/Mulk (2018).mp4",
       "jellyfin_id": "0bb733ae214b2325b678940a48f7fbd4",
       "locations": [
