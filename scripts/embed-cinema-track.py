@@ -21,11 +21,16 @@
 #     and listed in the manifest. No rm -r, no wildcards. Every deletion is logged with size.
 #   - Stops by itself if free space would drop below MIN_FREE_GB.
 #   - Crash between the two renames: recover() at start puts the new copy (or the original) back at the film's path.
-#   - The only other removal is of its own hidden *.cinema-tmp.* files (remove_own_temp checks the name).
+#   - The only other removals: its own hidden *.cinema-tmp.* files (remove_own_temp checks the name) and its own
+#     staging copies in ~/.cinema-embed-stage (in.*/out.*, Mac SSD).
 # Gotchas:
 #   - Encoder speed was the bottleneck (2026-12-13 timing on Mother, 129 min): aac 384k 5.1 took ~25 min, the
 #     copy itself 2.3 min. ac3 448k fixes it. Mixing filters (pan+acompressor) cost nothing (260x realtime).
 #   - .avi/.ts/.wmv/.mpg are skipped (AVI can't hold this track properly); they keep their sidecars.
+#   - Staging: films <= 8 GB are copied to ~/.cinema-embed-stage (Mac SSD), processed there and copied back. Reading
+#     and writing the same USB HDD at once thrashed (140 s for a 2.6 GB copy vs 23 s read + ~30 s write).
+#   - Subtitle fonts (mkv attachments) must be mapped AFTER the new track: "-map 0" with attachments + a filtered
+#     stream fails with "Invalid argument" (all 12 Katanagatari episodes; originals untouched).
 #   - mp4 stores the track name as handler_name, not title (first fake-drive test failed verify on it; original safe).
 #   - mp4 "data" streams (timecode) can break -c copy; they are dropped (-map -0:d?). Chapters are kept.
 #   - Temp names start with "." so Jellyfin ignores them; exFAT "._*" files are skipped everywhere.
@@ -40,15 +45,29 @@ LOG = os.path.join(HOLD, "embed-run.log")
 TITLE = "Cinema Dialogue"
 EXTS = (".mkv", ".mp4", ".m4v")
 SKIP_EXTS = (".avi", ".ts", ".wmv", ".mpg", ".mpeg", ".m2ts", ".webm", ".mov")
-COMP = "acompressor=threshold=0.125:ratio=2:attack=20:release=250:makeup=2:knee=6"   # tuned in the trial, see header
+# Tuned 2026-12-13 with mix-compare.py (4 films, 12 excerpts): slow, scene-level compression keeps the "bed" (music,
+# effects, LFE, surrounds) at the original's levels (bed bass 35.6->35.8%, surround 15.9->16.8%), dialogue +2.2 dB vs
+# the bed, loudness range 18.1->16.3 LU. Fast compressors (attack 5-25 ms) barely moved LRA. No make-up gain: with
+# makeup=4.5 peaks hit +12 dBFS (clipping); the limiter keeps peaks <= -1 dBFS.
+COMP = ("acompressor=threshold=0.05:ratio=4:attack=80:release=2000:makeup=1:knee=8,volume=3dB,"
+        "alimiter=limit=0.891:attack=5:release=50:level=disabled")
+TARGET_LUFS = -24.0   # pre-gain target: films arrive between ~-29 (Pulp Fiction) and ~-14 (Dunkirk) LUFS
+# Stereo gets NO middle boost: in stereo the music sits in the middle too, and +3 dB mid halved the width
+# (side share 6.2 -> 3.2% on Pulp Fiction/Django/Inception/Pather Panchali). 5.1 keeps the +3 dB centre.
 MIX = {
     "5.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=BL|BR=BR," + COMP,
     "7.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=0.707*BL+0.707*SL|BR=0.707*BR+0.707*SR," + COMP,
     "stereo": "aformat=channel_layouts=stereo," + COMP,
 }
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from loudness_estimate import estimate as estimate_lufs   # 10 x 15 s samples, ~5 s per film
 # 5.1 -> Dolby Digital (ac3): 61x realtime even with the Mac loaded vs 4x for ffmpeg's aac; native soundbar format,
 # Fire Stick passes it through. Stereo -> Apple's AAC encoder (aac_at): better than ffmpeg aac and ~4x faster.
-CODEC = {"5.1": ("ac3", "448k"), "7.1": ("ac3", "448k"), "stereo": ("aac_at", "192k")}
+# Stereo is Dolby Digital 2.0 too (224k, broadcast standard): aac_at spent 211 of 216 s on one 24-min episode
+# with the Mac loaded; ac3 encodes ~4x faster.
+CODEC = {"5.1": ("ac3", "448k"), "7.1": ("ac3", "448k"), "stereo": ("ac3", "224k")}
+STAGE = os.path.expanduser("~/.cinema-embed-stage")   # Mac SSD staging; same-disk read+write on the USB HDD thrashes
+STAGE_MAX_GB = 8.0
 
 
 def remove_own_temp(tmp):
@@ -192,7 +211,7 @@ def verify(orig_info, new_path, n_new):
         return "new track missing"
     if os.path.getsize(new_path) < int(orig_info["format"]["size"]):
         return "smaller than original"
-    tail = max(0, od - 90)
+    tail = max(0, od - 20)        # last 20 s: proves the copy is complete to the end (90 s cost minutes of HEVC decode)
     for sel in ["0:v:0"] + ["0:%d" % s["index"] for s in added]:
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(tail), "-i", new_path, "-map", sel, "-f", "null", "-"],
                            capture_output=True, text=True, timeout=600)
@@ -223,9 +242,11 @@ def process(video, args):
     tmp = os.path.join(d, "." + name + ".cinema-tmp" + os.path.splitext(name)[1])
     n_audio = len([s for s in info["streams"] if s["codec_type"] == "audio"])
     fc, cmd_maps, cmd_codec = [], [], []
+    t_l0 = time.time()
     for k, (i, s, lang) in enumerate(picks):
         lay = layout(s)
-        fc.append("[0:a:%d]%s[c%d]" % (i, MIX[lay], k))
+        gain = max(-12.0, min(12.0, TARGET_LUFS - estimate_lufs(video, i)))
+        fc.append("[0:a:%d]volume=%.1fdB,%s[c%d]" % (i, gain, MIX[lay], k))
         cmd_maps += ["-map", "[c%d]" % k]
         o = n_audio + k
         cmd_codec += ["-c:a:%d" % o, CODEC[lay][0], "-b:a:%d" % o, CODEC[lay][1],
@@ -234,16 +255,33 @@ def process(video, args):
                       "-disposition:a:%d" % o, "default" if k == 0 else "0"]
     for j in range(n_audio):
         cmd_codec += ["-disposition:a:%d" % j, "0"]
-    cmd = ["ffmpeg", "-v", "error", "-y", "-i", video, "-filter_complex", ";".join(fc),
-           "-map", "0", "-map", "-0:d?"] + cmd_maps + ["-c", "copy"] + cmd_codec + \
-          (["-movflags", "+faststart"] if name.lower().endswith((".mp4", ".m4v")) else []) + [tmp]
+    t_lvl = time.time() - t_l0
+    staged = size_gb <= STAGE_MAX_GB and shutil.disk_usage(os.path.expanduser("~")).free / 1e9 > size_gb * 2.5 + 5
+    src, out = video, tmp
+    if staged:
+        os.makedirs(STAGE, exist_ok=True)
+        src = os.path.join(STAGE, "in" + os.path.splitext(name)[1])
+        out = os.path.join(STAGE, "out" + os.path.splitext(name)[1])
+        shutil.copyfile(video, src)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc),
+           "-map", "0", "-map", "-0:d?", "-map", "-0:t?"] + cmd_maps + ["-map", "0:t?", "-c", "copy"] + cmd_codec + \
+          (["-movflags", "+faststart"] if name.lower().endswith((".mp4", ".m4v")) else []) + [out]
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True)
+    if staged:
+        if r.returncode == 0:
+            shutil.copyfile(out, tmp)          # write back to the drive under the hidden temp name
+        for f in (src, out):
+            if os.path.exists(f) and os.path.dirname(f) == STAGE:
+                os.remove(f)                   # staging copies on the Mac SSD only
+    t_write = time.time() - t0
     if r.returncode != 0:
         if os.path.exists(tmp):
             remove_own_temp(tmp)
         return "fail", "ffmpeg: " + r.stderr.strip()[-300:]
+    t1 = time.time()
     problem = verify(info, tmp, len(picks))
+    t_verify = time.time() - t1
     if problem:
         remove_own_temp(tmp)
         return "fail", "verify: " + problem
@@ -251,7 +289,7 @@ def process(video, args):
     move_to_holding([video] + sidecars_of(video), rel)
     os.rename(tmp, video)
     purge_holding(args.hold_gb)
-    return "done", "%.1f GB in %ds, %s" % (size_gb, time.time() - t0,
+    return "done", "%.1f GB in %ds (level+write %ds, verify %ds), %s" % (size_gb, time.time() - t0 + t_lvl, t_write + t_lvl, t_verify,
                                              ", ".join("%s %s" % (l, layout(s)) for _, s, l in picks))
 
 
