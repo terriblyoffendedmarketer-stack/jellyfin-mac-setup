@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-12T13:54:15Z",
+  "synced_at": "2026-12-12T13:59:25Z",
   "drive_online": true,
-  "total_count": 560,
+  "total_count": 557,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -37,21 +37,6 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Asian Movies/0.5mm (2014)/0.5mm (2014).mkv"
-      ]
-    },
-    {
-      "name": "01_five-star-hotel-vikas__IMG_2111",
-      "year": null,
-      "type": "Movie",
-      "genres": [],
-      "rating": null,
-      "path": "/Users/apple/Movies/Untitled.fcpbundle/25-11-26/Original Media/01_five-star-hotel-vikas__IMG_2111.mp4",
-      "jellyfin_id": "d1acb891a2fbc1a214852ac086efa619",
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/Movies/Untitled.fcpbundle/25-11-26/Original Media/01_five-star-hotel-vikas__IMG_2111.mp4"
       ]
     },
     {
@@ -5706,36 +5691,6 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Asian Movies/My Way (2011)/My.Way.2011.720p.BluRay.x264.AAC-[YTS.MX].mp4"
-      ]
-    },
-    {
-      "name": "N1_vikas-kiske-liye",
-      "year": null,
-      "type": "Movie",
-      "genres": [],
-      "rating": null,
-      "path": "/Users/apple/Movies/Untitled.fcpbundle/25-11-26/Original Media/N1_vikas-kiske-liye.mp4",
-      "jellyfin_id": "8e380f8f12048971153738195315c768",
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/Movies/Untitled.fcpbundle/25-11-26/Original Media/N1_vikas-kiske-liye.mp4"
-      ]
-    },
-    {
-      "name": "N3_hadse-ki-paribhasha",
-      "year": null,
-      "type": "Movie",
-      "genres": [],
-      "rating": null,
-      "path": "/Users/apple/Movies/Untitled.fcpbundle/25-11-26/Original Media/N3_hadse-ki-paribhasha.mp4",
-      "jellyfin_id": "7400011efc7094b3cb95df04936747a5",
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/Movies/Untitled.fcpbundle/25-11-26/Original Media/N3_hadse-ki-paribhasha.mp4"
       ]
     },
     {
