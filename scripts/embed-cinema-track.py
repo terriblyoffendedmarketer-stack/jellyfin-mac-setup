@@ -1,0 +1,326 @@
+#!/usr/bin/env python3
+# embed-cinema-track.py — Adds a dialogue-friendly audio track INSIDE each film/episode file (next to the original
+# audio), so the Fire Stick direct-plays it. Replaces the separate ".Normalized Stereo" sidecars, which forced Jellyfin
+# to rebuild the stream live and made subtitles drift after rewind/pause/bitrate changes (2026-12-12).
+#   - 5.1 stays 5.1 (centre +3 dB, gentle compression); 7.1 -> 5.1; stereo/mono -> stereo with the same compression.
+#   - Original video, audio, subtitles, chapters, fonts: copied untouched (-c copy). New track is set as the default.
+# Usage:
+#   python3 scripts/embed-cinema-track.py --dry-run               # list what it would do, change nothing
+#   python3 scripts/embed-cinema-track.py --limit 3               # trial on 3 items
+#   caffeinate -i python3 scripts/embed-cinema-track.py           # everything (resumable; skips done items)
+#   Options: --only movies|tv, --path <folder> (only under it), --hold-gb 50, --min-free-gb 40
+# Requires: ffmpeg/ffprobe (Homebrew), the drive at /Volumes/Backup Plus. Python stdlib only.
+#
+# SAFETY (the user lost ReLIFE/Monogatari and ~40 GB to earlier deletions; nobody watches this run):
+#   - A new copy is written next to the original as a hidden temp file, then VERIFIED (duration within 1 s, every
+#     original stream present + the new track, size >= original, the last 90 s of video and new audio decode cleanly).
+#   - Only then: original -> holding folder (rename, instant), temp -> original name. Same path, so Jellyfin keeps
+#     the item and its watch history. Old sidecars of that film also go to holding.
+#   - Holding is a rolling safety net: the newest HOLD_GB of originals are always kept. Only the oldest, verified
+#     entries are purged, by safe_delete(), which refuses anything that isn't a plain file inside the holding folder
+#     and listed in the manifest. No rm -r, no wildcards. Every deletion is logged with size.
+#   - Stops by itself if free space would drop below MIN_FREE_GB.
+#   - Crash between the two renames: recover() at start puts the new copy (or the original) back at the film's path.
+#   - The only other removal is of its own hidden *.cinema-tmp.* files (remove_own_temp checks the name).
+# Gotchas:
+#   - Encoder speed was the bottleneck (2026-12-13 timing on Mother, 129 min): aac 384k 5.1 took ~25 min, the
+#     copy itself 2.3 min. ac3 448k fixes it. Mixing filters (pan+acompressor) cost nothing (260x realtime).
+#   - .avi/.ts/.wmv/.mpg are skipped (AVI can't hold this track properly); they keep their sidecars.
+#   - mp4 stores the track name as handler_name, not title (first fake-drive test failed verify on it; original safe).
+#   - mp4 "data" streams (timecode) can break -c copy; they are dropped (-map -0:d?). Chapters are kept.
+#   - Temp names start with "." so Jellyfin ignores them; exFAT "._*" files are skipped everywhere.
+import argparse, json, os, shutil, subprocess, sys, time
+
+DRIVE = os.environ.get("EMBED_DRIVE", "/Volumes/Backup Plus")   # override ONLY for the fake-drive test
+ROOTS = {"movies": os.path.join(DRIVE, "All Movies"), "tv": os.path.join(DRIVE, "TV")}
+HOLD = os.path.join(DRIVE, ".embed-holding")
+HOLD_ORIG = os.path.join(HOLD, "originals")
+MANIFEST = os.path.join(HOLD, "manifest.jsonl")
+LOG = os.path.join(HOLD, "embed-run.log")
+TITLE = "Cinema Dialogue"
+EXTS = (".mkv", ".mp4", ".m4v")
+SKIP_EXTS = (".avi", ".ts", ".wmv", ".mpg", ".mpeg", ".m2ts", ".webm", ".mov")
+COMP = "acompressor=threshold=0.125:ratio=2:attack=20:release=250:makeup=2:knee=6"   # tuned in the trial, see header
+MIX = {
+    "5.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=BL|BR=BR," + COMP,
+    "7.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=0.707*BL+0.707*SL|BR=0.707*BR+0.707*SR," + COMP,
+    "stereo": "aformat=channel_layouts=stereo," + COMP,
+}
+# 5.1 -> Dolby Digital (ac3): 61x realtime even with the Mac loaded vs 4x for ffmpeg's aac; native soundbar format,
+# Fire Stick passes it through. Stereo -> Apple's AAC encoder (aac_at): better than ffmpeg aac and ~4x faster.
+CODEC = {"5.1": ("ac3", "448k"), "7.1": ("ac3", "448k"), "stereo": ("aac_at", "192k")}
+
+
+def remove_own_temp(tmp):
+    base = os.path.basename(tmp)
+    if not (base.startswith(".") and ".cinema-tmp." in base and os.path.isfile(tmp)):
+        raise RuntimeError("REFUSED temp delete: %s" % tmp)
+    os.remove(tmp)
+
+
+def log(msg):
+    line = "%s %s" % (time.strftime("%Y-%m-%d %H:%M:%S"), msg)
+    print(line, flush=True)
+    with open(LOG, "a") as f:
+        f.write(line + "\n")
+
+
+def probe(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_format", "-show_streams", "-of", "json", path],
+                         capture_output=True, text=True, timeout=300).stdout
+    return json.loads(out or "{}")
+
+
+def free_gb():
+    return shutil.disk_usage(DRIVE).free / 1e9
+
+
+# ---------- holding folder + the ONLY delete in this script ----------
+def manifest_entries():
+    if not os.path.exists(MANIFEST):
+        return []
+    return [json.loads(l) for l in open(MANIFEST) if l.strip()]
+
+
+def manifest_write(entries):
+    tmp = MANIFEST + ".tmp"
+    with open(tmp, "w") as f:
+        for e in entries:
+            f.write(json.dumps(e) + "\n")
+    os.replace(tmp, MANIFEST)
+
+
+def safe_delete(path, entry_files):
+    real = os.path.realpath(path)
+    hold_real = os.path.realpath(HOLD_ORIG) + os.sep
+    if not real.startswith(hold_real):
+        raise RuntimeError("REFUSED delete outside holding: %s" % path)
+    if path not in entry_files or os.path.islink(path) or not os.path.isfile(path):
+        raise RuntimeError("REFUSED delete (not a plain listed file): %s" % path)
+    size = os.path.getsize(path)
+    os.remove(path)
+    log("PURGED %.2f GB  %s" % (size / 1e9, os.path.relpath(path, HOLD_ORIG)))
+
+
+def purge_holding(hold_gb, need_gb=0.0):
+    """Delete oldest verified originals until holding <= hold_gb and free space >= need_gb."""
+    entries = manifest_entries()
+    held = sum(e["bytes"] for e in entries if not e.get("purged")) / 1e9
+    for e in entries:
+        if held <= hold_gb and free_gb() >= need_gb:
+            break
+        if e.get("purged") or not e.get("verified"):
+            continue
+        for p in e["files"]:
+            if os.path.exists(p):
+                safe_delete(p, e["files"])
+        e["purged"] = True
+        held -= e["bytes"] / 1e9
+        manifest_write(entries)
+
+
+def move_to_holding(paths, item):
+    moved = []
+    for p in paths:
+        dest = os.path.join(HOLD_ORIG, os.path.relpath(p, DRIVE))
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        if os.path.exists(dest):
+            dest += ".%d" % int(time.time())
+        os.rename(p, dest)
+        moved.append(dest)
+    entries = manifest_entries()
+    entries.append({"item": item, "files": moved, "bytes": sum(os.path.getsize(m) for m in moved),
+                    "verified": True, "purged": False, "time": time.strftime("%Y-%m-%d %H:%M:%S")})
+    manifest_write(entries)
+    return moved
+
+
+# ---------- work ----------
+def is_ours(stream):
+    t = stream.get("tags") or {}
+    return TITLE in (t.get("title"), t.get("handler_name"), t.get("name"))   # mp4 keeps it as handler_name
+
+
+def layout(stream):
+    ch = stream.get("channels", 2)
+    if ch == 6:
+        return "5.1"
+    if ch == 8:
+        return "7.1"
+    return "stereo"
+
+
+def tracks_to_process(info):
+    audio = [s for s in info.get("streams", []) if s["codec_type"] == "audio"]
+    if any(is_ours(s) for s in audio):
+        return None                                                       # already done
+    pick, langs = [], set()
+    for i, s in enumerate(audio):
+        t = (s.get("tags") or {})
+        if "comment" in (t.get("title") or "").lower():
+            continue
+        lang = t.get("language", "und")
+        if lang in langs:
+            continue
+        langs.add(lang)
+        pick.append((i, s, lang))
+        if len(pick) == 2:
+            break
+    return pick
+
+
+def sidecars_of(video):
+    d, base = os.path.dirname(video), os.path.splitext(os.path.basename(video))[0]
+    out = []
+    for f in os.listdir(d):
+        if f.startswith(base + ".") and f.endswith(".aac") and not f.startswith("._") and \
+                (".Normalized Stereo." in f or ".ldnrm Stereo." in f):
+            out.append(os.path.join(d, f))
+    return out
+
+
+def verify(orig_info, new_path, n_new):
+    new = probe(new_path)
+    od, nd = float(orig_info["format"]["duration"]), float(new.get("format", {}).get("duration", 0))
+    if abs(od - nd) > 1.0:
+        return "duration %.1f vs %.1f" % (nd, od)
+    on = len([s for s in orig_info["streams"] if s["codec_type"] != "data"])
+    if len(new["streams"]) != on + n_new:
+        return "streams %d vs expected %d" % (len(new["streams"]), on + n_new)
+    added = [s for s in new["streams"] if s["codec_type"] == "audio" and is_ours(s)]
+    if len(added) != n_new:
+        return "new track missing"
+    if os.path.getsize(new_path) < int(orig_info["format"]["size"]):
+        return "smaller than original"
+    tail = max(0, od - 90)
+    for sel in ["0:v:0"] + ["0:%d" % s["index"] for s in added]:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(tail), "-i", new_path, "-map", sel, "-f", "null", "-"],
+                           capture_output=True, text=True, timeout=600)
+        if r.returncode != 0 or "rror" in r.stderr:
+            return "tail decode failed on %s: %s" % (sel, r.stderr.strip()[:200])
+    return None
+
+
+def process(video, args):
+    info = probe(video)
+    if not info.get("streams"):
+        return "skip", "unreadable"
+    picks = tracks_to_process(info)
+    if picks is None:
+        return "skip", "already has %s" % TITLE
+    if not picks:
+        return "skip", "no audio"
+    size_gb = int(info["format"]["size"]) / 1e9
+    need = args.min_free_gb + size_gb * 1.2
+    if free_gb() < need:
+        purge_holding(args.hold_gb, need)
+        if free_gb() < need:
+            return "stop", "free %.0f GB < needed %.0f GB" % (free_gb(), need)
+    if args.dry_run:
+        return "dry", ", ".join("%s %s->%s" % (l, s.get("channels"), layout(s)) for _, s, l in picks)
+
+    d, name = os.path.dirname(video), os.path.basename(video)
+    tmp = os.path.join(d, "." + name + ".cinema-tmp" + os.path.splitext(name)[1])
+    n_audio = len([s for s in info["streams"] if s["codec_type"] == "audio"])
+    fc, cmd_maps, cmd_codec = [], [], []
+    for k, (i, s, lang) in enumerate(picks):
+        lay = layout(s)
+        fc.append("[0:a:%d]%s[c%d]" % (i, MIX[lay], k))
+        cmd_maps += ["-map", "[c%d]" % k]
+        o = n_audio + k
+        cmd_codec += ["-c:a:%d" % o, CODEC[lay][0], "-b:a:%d" % o, CODEC[lay][1],
+                      "-metadata:s:a:%d" % o, "title=" + TITLE, "-metadata:s:a:%d" % o, "handler_name=" + TITLE,
+                      "-metadata:s:a:%d" % o, "language=" + lang,
+                      "-disposition:a:%d" % o, "default" if k == 0 else "0"]
+    for j in range(n_audio):
+        cmd_codec += ["-disposition:a:%d" % j, "0"]
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", video, "-filter_complex", ";".join(fc),
+           "-map", "0", "-map", "-0:d?"] + cmd_maps + ["-c", "copy"] + cmd_codec + \
+          (["-movflags", "+faststart"] if name.lower().endswith((".mp4", ".m4v")) else []) + [tmp]
+    t0 = time.time()
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        if os.path.exists(tmp):
+            remove_own_temp(tmp)
+        return "fail", "ffmpeg: " + r.stderr.strip()[-300:]
+    problem = verify(info, tmp, len(picks))
+    if problem:
+        remove_own_temp(tmp)
+        return "fail", "verify: " + problem
+    rel = os.path.relpath(video, DRIVE)
+    move_to_holding([video] + sidecars_of(video), rel)
+    os.rename(tmp, video)
+    purge_holding(args.hold_gb)
+    return "done", "%.1f GB in %ds, %s" % (size_gb, time.time() - t0,
+                                             ", ".join("%s %s" % (l, layout(s)) for _, s, l in picks))
+
+
+def recover():
+    """A crash between the two renames leaves the film's path empty. Put the new copy (or the original) back."""
+    for e in manifest_entries():
+        video = os.path.join(DRIVE, e["item"])
+        if os.path.exists(video) or e.get("purged"):
+            continue
+        d, name = os.path.dirname(video), os.path.basename(video)
+        tmp = os.path.join(d, "." + name + ".cinema-tmp" + os.path.splitext(name)[1])
+        if os.path.exists(tmp):
+            os.rename(tmp, video)
+            log("RECOVERED (new copy put in place) %s" % e["item"])
+        elif e["files"] and os.path.exists(e["files"][0]):
+            os.rename(e["files"][0], video)
+            log("RECOVERED (original put back) %s" % e["item"])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--only", choices=["movies", "tv"])
+    ap.add_argument("--path")
+    ap.add_argument("--hold-gb", type=float, default=50)
+    ap.add_argument("--min-free-gb", type=float, default=40)
+    args = ap.parse_args()
+    if not os.path.isdir(ROOTS["movies"]):
+        sys.exit("drive not mounted")
+    os.makedirs(HOLD_ORIG, exist_ok=True)
+    recover()
+    roots = [ROOTS[args.only]] if args.only else [ROOTS["movies"], ROOTS["tv"]]
+    if args.path:
+        roots = [args.path]
+    todo, skipped_ext = [], []
+    for root in roots:
+        for dp, dn, fn in os.walk(root):
+            dn[:] = sorted(d for d in dn if not d.startswith(".") and d.lower() not in ("extras", "featurettes"))
+            for f in sorted(fn):
+                low = f.lower()
+                if f.startswith(".") or "sample" in low or "trailer" in low or ".partial." in low:
+                    continue
+                if low.endswith(EXTS):
+                    todo.append(os.path.join(dp, f))
+                elif low.endswith(SKIP_EXTS):
+                    skipped_ext.append(os.path.join(dp, f))
+    log("=== run start: %d candidates, %d skipped by type, free %.0f GB%s" %
+        (len(todo), len(skipped_ext), free_gb(), " (DRY RUN)" if args.dry_run else ""))
+    counts, n = {}, 0
+    for v in todo:
+        try:
+            st, msg = process(v, args)
+        except Exception as e:                       # never let one file stop the night
+            st, msg = "fail", "exception: %s" % e
+            if "REFUSED" in str(e):
+                log("SAFETY STOP: " + str(e))
+                break
+        counts[st] = counts.get(st, 0) + 1
+        if st != "skip" or args.dry_run:
+            log("%-4s %s | %s" % (st.upper(), os.path.relpath(v, DRIVE), msg))
+        if st == "stop":
+            break
+        if st in ("done", "dry"):
+            n += 1
+            if args.limit and n >= args.limit:
+                break
+    log("=== run end: %s, free %.0f GB" % (counts, free_gb()))
+
+
+if __name__ == "__main__":
+    main()
