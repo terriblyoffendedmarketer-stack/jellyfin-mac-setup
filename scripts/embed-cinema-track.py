@@ -29,6 +29,7 @@
 #   - .avi/.ts/.wmv/.mpg are skipped (AVI can't hold this track properly); they keep their sidecars.
 #   - Staging: films <= 8 GB are copied to ~/.cinema-embed-stage (Mac SSD), processed there and copied back. Reading
 #     and writing the same USB HDD at once thrashed (140 s for a 2.6 GB copy vs 23 s read + ~30 s write).
+#   - Only one copy may run (even --dry-run): recover() in a second copy could act on the first copy's item.
 #   - Subtitle fonts (mkv attachments) must be mapped AFTER the new track: "-map 0" with attachments + a filtered
 #     stream fails with "Invalid argument" (all 12 Katanagatari episodes; originals untouched).
 #   - mp4 stores the track name as handler_name, not title (first fake-drive test failed verify on it; original safe).
@@ -309,6 +310,12 @@ def recover():
             log("RECOVERED (original put back) %s" % e["item"])
 
 
+def another_instance_running():
+    """Two copies at once could 'recover' an item the other is between renames on. Refuse to start a second."""
+    r = subprocess.run(["pgrep", "-f", "embed-cinema-track.py"], capture_output=True, text=True).stdout.split()
+    return [p for p in r if int(p) not in (os.getpid(), os.getppid())]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -318,6 +325,8 @@ def main():
     ap.add_argument("--hold-gb", type=float, default=50)
     ap.add_argument("--min-free-gb", type=float, default=40)
     args = ap.parse_args()
+    if another_instance_running():
+        sys.exit("another embed-cinema-track.py is running; not starting a second (dry runs included)")
     if not os.path.isdir(ROOTS["movies"]):
         sys.exit("drive not mounted")
     os.makedirs(HOLD_ORIG, exist_ok=True)
