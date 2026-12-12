@@ -9,8 +9,7 @@
 # - pkill alone doesn't always kill Jellyfin cleanly; must kill -9 the binary
 # - ffprobe/ffmpeg child processes linger after Jellyfin exits — must kill those too
 # - The caffeinate and watchdog processes also hold references
-# - Must switch to travel mode (remove symlinks, restore local data) before ejecting,
-#   otherwise Jellyfin can't start again without the drive
+# - Must switch to travel mode before ejecting (jellyfin-mode travel), otherwise Jellyfin can't start without the drive
 # - fuser -c is the reliable way to check if any process still holds the mount
 
 JF="$HOME/Library/Application Support/jellyfin"
@@ -42,43 +41,10 @@ pkill -f "jellyfin-watchdog" 2>/dev/null
 osascript -e 'tell application "Jellyfin Server" to quit' 2>/dev/null
 sleep 2
 
-# Switch to travel mode if in drive mode (symlinks point to drive)
-if [ -L "$JF/data" ]; then
-    echo "Switching to travel mode..."
-    rm "$JF/data" 2>/dev/null
-    rm "$JF/config" 2>/dev/null
-
-    if [ -d "$JF/data.travel" ]; then
-        mv "$JF/data.travel" "$JF/data"
-    else
-        echo "WARN: No travel data backup — Jellyfin may need reconfiguration"
-    fi
-
-    if [ -d "$JF/config.travel" ]; then
-        mv "$JF/config.travel" "$JF/config"
-    else
-        echo "WARN: No travel config backup"
-    fi
-
-    # Disable plugins that need the drive
-    mkdir -p "$JF/plugins-disabled"
-    for plugin in "Collection Sections" "File Transformation" "Home Screen Sections" "Plugin Pages"; do
-        for p in "$JF/plugins/${plugin}"_*/; do
-            [ -d "$p" ] && mv "$p" "$JF/plugins-disabled/"
-        done
-    done
-
-    # Remove Movies library (only used with drive)
-    rm -rf "$JF/root/default/Movies"
-
-    # Remove plugin configs
-    rm -rf "$JF/plugins/configurations/Jellyfin.Plugin.HomeScreenSections"* 2>/dev/null
-    rm -rf "$JF/plugins/configurations/Jellyfin.Plugin.PluginPages"* 2>/dev/null
-    rm -rf "$JF/plugins/configurations/Jellyfin.Plugin.CollectionSections"* 2>/dev/null
-    rm -rf "$JF/plugins/configurations/Jellyfin.Plugin.FileTransformation"* 2>/dev/null
-
-    rm -rf "$JF/cache/"* 2>/dev/null
-fi
+# Switch to travel mode with the one switcher (all four links together). The old block here deleted
+# root/default/Movies and moved plugins aside; that is never needed now and could remove the drive's library list.
+echo "Switching to travel mode..."
+bash "$HOME/jellyfin-mac-setup/jellyfin-mode" travel 2>&1 | tail -2
 
 # Check if anything still holds the drive
 PIDS=$(fuser -c "$DRIVE" 2>/dev/null)
