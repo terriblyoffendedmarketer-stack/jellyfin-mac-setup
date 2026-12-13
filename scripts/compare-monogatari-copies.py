@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# compare-monogatari-copies.py — Byte-for-byte check that every episode in the old renamed copy
+# compare-monogatari-copies.py — Byte-for-byte check that every episode in the old renamed copy (moved aside to
 # "TV/.Monogatari old copy - remove after check") has an identical twin in the kept "TV/Monogatari Series".
 # Pairs are matched by file size (all sizes are unique), then compared in full with cmp.
 # Usage: python3 scripts/compare-monogatari-copies.py  -> prints a summary; exit 0 only if all identical.
