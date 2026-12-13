@@ -148,7 +148,7 @@ on stopServer()
 	
 	if confirmStop is "Stop" then
 		try
-			do shell script "TOKEN=$(curl -s --max-time 5 -X POST http://localhost:8096/Users/AuthenticateByName -H 'Content-Type: application/json' -H 'X-Emby-Authorization: MediaBrowser Client=\"Control\", Device=\"Mac\", DeviceId=\"ctrl1\", Version=\"1.0\"' -d '{\"Username\": \"pjdruck\", \"Pw\": \"8544\"}' | python3 -c \"import sys,json; print(json.load(sys.stdin)['AccessToken'])\") && curl -s --max-time 5 -X POST 'http://localhost:8096/System/Shutdown' -H \"X-Emby-Token: $TOKEN\" 2>/dev/null; sleep 3; pkill -f 'Jellyfin Server' 2>/dev/null; pkill -f 'jellyfin-watchdog' 2>/dev/null; pkill -f caffeinate 2>/dev/null; osascript -e 'tell application \"Jellyfin\" to quit' 2>/dev/null"
+			do shell script "TOKEN=$(curl -s --max-time 5 -X POST http://localhost:8096/Users/AuthenticateByName -H 'Content-Type: application/json' -H 'X-Emby-Authorization: MediaBrowser Client=\"Control\", Device=\"Mac\", DeviceId=\"ctrl1\", Version=\"1.0\"' -d '{\"Username\": \"pjdruck\", \"Pw\": \"8544\"}' | python3 -c \"import sys,json; print(json.load(sys.stdin)['AccessToken'])\") && curl -s --max-time 5 -X POST 'http://localhost:8096/System/Shutdown' -H \"X-Emby-Token: $TOKEN\" 2>/dev/null; sleep 3; pkill -f 'Jellyfin Server' 2>/dev/null; pkill -f 'jellyfin-watchdog' 2>/dev/null; pkill -f 'caffeinate -s -m -i -w' 2>/dev/null; osascript -e 'tell application \"Jellyfin\" to quit' 2>/dev/null"
 		end try
 		
 		display dialog "Jellyfin stopped. Your Mac will sleep normally now." buttons {"OK"} default button "OK" with title "Jellyfin" with icon alias (POSIX file "/Applications/Jellyfin.app/Contents/Resources/AppIcon.icns" as text)

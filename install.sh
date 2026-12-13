@@ -22,7 +22,8 @@ fi
 echo "Installing scripts..."
 cp "$SCRIPT_DIR/jellyfin-start" ~/jellyfin-start
 cp "$SCRIPT_DIR/jellyfin-caffeinate.sh" ~/jellyfin-caffeinate.sh
-chmod +x ~/jellyfin-start ~/jellyfin-caffeinate.sh
+cp "$SCRIPT_DIR/jellyfin-watchdog.sh" ~/jellyfin-watchdog.sh
+chmod +x ~/jellyfin-start ~/jellyfin-caffeinate.sh ~/jellyfin-watchdog.sh
 
 # 3. Install LaunchAgent for persistent caffeinate
 echo "Installing LaunchAgent..."

@@ -48,3 +48,5 @@ embed: ps-based one-copy guard blocked laptop/test runs while the drive run went
 embed: laptop-made films moved to the drive would be redone | version only lived in the drive manifest | write cinema_dialogue_mix=N into the file (mp4 needs -movflags use_metadata_tags)
 embed: rescanning 560 films meant opening each one | no memory of done items | done-index.json (path -> size, mix): done items skipped by name
 jellyfin: off for 5 h after the Mac woke from hibernate | watchdog shut it down when the drive blinked off and never restarted it | restarted with Jellyfin Launcher; watchdog fix pending
+jellyfin: Control app 'Stop Server' ran pkill -f caffeinate | killed every keep-awake process, incl. long jobs' | narrowed to 'caffeinate -s -m -i -w' (Jellyfin's own)
+jellyfin: two watchdogs with the same process name; old one (in jellyfin-caffeinate.sh) shut Jellyfin down on a wake-up drive blink | whichever started first won | one shared jellyfin-watchdog.sh, waits ~40 s, switches modes instead of stopping, restarts after blink/wake

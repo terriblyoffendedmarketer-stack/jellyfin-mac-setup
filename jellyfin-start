@@ -66,25 +66,6 @@ scan_and_sync() {
 }
 scan_and_sync &
 
-# 3. watchdog: follow the drive. Unplugged in drive mode -> travel; plugged in during travel mode -> drive.
-(
-    exec -a "jellyfin-watchdog" bash -c '
-    DRIVE="'"$DRIVE"'"; MODE="'"$MODE"'"; LOG="'"$LOG"'"; LAUNCHER="'"$0"'"
-    log() { echo "$(date "+%H:%M:%S") [watchdog] $1" >> "$LOG"; }
-    sleep 30
-    while true; do
-        sleep 60
-        pgrep -f "Jellyfin Server" > /dev/null 2>&1 || { log "Jellyfin stopped — watchdog exiting"; break; }
-        mode=$(bash "$MODE" status | sed -n "s/^mode: \([a-z]*\).*/\1/p")
-        if [ "$mode" = drive ] && [ ! -d "$DRIVE/All Movies" ]; then
-            log "Drive disconnected — switching to travel mode"
-            osascript -e "display notification \"Drive unplugged — switched to travel mode (laptop films)\" with title \"Jellyfin\"" 2>/dev/null
-            bash "$MODE" travel --start >> "$LOG" 2>&1; exec "$LAUNCHER"
-        elif [ "$mode" = travel ] && [ -d "$DRIVE/All Movies" ]; then
-            log "Drive connected — switching to drive mode"
-            osascript -e "display notification \"Drive plugged in — switched to drive mode\" with title \"Jellyfin\"" 2>/dev/null
-            bash "$MODE" drive --start >> "$LOG" 2>&1; exec "$LAUNCHER"
-        fi
-    done
-    '
-) &
+# 3. watchdog (one shared script; also started by the keep-awake agent if missing): follows the drive and restarts
+#    Jellyfin if it died because the drive blinked. See jellyfin-watchdog.sh.
+nohup bash "$HOME/jellyfin-watchdog.sh" >/dev/null 2>&1 &

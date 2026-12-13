@@ -155,7 +155,10 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - Why: libraries used to be ONE local folder shared by both modes; travel mode pointed at a missing drive and the drive
   libraries got removed/re-added → full re-import of ~520 films (the slow "recreating"). Now neither mode's libraries change.
 - `~/jellyfin-start` (login launcher; source = repo `jellyfin-start`) runs `jellyfin-mode auto`, scans (incremental), syncs
-  the film list; its watchdog switches modes when the drive is plugged in / unplugged (notification + restart).
+  the film list. ONE watchdog, `jellyfin-watchdog.sh` (installed at ~/; started by the launcher and by the keep-awake
+  agent `jellyfin-caffeinate.sh` if missing): drive gone ~40 s -> travel mode; back -> drive mode; Jellyfin died after a
+  drive blink or a wake from sleep -> restarted in the right mode. Control app Stop/Eject kill it, so those stay stopped.
+  (2026-12-13: the agent's old inline watchdog shut Jellyfin down on a wake-up blink; it stayed off 5 h.)
 - **Won't open with drive unplugged? (fixed 2026-10-19)** run `bash ~/jellyfin-mac-setup/jellyfin-mode auto --start`. Cause: cache was
   never swapped (stayed -> drive) and opening Jellyfin.app directly skips the mode switch. cache is now part of the swap.
 - Travel instance setup wizard was never completed (no account) → completed with pjdruck/8544 (2026-10-15).
