@@ -6,14 +6,25 @@
 # Requires: ffmpeg/ffprobe.
 #
 # Gotchas:
+#   - Some mkv files carry no duration (ffprobe says N/A); duration() then times the audio track (stream copy).
 #   - Samples skip the first/last 8% (logos, credits). Median of per-sample integrated loudness, gated at -50 LUFS,
 #     so a silent sample can't drag it down.
 import re, subprocess, sys
 
 
 def duration(f):
-    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f],
-                                capture_output=True, text=True).stdout.strip())
+    """Header duration; files without one (e.g. Bilibili 'XCoder' mkv: duration N/A) are timed by reading the first
+    audio track's packets to the end (stream copy, a few seconds)."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f],
+                         capture_output=True, text=True, errors="replace").stdout.strip()
+    try:
+        return float(out)
+    except ValueError:
+        pass
+    prog = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-map", "0:a:0", "-c", "copy", "-f", "null", "-",
+                           "-progress", "pipe:1"], capture_output=True, text=True, errors="replace").stdout
+    m = re.findall(r"out_time_us=(\d+)", prog)
+    return int(m[-1]) / 1e6 if m else 0.0
 
 
 def estimate(f, a=0, n=10, length=15):
@@ -22,7 +33,7 @@ def estimate(f, a=0, n=10, length=15):
     for k in range(n):
         t = d * (0.08 + 0.84 * k / (n - 1))
         err = subprocess.run(["ffmpeg", "-nostats", "-v", "info", "-ss", "%.1f" % t, "-i", f, "-map", "0:a:%d" % a,
-                              "-t", str(length), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+                              "-t", str(length), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, errors="replace").stderr
         m = re.findall(r"I:\s*(-?[\d.]+) LUFS", err)
         if m and float(m[-1]) > -50:
             vals.append(float(m[-1]))

@@ -24,6 +24,9 @@
 #   - The only other removals: its own hidden *.cinema-tmp.* files (remove_own_temp checks the name) and its own
 #     staging copies in ~/.cinema-embed-stage (in.*/out.*, Mac SSD).
 # Gotchas:
+#   - Staging names carry the PID (in.<pid>.mkv): a fake-drive test once shared in.mkv with the real run and the
+#     two swapped files (verify rejected the mix-up). Data/chapter tracks and cover pictures come and go with the
+#     muxer, so verify compares stream counts per kind without them. Bilibili mkv may have no duration: timed instead.
 #   - Encoder speed was the bottleneck (2026-12-13 timing on Mother, 129 min): aac 384k 5.1 took ~25 min, the
 #     copy itself 2.3 min. ac3 448k fixes it. Mixing filters (pan+acompressor) cost nothing (260x realtime).
 #   - .avi/.ts/.wmv/.mpg are skipped (AVI can't hold this track properly); they keep their sidecars.
@@ -82,7 +85,7 @@ MIX = {
               ",stereotools=mode=ms>lr," + COMP,
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from loudness_estimate import estimate as estimate_lufs   # 10 x 15 s samples, ~5 s per film
+from loudness_estimate import estimate as estimate_lufs, duration as duration_of   # 10 x 15 s samples, ~5 s per film
 # 5.1 -> Dolby Digital (ac3): 61x realtime even with the Mac loaded vs 4x for ffmpeg's aac; native soundbar format,
 # Fire Stick passes it through. Stereo -> Apple's AAC encoder (aac_at): better than ffmpeg aac and ~4x faster.
 # Stereo is Dolby Digital 2.0 too (224k, broadcast standard): aac_at spent 211 of 216 s on one 24-min episode
@@ -108,8 +111,15 @@ def log(msg):
 
 def probe(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_format", "-show_streams", "-of", "json", path],
-                         capture_output=True, text=True, timeout=300).stdout
-    return json.loads(out or "{}")
+                         capture_output=True, text=True, errors="replace", timeout=300).stdout
+    info = json.loads(out or "{}")
+    fmt = info.get("format")
+    if fmt is not None:
+        try:
+            float(fmt.get("duration", "N/A"))
+        except ValueError:                       # header has no duration (Bilibili XCoder mkv): time it instead
+            fmt["duration"] = str(duration_of(path))
+    return info
 
 
 def free_gb():
@@ -259,9 +269,17 @@ def verify(orig_info, new_path, n_new, n_removed=0):
     od, nd = float(orig_info["format"]["duration"]), float(new.get("format", {}).get("duration", 0))
     if abs(od - nd) > 1.0:
         return "duration %.1f vs %.1f" % (nd, od)
-    on = len([s for s in orig_info["streams"] if s["codec_type"] != "data"])
-    if len(new["streams"]) != on + n_new - n_removed:
-        return "streams %d vs expected %d" % (len(new["streams"]), on + n_new - n_removed)
+    def kinds(streams):                          # compare per kind: data tracks (chapters, mp4 text) and cover
+        c = {}                                   # pictures come and go with the muxer, so they are not counted
+        for s in streams:
+            if s["codec_type"] == "data" or s.get("disposition", {}).get("attached_pic"):
+                continue
+            c[s["codec_type"]] = c.get(s["codec_type"], 0) + 1
+        return c
+    want, got = kinds(orig_info["streams"]), kinds(new["streams"])
+    want["audio"] = want.get("audio", 0) + n_new - n_removed
+    if want != got:
+        return "streams %s vs expected %s" % (got, want)
     added = [s for s in new["streams"] if s["codec_type"] == "audio" and is_ours(s)]
     if len(added) != n_new:
         return "new track missing"
@@ -270,7 +288,7 @@ def verify(orig_info, new_path, n_new, n_removed=0):
     tail = max(0, od - 20)        # last 20 s: proves the copy is complete to the end (90 s cost minutes of HEVC decode)
     for sel in ["0:v:0"] + ["0:%d" % s["index"] for s in added]:
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(tail), "-i", new_path, "-map", sel, "-f", "null", "-"],
-                           capture_output=True, text=True, timeout=600)
+                           capture_output=True, text=True, errors="replace", timeout=600)
         if r.returncode != 0 or "rror" in r.stderr:
             return "tail decode failed on %s: %s" % (sel, r.stderr.strip()[:200])
     return None
@@ -320,15 +338,15 @@ def process(video, args, info=None):
     src, out = video, tmp
     if staged:
         os.makedirs(STAGE, exist_ok=True)
-        src = os.path.join(STAGE, "in" + os.path.splitext(name)[1])
-        out = os.path.join(STAGE, "out" + os.path.splitext(name)[1])
+        src = os.path.join(STAGE, "in.%d%s" % (os.getpid(), os.path.splitext(name)[1]))     # per-run names: a test
+        out = os.path.join(STAGE, "out.%d%s" % (os.getpid(), os.path.splitext(name)[1]))   # run once swapped files
         shutil.copyfile(video, src)
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc),
            "-map", "0", "-map", "-0:d?", "-map", "-0:t?"] + sum([["-map", "-0:a:%d" % j] for j in old_ours], []) + cmd_maps + ["-map", "0:t?", "-c", "copy"] + cmd_codec + \
           ["-metadata", "cinema_dialogue_mix=%d" % MIX_VERSION] + \
           (["-movflags", "+faststart+use_metadata_tags"] if name.lower().endswith((".mp4", ".m4v")) else []) + [out]
     t0 = time.time()
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    r = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
     if staged:
         if r.returncode == 0:
             shutil.copyfile(out, tmp)          # write back to the drive under the hidden temp name
@@ -378,7 +396,7 @@ def another_instance_running():
     try:
         pid = int(open(LOCK).read().strip())
         os.kill(pid, 0)                                  # raises if that process is gone
-        cmd = subprocess.run(["ps", "-o", "args=", "-p", str(pid)], capture_output=True, text=True).stdout
+        cmd = subprocess.run(["ps", "-o", "args=", "-p", str(pid)], capture_output=True, text=True, errors="replace").stdout
         return "embed-cinema-track.py" in cmd and pid != os.getpid()
     except (OSError, ValueError):
         return False                                     # no lock, or a stale one from a crash
