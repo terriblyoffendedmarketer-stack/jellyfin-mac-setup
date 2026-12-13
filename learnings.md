@@ -42,3 +42,4 @@ mix: films arrive at -29 (Pulp Fiction) to -14 LUFS (Dunkirk), so a fixed thresh
 embed: all Katanagatari episodes failed "Invalid argument" in the mkv muxer | font attachments mapped before a filtered stream | map attachments last (-map -0:t? ... -map 0:t?)
 embed: mp4 drops the "title" tag | mp4 stores the track name as handler_name | set and check both
 embed: aac_at 211 s per 24-min episode under load, same-disk read+write slow | encoder + USB HDD thrash | stereo -> ac3 224k, stage files <=8 GB on Mac SSD: 87 s per episode
+power cut stops runs: battery hit 1% at 03:47 and the Mac hibernated (caffeinate cannot stop that) | not plugged in | keep the charger in for long runs; script resumes safely
