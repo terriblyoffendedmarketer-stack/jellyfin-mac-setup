@@ -7,7 +7,7 @@
 # Each mode keeps its own libraries permanently, so switching never removes/re-adds a library and drive mode only scans
 # new or changed films (incremental, ~1 min) instead of rebuilding all ~520.
 #
-# Usage: jellyfin-mode [auto|drive|travel|status]   (auto = drive if plugged in, else travel; default: auto)
+# Usage: jellyfin-mode [auto|drive|travel|status] [--start|--restart]   (auto = drive if plugged in, else travel; default: auto)
 #   Stops Jellyfin if the mode changes, swaps the symlinks, starts Jellyfin again (if it was running or --start).
 # Requires: Jellyfin.app; the drive mounted at /Volumes/Backup Plus for drive mode.
 #
@@ -40,7 +40,8 @@ current() {
         *) echo unknown ;;
     esac
 }
-running() { pgrep -f "Jellyfin Server" >/dev/null 2>&1; }
+# the tray app ("Jellyfin Server") starts the real server (MacOS/jellyfin --webdir ...); either one counts
+running() { pgrep -f "Jellyfin Server|Contents/MacOS/jellyfin --" >/dev/null 2>&1; }
 
 stop_jf() {
     running || return 0
@@ -53,8 +54,8 @@ stop_jf() {
     [ -n "$tok" ] && curl -s -m 5 -X POST http://localhost:8096/System/Shutdown -H "X-Emby-Token: $tok" >/dev/null 2>&1
     osascript -e 'tell application "Jellyfin" to quit' 2>/dev/null
     for _ in $(seq 1 30); do running || break; sleep 1; done
-    if running; then log "Jellyfin still busy after 30 s — forcing it closed"; pkill -f "Jellyfin Server"; sleep 3; fi
-    running && pkill -9 -f "Jellyfin Server"
+    if running; then log "Jellyfin still busy after 30 s — forcing it closed"; pkill -f "Jellyfin Server|Contents/MacOS/jellyfin --"; sleep 3; fi
+    running && pkill -9 -f "Jellyfin Server|Contents/MacOS/jellyfin --"
     for _ in $(seq 1 10); do running || break; sleep 1; done
 }
 
@@ -77,11 +78,13 @@ mkdir -p "$JF/cache.travel"
 
 want="${1:-auto}"; start=false
 [ "${2:-}" = "--start" ] && start=true
+restart=false
+[ "${2:-}" = "--restart" ] && { start=true; restart=true; }   # stop + start even if the mode is already right
 case "$want" in
     status) echo "mode: $(current) | data -> $(target_of data) | root -> $(target_of root) | cache -> $(target_of cache) | running: $(running && echo yes || echo no)"; exit 0 ;;
     auto) [ -d "$DRIVE/All Movies" ] && want=drive || want=travel ;;
     drive|travel) ;;
-    *) echo "usage: jellyfin-mode [auto|drive|travel|status] [--start]"; exit 1 ;;
+    *) echo "usage: jellyfin-mode [auto|drive|travel|status] [--start|--restart]"; exit 1 ;;
 esac
 if [ "$want" = drive ] && [ ! -d "$DRIVE/.jellyfin-data" ]; then
     log "drive mode requested but drive not mounted — staying in travel"; want=travel
@@ -91,6 +94,7 @@ was_running=false; running && was_running=true
 if [ "$(current)" = "$want" ] && [ "$(target_of root)" = "$( [ "$want" = drive ] && echo "$DRIVE/.jellyfin-root" || echo "$JF/root.travel")" ] \
    && [ "$(target_of cache)" = "$( [ "$want" = drive ] && echo "$DRIVE/.jellyfin-cache" || echo "$JF/cache.travel")" ]; then
     log "already in $want mode"
+    $restart && stop_jf
 else
     stop_jf
     if [ "$want" = drive ]; then

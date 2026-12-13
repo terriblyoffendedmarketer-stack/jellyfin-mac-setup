@@ -272,7 +272,8 @@ def verify(orig_info, new_path, n_new, n_removed=0):
     def kinds(streams):                          # compare per kind: data tracks (chapters, mp4 text) and cover
         c = {}                                   # pictures come and go with the muxer, so they are not counted
         for s in streams:
-            if s["codec_type"] == "data" or s.get("disposition", {}).get("attached_pic"):
+            if s["codec_type"] == "data" or s.get("disposition", {}).get("attached_pic") or \
+                    s.get("codec_name") in ("mjpeg", "png", "bmp", "gif"):   # mkv cover.jpg loses its cover flag
                 continue
             c[s["codec_type"]] = c.get(s["codec_type"], 0) + 1
         return c
