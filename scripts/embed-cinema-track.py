@@ -29,6 +29,8 @@
 #   - .avi/.ts/.wmv/.mpg are skipped (AVI can't hold this track properly); they keep their sidecars.
 #   - Staging: films <= 8 GB are copied to ~/.cinema-embed-stage (Mac SSD), processed there and copied back. Reading
 #     and writing the same USB HDD at once thrashed (140 s for a 2.6 GB copy vs 23 s read + ~30 s write).
+#   - Redo: a file whose Cinema Dialogue track is from an older MIX_VERSION (manifest "mix" field) is rebuilt from
+#     its untouched original track; the old track is dropped. Bump MIX_VERSION to redo everything.
 #   - Only one copy may run (even --dry-run): recover() in a second copy could act on the first copy's item.
 #   - Subtitle fonts (mkv attachments) must be mapped AFTER the new track: "-map 0" with attachments + a filtered
 #     stream fails with "Invalid argument" (all 12 Katanagatari episodes; originals untouched).
@@ -50,15 +52,22 @@ SKIP_EXTS = (".avi", ".ts", ".wmv", ".mpg", ".mpeg", ".m2ts", ".webm", ".mov")
 # effects, LFE, surrounds) at the original's levels (bed bass 35.6->35.8%, surround 15.9->16.8%), dialogue +2.2 dB vs
 # the bed, loudness range 18.1->16.3 LU. Fast compressors (attack 5-25 ms) barely moved LRA. No make-up gain: with
 # makeup=4.5 peaks hit +12 dBFS (clipping); the limiter keeps peaks <= -1 dBFS.
-COMP = ("acompressor=threshold=0.05:ratio=4:attack=80:release=2000:makeup=1:knee=8,volume=3dB,"
+# MIX VERSION 2 ("version 4" in the listening tests, chosen by the user 2026-12-13 over Original / New mix (v1) /
+# Gentler / +impact): gentle compression (ratio 2) + voice clarity (+4 dB around 3 kHz on the dialogue part only:
+# the middle of a stereo mix, the centre channel of 5.1), dialogue 2 dB lower than plain Gentler.
+# v1 (ratio 4, threshold 0.05) lifted background chatter too much ("stabby"); slower attack (300 ms) was inaudible.
+MIX_VERSION = 2
+COMP = ("acompressor=threshold=0.07:ratio=2:attack=80:release=2000:makeup=1:knee=8,volume=3dB,"
         "alimiter=limit=0.891:attack=5:release=50:level=disabled")
-TARGET_LUFS = -24.0   # pre-gain target: films arrive between ~-29 (Pulp Fiction) and ~-14 (Dunkirk) LUFS
+CLARITY = "equalizer=f=3000:t=o:w=1.5:g=4:c=%s"
+TARGET_LUFS = -26.0   # pre-gain target (v1 used -24): films arrive between ~-29 (Pulp Fiction) and ~-14 (Dunkirk)
 # Stereo gets NO middle boost: in stereo the music sits in the middle too, and +3 dB mid halved the width
 # (side share 6.2 -> 3.2% on Pulp Fiction/Django/Inception/Pather Panchali). 5.1 keeps the +3 dB centre.
 MIX = {
-    "5.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=BL|BR=BR," + COMP,
-    "7.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=0.707*BL+0.707*SL|BR=0.707*BR+0.707*SR," + COMP,
-    "stereo": "aformat=channel_layouts=stereo," + COMP,
+    "5.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=BL|BR=BR," + CLARITY % "FC" + "," + COMP,
+    "7.1": "pan=5.1|FL=FL|FR=FR|FC=1.41*FC|LFE=LFE|BL=0.707*BL+0.707*SL|BR=0.707*BR+0.707*SR," + CLARITY % "FC" + "," + COMP,
+    "stereo": "aformat=channel_layouts=stereo,stereotools=mode=lr>ms," + CLARITY % "FL" +   # FL = mid after lr>ms
+              ",stereotools=mode=ms>lr," + COMP,
 }
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from loudness_estimate import estimate as estimate_lufs   # 10 x 15 s samples, ~5 s per film
@@ -149,7 +158,7 @@ def move_to_holding(paths, item):
         os.rename(p, dest)
         moved.append(dest)
     entries = manifest_entries()
-    entries.append({"item": item, "files": moved, "bytes": sum(os.path.getsize(m) for m in moved),
+    entries.append({"item": item, "files": moved, "bytes": sum(os.path.getsize(m) for m in moved), "mix": MIX_VERSION,
                     "verified": True, "purged": False, "time": time.strftime("%Y-%m-%d %H:%M:%S")})
     manifest_write(entries)
     return moved
@@ -170,12 +179,19 @@ def layout(stream):
     return "stereo"
 
 
-def tracks_to_process(info):
+def current_version_items():
+    """Items whose newest manifest entry was made with the current mix."""
+    return {e["item"] for e in manifest_entries() if e.get("mix", 1) >= MIX_VERSION}
+
+
+def tracks_to_process(info, redo=False):
     audio = [s for s in info.get("streams", []) if s["codec_type"] == "audio"]
-    if any(is_ours(s) for s in audio):
+    if any(is_ours(s) for s in audio) and not redo:
         return None                                                       # already done
     pick, langs = [], set()
     for i, s in enumerate(audio):
+        if is_ours(s):
+            continue                                                      # redo: rebuild from the untouched original
         t = (s.get("tags") or {})
         if "comment" in (t.get("title") or "").lower():
             continue
@@ -199,18 +215,18 @@ def sidecars_of(video):
     return out
 
 
-def verify(orig_info, new_path, n_new):
+def verify(orig_info, new_path, n_new, n_removed=0):
     new = probe(new_path)
     od, nd = float(orig_info["format"]["duration"]), float(new.get("format", {}).get("duration", 0))
     if abs(od - nd) > 1.0:
         return "duration %.1f vs %.1f" % (nd, od)
     on = len([s for s in orig_info["streams"] if s["codec_type"] != "data"])
-    if len(new["streams"]) != on + n_new:
-        return "streams %d vs expected %d" % (len(new["streams"]), on + n_new)
+    if len(new["streams"]) != on + n_new - n_removed:
+        return "streams %d vs expected %d" % (len(new["streams"]), on + n_new - n_removed)
     added = [s for s in new["streams"] if s["codec_type"] == "audio" and is_ours(s)]
     if len(added) != n_new:
         return "new track missing"
-    if os.path.getsize(new_path) < int(orig_info["format"]["size"]):
+    if not n_removed and os.path.getsize(new_path) < int(orig_info["format"]["size"]):
         return "smaller than original"
     tail = max(0, od - 20)        # last 20 s: proves the copy is complete to the end (90 s cost minutes of HEVC decode)
     for sel in ["0:v:0"] + ["0:%d" % s["index"] for s in added]:
@@ -225,8 +241,12 @@ def process(video, args):
     info = probe(video)
     if not info.get("streams"):
         return "skip", "unreadable"
-    picks = tracks_to_process(info)
-    if picks is None:
+    rel = os.path.relpath(video, DRIVE)
+    audio_all = [s for s in info["streams"] if s["codec_type"] == "audio"]
+    old_ours = [j for j, s in enumerate(audio_all) if is_ours(s)]
+    redo = bool(old_ours) and rel not in args.current_items
+    picks = tracks_to_process(info, redo)
+    if picks is None or (old_ours and not redo):
         return "skip", "already has %s" % TITLE
     if not picks:
         return "skip", "no audio"
@@ -237,11 +257,11 @@ def process(video, args):
         if free_gb() < need:
             return "stop", "free %.0f GB < needed %.0f GB" % (free_gb(), need)
     if args.dry_run:
-        return "dry", ", ".join("%s %s->%s" % (l, s.get("channels"), layout(s)) for _, s, l in picks)
+        return "dry", ("REDO " if redo else "") + ", ".join("%s %s->%s" % (l, s.get("channels"), layout(s)) for _, s, l in picks)
 
     d, name = os.path.dirname(video), os.path.basename(video)
     tmp = os.path.join(d, "." + name + ".cinema-tmp" + os.path.splitext(name)[1])
-    n_audio = len([s for s in info["streams"] if s["codec_type"] == "audio"])
+    n_audio = len(audio_all) - len(old_ours)          # audio kept from the input (old Cinema Dialogue dropped)
     fc, cmd_maps, cmd_codec = [], [], []
     t_l0 = time.time()
     for k, (i, s, lang) in enumerate(picks):
@@ -265,7 +285,7 @@ def process(video, args):
         out = os.path.join(STAGE, "out" + os.path.splitext(name)[1])
         shutil.copyfile(video, src)
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc),
-           "-map", "0", "-map", "-0:d?", "-map", "-0:t?"] + cmd_maps + ["-map", "0:t?", "-c", "copy"] + cmd_codec + \
+           "-map", "0", "-map", "-0:d?", "-map", "-0:t?"] + sum([["-map", "-0:a:%d" % j] for j in old_ours], []) + cmd_maps + ["-map", "0:t?", "-c", "copy"] + cmd_codec + \
           (["-movflags", "+faststart"] if name.lower().endswith((".mp4", ".m4v")) else []) + [out]
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -281,16 +301,15 @@ def process(video, args):
             remove_own_temp(tmp)
         return "fail", "ffmpeg: " + r.stderr.strip()[-300:]
     t1 = time.time()
-    problem = verify(info, tmp, len(picks))
+    problem = verify(info, tmp, len(picks), len(old_ours))
     t_verify = time.time() - t1
     if problem:
         remove_own_temp(tmp)
         return "fail", "verify: " + problem
-    rel = os.path.relpath(video, DRIVE)
     move_to_holding([video] + sidecars_of(video), rel)
     os.rename(tmp, video)
     purge_holding(args.hold_gb)
-    return "done", "%.1f GB in %ds (level+write %ds, verify %ds), %s" % (size_gb, time.time() - t0 + t_lvl, t_write + t_lvl, t_verify,
+    return "done", ("redo v%d " % MIX_VERSION if redo else "") + "%.1f GB in %ds (level+write %ds, verify %ds), %s" % (size_gb, time.time() - t0 + t_lvl, t_write + t_lvl, t_verify,
                                              ", ".join("%s %s" % (l, layout(s)) for _, s, l in picks))
 
 
@@ -338,6 +357,7 @@ def main():
         sys.exit("another embed-cinema-track.py is running; not starting a second (dry runs included)")
     if not os.path.isdir(ROOTS["movies"]):
         sys.exit("drive not mounted")
+    args.current_items = current_version_items()   # anything with an older-mix track gets redone
     os.makedirs(HOLD_ORIG, exist_ok=True)
     recover()
     roots = [ROOTS[args.only]] if args.only else [ROOTS["movies"], ROOTS["tv"]]
