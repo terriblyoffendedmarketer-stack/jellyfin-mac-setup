@@ -1,0 +1,148 @@
+#!/bin/bash
+# Normalize Audio.command — Double-click to run audio normalization on the hard drive
+# Processes All Movies, TV, or any folder on the drive
+#
+# Usage: Double-click in Finder, or: bash "/Volumes/Backup Plus/Normalize Audio.command"
+#
+# Gotchas:
+# - Must use scripts from .jellyfin-scripts/ on the drive itself (portable across Macs)
+# - osascript folder picker returns POSIX path; must quote for spaces
+# - .command files run in Terminal with cwd = user home; cd to drive first
+
+set -euo pipefail
+
+DRIVE="/Volumes/Backup Plus"
+SCRIPTS="$DRIVE/.jellyfin-scripts"
+
+# Verify drive and scripts
+if [ ! -d "$SCRIPTS" ]; then
+    echo "ERROR: Scripts not found at $SCRIPTS"
+    echo "Press any key to close..."
+    read -n1
+    exit 1
+fi
+
+echo "========================================"
+echo "  Jellyfin Audio Normalizer"
+echo "  Drive: $DRIVE"
+echo "========================================"
+echo ""
+
+# Step 1: Choose scope
+echo "What to process?"
+echo "  1) All new files on the drive (All Movies + TV + everything)"
+echo "  2) Select a specific folder"
+echo ""
+read -p "Choice [1]: " SCOPE_CHOICE
+SCOPE_CHOICE=${SCOPE_CHOICE:-1}
+
+if [ "$SCOPE_CHOICE" = "2" ]; then
+    TARGET=$(osascript -e "set f to POSIX path of (choose folder with prompt \"Select folder to process\" default location POSIX file \"$DRIVE\")" 2>/dev/null)
+    if [ -z "$TARGET" ]; then
+        echo "Cancelled."
+        exit 0
+    fi
+    # Trim trailing slash for display
+    TARGET="${TARGET%/}"
+    echo "Selected: $TARGET"
+else
+    TARGET="$DRIVE"
+fi
+
+echo ""
+
+# Step 2: Choose mode
+echo "Processing mode?"
+echo "  1) Compressor only (fast, ~4x faster than full)"
+echo "  2) Compressor + Loudnorm (full normalization)"
+echo "  3) Loudnorm only (add loudnorm to already-compressed files)"
+echo ""
+read -p "Choice [1]: " MODE_CHOICE
+MODE_CHOICE=${MODE_CHOICE:-1}
+
+echo ""
+echo "----------------------------------------"
+
+case "$MODE_CHOICE" in
+    1)
+        echo "Running: Compressor only on $TARGET"
+        echo "----------------------------------------"
+        echo ""
+        python3 "$SCRIPTS/normalize-sidecar.py" "$TARGET" --compressor-only
+        ;;
+    2)
+        echo "Running: Compressor + Loudnorm on $TARGET"
+        echo "----------------------------------------"
+        echo ""
+        # First pass: compressor
+        echo "=== Pass 1/2: Compressor ==="
+        python3 "$SCRIPTS/normalize-sidecar.py" "$TARGET" --compressor-only
+        echo ""
+        # Second pass: loudnorm on the compressor output
+        echo "=== Pass 2/2: Loudnorm ==="
+        python3 "$SCRIPTS/loudnorm-sidecar.py" "$TARGET"
+        ;;
+    3)
+        echo "Running: Loudnorm only on $TARGET"
+        echo "----------------------------------------"
+        echo ""
+        python3 "$SCRIPTS/loudnorm-sidecar.py" "$TARGET"
+        ;;
+    *)
+        echo "Invalid choice."
+        read -p "Press Enter to close..."
+        exit 1
+        ;;
+esac
+
+echo ""
+echo "========================================"
+echo "  Missing Subtitles Report"
+echo "========================================"
+echo ""
+
+# Scan for videos without subtitle files
+MISSING_COUNT=0
+while IFS= read -r video; do
+    DIR=$(dirname "$video")
+    BASE=$(basename "$video")
+    NAME="${BASE%.*}"
+
+    # Check for any subtitle file matching this video name
+    HAS_SUB=false
+    for ext in srt ass sub ssa vtt; do
+        # Check exact name match and common patterns
+        if ls "$DIR/$NAME".*."$ext" "$DIR/$NAME.$ext" 2>/dev/null | grep -q .; then
+            HAS_SUB=true
+            break
+        fi
+    done
+
+    if [ "$HAS_SUB" = false ]; then
+        # Also check for any .srt/.ass in the same folder (some have generic names)
+        if ls "$DIR/"*."srt" "$DIR/"*."ass" "$DIR/"*."sub" 2>/dev/null | grep -q .; then
+            HAS_SUB=true
+        fi
+    fi
+
+    if [ "$HAS_SUB" = false ]; then
+        MISSING_COUNT=$((MISSING_COUNT + 1))
+        # Show relative path from drive root
+        REL="${video#$DRIVE/}"
+        echo "  $REL"
+    fi
+done < <(find "$TARGET" -type f \( -name "*.mkv" -o -name "*.mp4" -o -name "*.avi" -o -name "*.m4v" \) ! -name "._*" 2>/dev/null | sort)
+
+if [ "$MISSING_COUNT" -eq 0 ]; then
+    echo "  All videos have subtitles!"
+else
+    echo ""
+    echo "  $MISSING_COUNT videos missing subtitles"
+fi
+
+echo ""
+echo "========================================"
+echo "  Done!"
+echo "========================================"
+echo ""
+read -p "Press Enter to close..."

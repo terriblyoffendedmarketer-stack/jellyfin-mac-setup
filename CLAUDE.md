@@ -108,43 +108,29 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - Setup: paste `calendar-swap.gs` into script.google.com, deploy as web app, save URL to `.calendar-swap-url`
 - `.library-prev.json` tracks the previous library state for diff detection (seeded, gitignored)
 
-### Audio Normalization — DONE (2026-09-07)
-- **Problem:** surround audio (5.1/7.1) has huge dynamic range — dialogue whispered, explosions deafening
-- **Solution:** Sidecar `.aac` files next to each movie. Jellyfin auto-detects them as extra audio tracks.
-- **Layer 1 (compressor) — DONE:** 506 `.Normalized Stereo.{lang}.aac` sidecars across all folders
-  - `scripts/normalize-sidecar.py` — main script, supports `--all-tracks`, `--compressor-only`, `--skip-stereo`
-  - Run: `python3 scripts/normalize-sidecar.py "/Volumes/Backup Plus/All Movies" --compressor-only`
-  - 9 dual-audio movies have sidecars in both languages (en+ja, en+hi, en+zh, en+ml)
-- **Layer 2 (loudnorm) — ON DEMAND:** `.ldnrm Stereo.{lang}.aac` sidecars for consistent volume
-  - `scripts/loudnorm-sidecar.py` — reads compressor sidecars, creates separate ldnrm files
-  - Run per movie: `python3 scripts/loudnorm-sidecar.py "/Volumes/Backup Plus/All Movies/Movies in General/MovieName"`
-  - Run all: `python3 scripts/loudnorm-sidecar.py "/Volumes/Backup Plus/All Movies" --workers 4`
-- **Sidecar naming:** `Movie.Normalized Stereo.en.aac` (compressor), `Movie.ldnrm Stereo.en.aac` (loudnorm)
-- **Process downloads → local:** `scripts/process-downloads.sh` — creates both sidecars, moves to `~/Movies` in a "Movie Name (Year)" folder, flags missing subtitles
-  - Run: `bash scripts/process-downloads.sh "Movie File.mkv"` or `--all` for everything in Downloads
-  - Add `--drive` to move to hard drive instead of ~/Movies
-  - Add `--dry-run` to preview without processing
-  - Subtitles: reports missing subs, does NOT auto-download (automated sync is unreliable across releases)
-- **Find subtitles:** `scripts/find-subtitles.sh` — searches OpenSubtitles + SubDL APIs by file hash and release markers
-  - Run: `bash scripts/find-subtitles.sh "Movie.2020.1080p.BluRay.x264-YTS.MX.mp4"`
-  - Setup: `bash scripts/find-subtitles.sh --setup` (one-time, saves API keys to `.subtitle-api-keys`)
-  - Finds matching subs, prints download links — you pick and download manually
-- **Auto-process on drive:** `scripts/auto-normalize-new.sh` (also on drive at `.jellyfin-scripts/`)
-  - Run: `bash "/Volumes/Backup Plus/.jellyfin-scripts/auto-normalize-new.sh"`
-  - Add `--with-loudnorm` to also create ldnrm sidecars
-- **New items on the drive — double-click `Normalize Hard Drive.command`** (repo root; copy in `~/Movies`, 2026-10-19)
-  - Asks Movies / TV / both + mode, runs `scripts/find-unprocessed.py` (filename check only — seconds for the whole drive),
-    shows new items by category / show, flags files in the wrong place, then processes ONLY those via `--files-from`.
-  - Why: `normalize-sidecar.py` on a folder ffprobes every file before checking for a sidecar (= opening ~1,400 files).
-  - State 2026-10-19: 17 films + 467 TV episodes had no sidecar (TV was never processed apart from ReLIFE), and
-    17 sidecars were CUT SHORT (old bug: failed ffmpeg output kept if > 100 KB — fixed; 4 were from an interrupted test).
-  - No confirm step: lists, then starts at once; refuses to start if a normalizer run is already going.
-  - 12 Angry Men (1957) source audio is damaged from 39:57 — needs a new copy; always fails until replaced.
-  - Re-downloads: video newer than its sidecar = redo (`--force`). Option 4 = redo any folder by hand. Optional audit
-    (`--audit`) finds cut-short sidecars: size estimate, then exact AAC frame count. Extras folders are skipped.
-  - `Normalize Audio.command` (same idea for `~/Movies`) is also kept in the repo root.
-- **Scripts on drive:** All key scripts copied to `/Volumes/Backup Plus/.jellyfin-scripts/` for portability
-- **Gotchas:** Use `filter_complex` not `-af`; ExFAT creates `._*` forks (ignore them); loudnorm is 2-pass (slow on HDD)
+### Audio: "Cinema Dialogue" track inside each file (2026-12-13; replaced the sidecars)
+- **Why:** sidecar `.Normalized Stereo.*.aac` files made Jellyfin rebuild the stream live, so subtitles drifted after
+  rewind/pause/quality change; the old mix also lost ~25% bass/space. Now `scripts/embed-cinema-track.py` adds a
+  Dolby Digital track INSIDE the file (original audio kept, new track default), so the Fire Stick direct-plays it.
+- **Mix (MIX_VERSION 2, user's pick after 3 rounds of clips in `~/Documents/Claude Code/Jellyfin Mac/listening-tests`):**
+  gentle compression (ratio 2) + voice clarity (+4 dB at 3 kHz on the stereo middle / 5.1 centre), per-film level.
+  Bump MIX_VERSION to redo everything (older-mix files are rebuilt from their untouched original track).
+- **Drive:** double-click `Normalize Hard Drive.command` (copies in `~/Movies` and on the drive root). Movies / TV /
+  both / estimate-only. Shows items to do + time estimate, then "~time left" per item. If a run is going, shows progress.
+- **Laptop:** double-click `Normalize Audio.command` in `~/Movies` (`--laptop`: ~/Movies + ~/TV, skips CapCut/Final
+  Cut). No holding folder (laptop space is tight): original replaced only after the new copy verifies. Films moved
+  to the drive afterwards are recognised as done (file tag `cinema_dialogue_mix`).
+- **Safety (drive):** originals + old sidecars go to `/Volumes/Backup Plus/.embed-holding/originals` (rolling 50 GB,
+  only oldest verified entries purged via safe_delete). Log: `.embed-holding/embed-run.log`. Lock: `run.lock`.
+  Fast skip: `done-index.json` (done items never reopened). Learned speed (s/GB) is stored there for estimates.
+- **Measure/tune tools:** `scripts/mix-compare.py`, `immersion-test.py`, `loudness_estimate.py`,
+  `find-dynamic-scene.py`, `make-ab-clips.sh` (clips at ONE fixed level, -24.8 LUFS, every round).
+- **Old sidecar tools:** archived in `archive/2026-12-13 sidecar era/` (+ the older clone's `scripts/`); old drive app
+  + command in `/Volumes/Backup Plus/Archive/Jellyfin tools until 2026-12-13/`. `scripts/process-downloads.sh` and
+  `scripts/auto-normalize.sh` (LaunchAgent com.jellyfin.normalize; finds nothing since the path has a space) are
+  still sidecar-era.
+- **Known:** .avi/.ts/.wmv/.mpg keep sidecars (can't hold the track). 12 Angry Men audio damaged from 39:57.
+  A Silent Voice (Dub) + Memories (1995) fail verify (extra stream); originals untouched.
 
 ### Movies library went missing + film list stale — FIXED (2026-10-15)
 - **Symptom:** new films (Dark City, the Satyajit Ray/Indian films) never appeared; film-library.html showed ~37 items.

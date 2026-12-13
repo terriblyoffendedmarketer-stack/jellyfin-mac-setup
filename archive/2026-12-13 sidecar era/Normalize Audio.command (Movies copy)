@@ -1,0 +1,99 @@
+#!/bin/bash
+# Normalize Audio.command — Double-click to add normalized-audio sidecars to NEW films/shows in ~/Movies (travel library).
+# Same approach as "Normalize Hard Drive.command": finds only the items without a sidecar by filename (instant), then
+# processes just those. Already-processed films are never opened. Option 2 redoes a chosen film even if it has one.
+#
+# Usage: double-click in Finder (a copy lives in ~/Movies), or: bash ~/Movies/"Normalize Audio.command"
+# Requires: ffmpeg/ffprobe, the jellyfin-mac-setup repo scripts below (find-unprocessed.py --local, normalize-sidecar.py,
+#           loudnorm-sidecar.py).
+#
+# Gotchas:
+# - The old version ran normalize-sidecar.py on all of ~/Movies, which ffprobes every video before checking for a
+#   sidecar — slow and repeated every run. find-unprocessed.py --local checks names only, then --files-from.
+# - Replaced a film with a new copy under the same name? The finder sees the video is newer than its sidecar and redoes
+#   it automatically ("re-downloaded"). Option 2 forces any folder by hand.
+# - CapCut / Motion Templates.localized live in ~/Movies too; the finder never looks inside them.
+# - .command files run in Terminal with cwd = home, so all paths are absolute.
+# - Edit ~/Movies/<this file> only by replacing it (cp to temp + mv): bash reads a running script as it goes.
+# - No confirm prompt after the list (same as the drive version) — test with MOVIES= pointed at a fake folder.
+
+set -uo pipefail
+
+MOVIES="${MOVIES:-$HOME/Movies}"
+SCRIPTS="$HOME/Documents/Claude Code/Jellyfin Mac/jellyfin-mac-setup/scripts"
+LIST="$(mktemp "${TMPDIR:-/tmp}/jf-local-todo.XXXXXX")"
+
+pause_exit() { echo ""; read -p "Press Enter to close..."; exit "${1:-0}"; }
+
+if [ ! -f "$SCRIPTS/find-unprocessed.py" ]; then
+    echo "ERROR: Scripts not found at $SCRIPTS"; pause_exit 1
+fi
+# one run at a time: two runs on the same films would fight over the same temp files
+if pgrep -f "normalize-sidecar.py|loudnorm-sidecar.py" >/dev/null; then
+    echo "A normalizer run is already going (another window, or a background run). Let it finish first."
+    pause_exit 1
+fi
+
+echo "========================================"
+echo "  Jellyfin Audio Normalizer — ~/Movies"
+echo "  Folder: $MOVIES"
+echo "========================================"
+echo ""
+echo "What to look at?"
+echo "  1) Everything new in ~/Movies (films + TV)"
+echo "  2) Redo a specific film or folder (even if it already has a sidecar)"
+echo ""
+read -p "Choice [1]: " SCOPE_CHOICE || exit 0
+case "${SCOPE_CHOICE:-1}" in
+    1) FIND_ARGS=(--local "$MOVIES") ;;
+    2) PICK=$(osascript -e "POSIX path of (choose folder with prompt \"Pick the film (or show/season) folder to redo\" default location POSIX file \"$MOVIES\")" 2>/dev/null)
+       [ -z "$PICK" ] && { echo "Cancelled."; pause_exit 0; }
+       FIND_ARGS=(--force-path "${PICK%/}"); echo "Selected: ${PICK%/}" ;;
+    *) echo "Invalid choice."; pause_exit 1 ;;
+esac
+
+echo ""
+echo "Processing mode?"
+echo "  1) Compressor only (fast)"
+echo "  2) Compressor + Loudnorm (full normalization)"
+echo "  3) Loudnorm only (add loudnorm to already-compressed items)"
+echo ""
+read -p "Choice [1]: " MODE_CHOICE || exit 0
+MODE_CHOICE=${MODE_CHOICE:-1}
+case "$MODE_CHOICE" in
+    1|2) FIND_MODE=compressor ;;
+    3)   FIND_MODE=loudnorm ;;
+    *)   echo "Invalid choice."; pause_exit 1 ;;
+esac
+
+echo ""
+echo "Looking for items without sidecars (names only, no files opened)..."
+echo "----------------------------------------"
+python3 "$SCRIPTS/find-unprocessed.py" "${FIND_ARGS[@]}" --mode "$FIND_MODE" --out "$LIST" || pause_exit 1
+COUNT=$(grep -c . "$LIST" 2>/dev/null || echo 0)
+
+if [ "$COUNT" -eq 0 ]; then
+    echo "Nothing new to process — everything already has its sidecar."
+    rm -f "$LIST"; pause_exit 0
+fi
+
+echo "Starting on these $COUNT item(s) now. (Close this window to stop; re-run later to pick up where it left off.)"
+echo ""
+echo "----------------------------------------"
+# --all-tracks = one sidecar per language (dual-audio films); --force: the finder already decided these need (re)doing
+if [ "$MODE_CHOICE" = 1 ] || [ "$MODE_CHOICE" = 2 ]; then
+    echo "=== Compressor ==="
+    caffeinate -i python3 "$SCRIPTS/normalize-sidecar.py" "$MOVIES" --files-from "$LIST" --compressor-only --all-tracks --workers 4 --force
+fi
+if [ "$MODE_CHOICE" = 2 ] || [ "$MODE_CHOICE" = 3 ]; then
+    echo ""
+    echo "=== Loudnorm ==="
+    caffeinate -i python3 "$SCRIPTS/loudnorm-sidecar.py" "$MOVIES" --files-from "$LIST" --workers 4 --force
+fi
+rm -f "$LIST"
+
+echo ""
+echo "========================================"
+echo "  Done!"
+echo "========================================"
+pause_exit 0

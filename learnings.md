@@ -44,3 +44,7 @@ embed: mp4 drops the "title" tag | mp4 stores the track name as handler_name | s
 embed: aac_at 211 s per 24-min episode under load, same-disk read+write slow | encoder + USB HDD thrash | stereo -> ac3 224k, stage files <=8 GB on Mac SSD: 87 s per episode
 power cut stops runs: battery hit 1% at 03:47 and the Mac hibernated (caffeinate cannot stop that) | not plugged in | keep the charger in for long runs; script resumes safely
 listening clips: round 2 played 8 dB louder than round 1, original suddenly sounded fine, gentler peaks squashed | matched to Gentler's own level instead of a fixed one | always match every round to the same fixed level (-24.8 LUFS)
+embed: ps-based one-copy guard blocked laptop/test runs while the drive run went | it matched any copy anywhere | per-location lock file <holding>/run.lock with PID
+embed: laptop-made films moved to the drive would be redone | version only lived in the drive manifest | write cinema_dialogue_mix=N into the file (mp4 needs -movflags use_metadata_tags)
+embed: rescanning 560 films meant opening each one | no memory of done items | done-index.json (path -> size, mix): done items skipped by name
+jellyfin: off for 5 h after the Mac woke from hibernate | watchdog shut it down when the drive blinked off and never restarted it | restarted with Jellyfin Launcher; watchdog fix pending

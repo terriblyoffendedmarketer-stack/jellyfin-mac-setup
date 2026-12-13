@@ -31,7 +31,8 @@
 #     and writing the same USB HDD at once thrashed (140 s for a 2.6 GB copy vs 23 s read + ~30 s write).
 #   - Redo: a file whose Cinema Dialogue track is from an older MIX_VERSION (manifest "mix" field) is rebuilt from
 #     its untouched original track; the old track is dropped. Bump MIX_VERSION to redo everything.
-#   - Only one copy may run (even --dry-run): recover() in a second copy could act on the first copy's item.
+#   - Only one copy per location (lock file <holding>/run.lock; even --dry-run): recover() in a second copy could act
+#     on the first copy's item. A ps-based check matched its own sh/caffeinate wrappers; the lock file doesn't.
 #   - Subtitle fonts (mkv attachments) must be mapped AFTER the new track: "-map 0" with attachments + a filtered
 #     stream fails with "Invalid argument" (all 12 Katanagatari episodes; originals untouched).
 #   - mp4 stores the track name as handler_name, not title (first fake-drive test failed verify on it; original safe).
@@ -39,9 +40,20 @@
 #   - Temp names start with "." so Jellyfin ignores them; exFAT "._*" files are skipped everywhere.
 import argparse, json, os, shutil, subprocess, sys, time
 
-DRIVE = os.environ.get("EMBED_DRIVE", "/Volumes/Backup Plus")   # override ONLY for the fake-drive test
-ROOTS = {"movies": os.path.join(DRIVE, "All Movies"), "tv": os.path.join(DRIVE, "TV")}
-HOLD = os.path.join(DRIVE, ".embed-holding")
+LAPTOP = "--laptop" in sys.argv          # ~/Movies + ~/TV on the Mac SSD instead of the USB drive
+if LAPTOP:
+    # Base = home so both ~/Movies and ~/TV mirror cleanly into holding. Holding lives in ~/Movies (hidden).
+    DRIVE = os.environ.get("EMBED_DRIVE", os.path.expanduser("~"))   # override ONLY for tests
+    ROOTS = {"movies": os.path.join(DRIVE, "Movies"), "tv": os.path.join(DRIVE, "TV")}
+    HOLD = os.path.join(DRIVE, "Movies", ".embed-holding")
+else:
+    DRIVE = os.environ.get("EMBED_DRIVE", "/Volumes/Backup Plus")   # override ONLY for the fake-drive test
+    ROOTS = {"movies": os.path.join(DRIVE, "All Movies"), "tv": os.path.join(DRIVE, "TV")}
+    HOLD = os.path.join(DRIVE, ".embed-holding")
+# laptop folders that are never films (Final Cut / CapCut libraries contain .mp4 media)
+EXCLUDE_DIRS = ("capcut", "final cut", "motion templates")
+INDEX = os.path.join(HOLD, "done-index.json")   # rel path -> [size, mix]: skip done items without opening them
+DEFAULT_RATE = 45.0 if LAPTOP else 115.0       # seconds per GB of film (measured: drive ~117 s/GB, 2026-12-13)
 HOLD_ORIG = os.path.join(HOLD, "originals")
 MANIFEST = os.path.join(HOLD, "manifest.jsonl")
 LOG = os.path.join(HOLD, "embed-run.log")
@@ -77,7 +89,7 @@ from loudness_estimate import estimate as estimate_lufs   # 10 x 15 s samples, ~
 # with the Mac loaded; ac3 encodes ~4x faster.
 CODEC = {"5.1": ("ac3", "448k"), "7.1": ("ac3", "448k"), "stereo": ("ac3", "224k")}
 STAGE = os.path.expanduser("~/.cinema-embed-stage")   # Mac SSD staging; same-disk read+write on the USB HDD thrashes
-STAGE_MAX_GB = 8.0
+STAGE_MAX_GB = 0.0 if LAPTOP else 8.0         # laptop files are already on the SSD
 
 
 def remove_own_temp(tmp):
@@ -164,6 +176,33 @@ def move_to_holding(paths, item):
     return moved
 
 
+# ---------- fast skip index + time estimate ----------
+def index_load():
+    try:
+        return json.load(open(INDEX))
+    except Exception:
+        return {"items": {}, "rate": DEFAULT_RATE}
+
+
+def index_save(idx):
+    tmp = INDEX + ".tmp"
+    json.dump(idx, open(tmp, "w"))
+    os.replace(tmp, INDEX)
+
+
+def fmt_dur(sec):
+    sec = int(sec)
+    return "%dh %02dm" % (sec // 3600, sec % 3600 // 60) if sec >= 3600 else "%d min" % max(1, round(sec / 60))
+
+
+def file_mix(info):
+    t = {k.lower(): v for k, v in ((info.get("format") or {}).get("tags") or {}).items()}
+    try:
+        return int(t.get("cinema_dialogue_mix", 1))
+    except ValueError:
+        return 1
+
+
 # ---------- work ----------
 def is_ours(stream):
     t = stream.get("tags") or {}
@@ -237,14 +276,14 @@ def verify(orig_info, new_path, n_new, n_removed=0):
     return None
 
 
-def process(video, args):
-    info = probe(video)
+def process(video, args, info=None):
+    info = info or probe(video)
     if not info.get("streams"):
         return "skip", "unreadable"
     rel = os.path.relpath(video, DRIVE)
     audio_all = [s for s in info["streams"] if s["codec_type"] == "audio"]
     old_ours = [j for j, s in enumerate(audio_all) if is_ours(s)]
-    redo = bool(old_ours) and rel not in args.current_items
+    redo = bool(old_ours) and file_mix(info) < MIX_VERSION and rel not in args.current_items
     picks = tracks_to_process(info, redo)
     if picks is None or (old_ours and not redo):
         return "skip", "already has %s" % TITLE
@@ -286,7 +325,8 @@ def process(video, args):
         shutil.copyfile(video, src)
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc),
            "-map", "0", "-map", "-0:d?", "-map", "-0:t?"] + sum([["-map", "-0:a:%d" % j] for j in old_ours], []) + cmd_maps + ["-map", "0:t?", "-c", "copy"] + cmd_codec + \
-          (["-movflags", "+faststart"] if name.lower().endswith((".mp4", ".m4v")) else []) + [out]
+          ["-metadata", "cinema_dialogue_mix=%d" % MIX_VERSION] + \
+          (["-movflags", "+faststart+use_metadata_tags"] if name.lower().endswith((".mp4", ".m4v")) else []) + [out]
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True)
     if staged:
@@ -329,19 +369,28 @@ def recover():
             log("RECOVERED (original put back) %s" % e["item"])
 
 
+LOCK = os.path.join(HOLD, "run.lock")
+
+
 def another_instance_running():
-    """Two copies at once could 'recover' an item the other is between renames on. Refuse to start a second."""
-    # Only count Python processes running the script: the sh/caffeinate/nohup wrappers of THIS run also have
-    # "embed-cinema-track.py" in their command line (that false match refused a legit restart on 2026-12-13).
-    out = subprocess.run(["ps", "-axo", "pid=,args="], capture_output=True, text=True).stdout
-    mine = []
-    for line in out.splitlines():
-        pid, _, cmd = line.strip().partition(" ")
-        words = cmd.split()
-        if int(pid) != os.getpid() and any("ython" in os.path.basename(w) for w in words[:1]) and \
-                any(w.endswith("embed-cinema-track.py") for w in words[1:3]):
-            mine.append(pid)
-    return mine
+    """Two copies on the SAME location could 'recover' an item the other is between renames on. A laptop run and a
+    drive run touch different files and may run together. The lock file holds the PID of the running copy."""
+    try:
+        pid = int(open(LOCK).read().strip())
+        os.kill(pid, 0)                                  # raises if that process is gone
+        cmd = subprocess.run(["ps", "-o", "args=", "-p", str(pid)], capture_output=True, text=True).stdout
+        return "embed-cinema-track.py" in cmd and pid != os.getpid()
+    except (OSError, ValueError):
+        return False                                     # no lock, or a stale one from a crash
+
+
+def take_lock():
+    os.makedirs(HOLD, exist_ok=True)
+    with open(LOCK, "w") as f:
+        f.write(str(os.getpid()))
+    import atexit
+    atexit.register(lambda: os.path.exists(LOCK) and open(LOCK).read().strip() == str(os.getpid())
+                    and os.remove(LOCK))                 # only our own lock file
 
 
 def main():
@@ -350,14 +399,18 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", choices=["movies", "tv"])
     ap.add_argument("--path")
-    ap.add_argument("--hold-gb", type=float, default=50)
-    ap.add_argument("--min-free-gb", type=float, default=40)
+    ap.add_argument("--hold-gb", type=float, default=0 if LAPTOP else 50)
+    ap.add_argument("--min-free-gb", type=float, default=5 if LAPTOP else 40)
+    ap.add_argument("--laptop", action="store_true", help="~/Movies + ~/TV instead of the drive")
+    ap.add_argument("--estimate", action="store_true", help="only list what needs doing and how long it would take")
     args = ap.parse_args()
     if another_instance_running():
-        sys.exit("another embed-cinema-track.py is running; not starting a second (dry runs included)")
+        sys.exit("ALREADY RUNNING on %s (another window or the overnight run). Progress: tail -3 \"%s\"" % (
+            "the laptop" if LAPTOP else "the drive", LOG))
     if not os.path.isdir(ROOTS["movies"]):
-        sys.exit("drive not mounted")
+        sys.exit("folder not found: %s%s" % (ROOTS["movies"], "" if LAPTOP else " (drive not plugged in?)"))
     args.current_items = current_version_items()   # anything with an older-mix track gets redone
+    take_lock()
     os.makedirs(HOLD_ORIG, exist_ok=True)
     recover()
     roots = [ROOTS[args.only]] if args.only else [ROOTS["movies"], ROOTS["tv"]]
@@ -366,7 +419,9 @@ def main():
     todo, skipped_ext = [], []
     for root in roots:
         for dp, dn, fn in os.walk(root):
-            dn[:] = sorted(d for d in dn if not d.startswith(".") and d.lower() not in ("extras", "featurettes"))
+            dn[:] = sorted(d for d in dn if not d.startswith(".") and d.lower() not in ("extras", "featurettes")
+                           and not d.lower().endswith((".localized", ".fcpbundle", ".app"))
+                           and not any(x in d.lower() for x in EXCLUDE_DIRS))
             for f in sorted(fn):
                 low = f.lower()
                 if f.startswith(".") or "sample" in low or "trailer" in low or ".partial." in low:
@@ -375,20 +430,59 @@ def main():
                     todo.append(os.path.join(dp, f))
                 elif low.endswith(SKIP_EXTS):
                     skipped_ext.append(os.path.join(dp, f))
-    log("=== run start: %d candidates, %d skipped by type, free %.0f GB%s" %
-        (len(todo), len(skipped_ext), free_gb(), " (DRY RUN)" if args.dry_run else ""))
-    counts, n = {}, 0
+    # Fast skip: items recorded as done (same size, current mix) are not opened at all. Others are probed once.
+    idx = index_load()
+    work, fast = [], 0
     for v in todo:
+        rel = os.path.relpath(v, DRIVE)
+        rec = idx["items"].get(rel)
+        size = os.path.getsize(v)
+        if rec and rec[0] == size and rec[1] >= MIX_VERSION:
+            fast += 1
+            continue
+        info = probe(v)
+        audio = [s for s in info.get("streams", []) if s["codec_type"] == "audio"]
+        if any(is_ours(s) for s in audio) and (file_mix(info) >= MIX_VERSION or rel in args.current_items):
+            idx["items"][rel] = [size, MIX_VERSION]          # already current: remember, never open again
+            fast += 1
+            continue
+        work.append((v, info, size))
+    if not args.dry_run:
+        index_save(idx)
+    total_gb = sum(w[2] for w in work) / 1e9
+    est = total_gb * idx.get("rate", DEFAULT_RATE)
+    log("=== run start (%s): %d to do (%.0f GB), %d already done, %d skipped by type, free %.0f GB%s" %
+        ("laptop" if LAPTOP else "drive", len(work), total_gb, fast, len(skipped_ext), free_gb(),
+         " (DRY RUN)" if args.dry_run else ""))
+    if work:
+        log("=== estimate: about %s (finish around %s). It refines as it goes." %
+            (fmt_dur(est), time.strftime("%a %H:%M", time.localtime(time.time() + est))))
+    if args.estimate:
+        for v, _, size in work:
+            print("   %5.1f GB  %s" % (size / 1e9, os.path.relpath(v, DRIVE)))
+        return
+    counts, n, left_gb, t_start = {}, 0, total_gb, time.time()
+    for k, (v, info, size) in enumerate(work, 1):
+        t_item = time.time()
         try:
-            st, msg = process(v, args)
+            st, msg = process(v, args, info)
         except Exception as e:                       # never let one file stop the night
             st, msg = "fail", "exception: %s" % e
             if "REFUSED" in str(e):
                 log("SAFETY STOP: " + str(e))
                 break
         counts[st] = counts.get(st, 0) + 1
+        left_gb -= size / 1e9
+        if st == "done" and size > 2e8:              # learn the real speed (seconds per GB), smoothed
+            idx["rate"] = 0.8 * idx.get("rate", DEFAULT_RATE) + 0.2 * (time.time() - t_item) / (size / 1e9)
+        if st == "done":
+            idx["items"][os.path.relpath(v, DRIVE)] = [os.path.getsize(v), MIX_VERSION]
+        if not args.dry_run:
+            index_save(idx)
+        left = left_gb * idx.get("rate", DEFAULT_RATE)
         if st != "skip" or args.dry_run:
-            log("%-4s %s | %s" % (st.upper(), os.path.relpath(v, DRIVE), msg))
+            log("%-4s [%d/%d] %s | %s | ~%s left" % (st.upper(), k, len(work), os.path.relpath(v, DRIVE), msg,
+                                                      fmt_dur(left)))
         if st == "stop":
             break
         if st in ("done", "dry"):

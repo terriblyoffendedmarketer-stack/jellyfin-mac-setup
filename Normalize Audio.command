@@ -1,139 +1,63 @@
 #!/bin/bash
-# Normalize Audio.command — Double-click to run audio normalization on ~/Movies
-# Processes any new movies or shows in the local Movies folder
+# Normalize Audio.command — Double-click to give NEW films/episodes on the LAPTOP (~/Movies and ~/TV) the
+# "Cinema Dialogue" track (clearer dialogue, same immersion) INSIDE the file. Use it for films you download to the
+# laptop first; when you later move them to the hard drive, the drive run sees they're done and skips them.
+# Films already done are skipped without being opened. Shows a time estimate before starting and "~time left".
 #
-# Usage: Double-click in Finder, or: bash ~/Movies/"Normalize Audio.command"
+# Usage: double-click in Finder (~/Movies), or: bash ~/Movies/"Normalize Audio.command"
+# Requires: ffmpeg/ffprobe (Homebrew), ~/jellyfin-mac-setup/scripts.
 #
 # Gotchas:
-# - Scripts live in the jellyfin-mac-setup repo; this file just calls them
-# - .command files run in Terminal with cwd = user home
+# - Replaced the sidecar version (archive/2026-12-13 sidecar era/): that one re-checked every film each time; this
+#   one remembers done films (done-index.json) like the drive version does.
+# - The laptop is short on space (~14 GB free), so there is no holding folder here: each original is replaced only
+#   after its new copy is checked (length, all streams, plays to the end). A film needs ~1.2x its size free.
+# - CapCut, Final Cut and Motion folders are never touched (they contain .mp4 media that aren't films).
+# - Edit ~/Movies/<this file> only by replacing it (cp to temp + mv): bash reads a running script as it goes.
 
-set -euo pipefail
-
-MOVIES="$HOME/Movies"
-SCRIPTS="$HOME/Documents/Claude Code/Jellyfin Mac/jellyfin-mac-setup/scripts"
-
-# Verify scripts exist
-if [ ! -f "$SCRIPTS/normalize-sidecar.py" ]; then
-    echo "ERROR: Scripts not found at $SCRIPTS"
-    echo "Press any key to close..."
-    read -n1
-    exit 1
-fi
+set -uo pipefail
+SCRIPTS="$HOME/jellyfin-mac-setup/scripts"
+pause_exit() { echo ""; read -p "Press Enter to close..."; exit "${1:-0}"; }
+[ -f "$SCRIPTS/embed-cinema-track.py" ] || { echo "ERROR: scripts not found at $SCRIPTS"; pause_exit 1; }
 
 echo "========================================"
-echo "  Jellyfin Audio Normalizer"
-echo "  Folder: $MOVIES"
+echo "  Cinema Dialogue — LAPTOP (~/Movies, ~/TV)"
 echo "========================================"
 echo ""
-
-# Step 1: Choose scope
-echo "What to process?"
-echo "  1) All new files in ~/Movies"
-echo "  2) Select a specific folder"
+echo "What to do?"
+echo "  1) Process everything new"
+echo "  2) Pick one film or show folder"
+echo "  3) Just tell me what's left and how long it would take"
 echo ""
-read -p "Choice [1]: " SCOPE_CHOICE
-SCOPE_CHOICE=${SCOPE_CHOICE:-1}
-
-if [ "$SCOPE_CHOICE" = "2" ]; then
-    TARGET=$(osascript -e "set f to POSIX path of (choose folder with prompt \"Select folder to process\" default location POSIX file \"$MOVIES\")" 2>/dev/null)
-    if [ -z "$TARGET" ]; then
-        echo "Cancelled."
-        exit 0
-    fi
-    TARGET="${TARGET%/}"
-    echo "Selected: $TARGET"
-else
-    TARGET="$MOVIES"
-fi
-
-echo ""
-
-# Step 2: Choose mode
-echo "Processing mode?"
-echo "  1) Compressor only (fast, ~4x faster than full)"
-echo "  2) Compressor + Loudnorm (full normalization)"
-echo "  3) Loudnorm only (add loudnorm to already-compressed files)"
-echo ""
-read -p "Choice [1]: " MODE_CHOICE
-MODE_CHOICE=${MODE_CHOICE:-1}
-
+read -p "Choice [1]: " C || exit 0
+case "${C:-1}" in
+    1) ARGS=() ;;
+    2) PICK=$(osascript -e "POSIX path of (choose folder with prompt \"Pick the film or show folder\" default location POSIX file \"$HOME/Movies\")" 2>/dev/null)
+       [ -z "$PICK" ] && { echo "Cancelled."; pause_exit 0; }
+       ARGS=(--path "${PICK%/}"); echo "Selected: ${PICK%/}" ;;
+    3) ARGS=(--estimate) ;;
+    *) echo "Invalid choice."; pause_exit 1 ;;
+esac
 echo ""
 echo "----------------------------------------"
-
-case "$MODE_CHOICE" in
-    1)
-        echo "Running: Compressor only on $TARGET"
-        echo "----------------------------------------"
-        echo ""
-        python3 "$SCRIPTS/normalize-sidecar.py" "$TARGET" --compressor-only
-        ;;
-    2)
-        echo "Running: Compressor + Loudnorm on $TARGET"
-        echo "----------------------------------------"
-        echo ""
-        echo "=== Pass 1/2: Compressor ==="
-        python3 "$SCRIPTS/normalize-sidecar.py" "$TARGET" --compressor-only
-        echo ""
-        echo "=== Pass 2/2: Loudnorm ==="
-        python3 "$SCRIPTS/loudnorm-sidecar.py" "$TARGET"
-        ;;
-    3)
-        echo "Running: Loudnorm only on $TARGET"
-        echo "----------------------------------------"
-        echo ""
-        python3 "$SCRIPTS/loudnorm-sidecar.py" "$TARGET"
-        ;;
-    *)
-        echo "Invalid choice."
-        read -p "Press Enter to close..."
-        exit 1
-        ;;
-esac
+cd "$SCRIPTS/.." && caffeinate -i python3 scripts/embed-cinema-track.py --laptop ${ARGS[@]+"${ARGS[@]}"} | cut -c21-
+[ "${C:-1}" = 3 ] && pause_exit 0
 
 echo ""
 echo "========================================"
-echo "  Missing Subtitles Report"
+echo "  Missing subtitles (flagged only)"
 echo "========================================"
-echo ""
-
-MISSING_COUNT=0
+MISSING=0
 while IFS= read -r video; do
-    DIR=$(dirname "$video")
-    BASE=$(basename "$video")
-    NAME="${BASE%.*}"
-
-    HAS_SUB=false
-    for ext in srt ass sub ssa vtt; do
-        if ls "$DIR/$NAME".*."$ext" "$DIR/$NAME.$ext" 2>/dev/null | grep -q .; then
-            HAS_SUB=true
-            break
-        fi
-    done
-
-    if [ "$HAS_SUB" = false ]; then
-        if ls "$DIR/"*."srt" "$DIR/"*."ass" "$DIR/"*."sub" 2>/dev/null | grep -q .; then
-            HAS_SUB=true
-        fi
+    DIR=$(dirname "$video"); NAME=$(basename "${video%.*}")
+    if ! ls "$DIR/$NAME".*.{srt,ass,sub,ssa,vtt} "$DIR/$NAME".{srt,ass,sub,ssa,vtt} "$DIR/"*.srt "$DIR/"*.ass 2>/dev/null | grep -q .; then
+        MISSING=$((MISSING + 1)); echo "  ${video#$HOME/}"
     fi
-
-    if [ "$HAS_SUB" = false ]; then
-        MISSING_COUNT=$((MISSING_COUNT + 1))
-        REL="${video#$MOVIES/}"
-        echo "  $REL"
-    fi
-done < <(find "$TARGET" -type f \( -name "*.mkv" -o -name "*.mp4" -o -name "*.avi" -o -name "*.m4v" \) ! -name "._*" 2>/dev/null | sort)
-
-if [ "$MISSING_COUNT" -eq 0 ]; then
-    echo "  All videos have subtitles!"
-else
-    echo ""
-    echo "  $MISSING_COUNT videos missing subtitles"
-fi
-
+done < <(find "$HOME/Movies" "$HOME/TV" -type f \( -name "*.mkv" -o -name "*.mp4" -o -name "*.m4v" \) ! -name "._*" ! -name ".*" \
+         ! -path "*CapCut*" ! -path "*.fcpbundle*" ! -path "*.localized*" 2>/dev/null | sort)
+if [ "$MISSING" -eq 0 ]; then echo "  All videos have subtitles!"; else echo ""; echo "  $MISSING video(s) missing subtitles"; fi
 echo ""
 echo "========================================"
 echo "  Done!"
 echo "========================================"
-echo ""
-read -p "Press Enter to close..."
+pause_exit 0
