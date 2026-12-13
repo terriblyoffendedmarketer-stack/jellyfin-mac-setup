@@ -6,6 +6,8 @@
 # Requires: ffmpeg, python3, scripts/loudness_estimate.py. Find a scene with scripts/find-dynamic-scene.py.
 #
 # Gotchas:
+#   - Always the SAME fixed level across rounds (-24.8 LUFS). Round 2 was matched to Gentler's own level: 8 dB
+#     louder, the original's dialogue suddenly sounded fine and Gentler's peaks hit 0 dB and got squashed.
 #   - Without loudness matching the louder clip always "wins" in a comparison; match first.
 #   - The Cinema Dialogue track index is found by name (title or mp4 handler_name), not assumed to be a:1.
 set -e
@@ -24,7 +26,7 @@ ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:a:0 -af "$GENTLE" -ac 2 -c:a pc
 ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:a:0 -af "$CLEAR" -ac 2 -c:a pcm_s16le "$T/4.wav"
 lufs(){ ffmpeg -nostats -i "$1" -af ebur128 -f null - 2>&1 | grep " I:" | tail -1 | awk '{print $2}'; }
 lra(){ ffmpeg -nostats -i "$1" -af ebur128 -f null - 2>&1 | grep "LRA:" | tail -1 | awk '{print $2}'; }
-REF=$(lufs "$T/3.wav")   # match everything to Gentler
+REF=${CLIP_LUFS:--24.8}   # FIXED level for every round (round 2 matched to Gentler = 8 dB louder: unfair, peaks hit 0 dB)
 ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:v:0 -vf scale=-2:720 -c:v h264_videotoolbox -b:v 3M -an "$T/v.mp4"
 for lab in "1 Original" "3 Gentler" "4 Gentler + clearer voices"; do k=${lab%% *}
   g=$(python3 -c "print(round($REF - $(lufs "$T/$k.wav"), 1))")
