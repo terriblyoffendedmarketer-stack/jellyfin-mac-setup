@@ -312,8 +312,17 @@ def recover():
 
 def another_instance_running():
     """Two copies at once could 'recover' an item the other is between renames on. Refuse to start a second."""
-    r = subprocess.run(["pgrep", "-f", "embed-cinema-track.py"], capture_output=True, text=True).stdout.split()
-    return [p for p in r if int(p) not in (os.getpid(), os.getppid())]
+    # Only count Python processes running the script: the sh/caffeinate/nohup wrappers of THIS run also have
+    # "embed-cinema-track.py" in their command line (that false match refused a legit restart on 2026-12-13).
+    out = subprocess.run(["ps", "-axo", "pid=,args="], capture_output=True, text=True).stdout
+    mine = []
+    for line in out.splitlines():
+        pid, _, cmd = line.strip().partition(" ")
+        words = cmd.split()
+        if int(pid) != os.getpid() and any("ython" in os.path.basename(w) for w in words[:1]) and \
+                any(w.endswith("embed-cinema-track.py") for w in words[1:3]):
+            mine.append(pid)
+    return mine
 
 
 def main():
