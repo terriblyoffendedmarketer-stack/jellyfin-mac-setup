@@ -19,16 +19,21 @@ idx=$(ffprobe -v error -select_streams a -show_entries stream_tags=title,handler
 G=$(python3 -c "import sys;sys.path.insert(0,'$here');from loudness_estimate import estimate;print('%.1f'%max(-12,min(12,-24-estimate(sys.argv[1]))))" "$V")
 G4=$(python3 -c "print($G-2)")
 CLEAR="volume=${G4}dB,aformat=channel_layouts=stereo,stereotools=mode=lr>ms,equalizer=f=3000:t=o:w=1.5:g=4:c=FL,stereotools=mode=ms>lr,acompressor=threshold=0.07:ratio=2:attack=80:release=2000:makeup=1:knee=8,volume=3dB,alimiter=limit=0.891:attack=5:release=50:level=disabled"
+# 5 = 4 with a slower compressor attack (300 ms instead of 80): the first moment of a loud sound gets through at
+#     full contrast, then it settles. Limiter stays as a safety net.
+IMPACT="${CLEAR/attack=80:release=2000/attack=300:release=2000}"
 GENTLE="volume=${G}dB,aformat=channel_layouts=stereo,acompressor=threshold=0.07:ratio=2:attack=80:release=2000:makeup=1:knee=8,volume=3dB,alimiter=limit=0.891:attack=5:release=50:level=disabled"
 T=$(mktemp -d)
 ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:a:0 -ac 2 -c:a pcm_s16le "$T/1.wav"
 ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:a:0 -af "$GENTLE" -ac 2 -c:a pcm_s16le "$T/3.wav"
 ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:a:0 -af "$CLEAR" -ac 2 -c:a pcm_s16le "$T/4.wav"
+ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:a:0 -af "$IMPACT" -ac 2 -c:a pcm_s16le "$T/5.wav"
 lufs(){ ffmpeg -nostats -i "$1" -af ebur128 -f null - 2>&1 | grep " I:" | tail -1 | awk '{print $2}'; }
 lra(){ ffmpeg -nostats -i "$1" -af ebur128 -f null - 2>&1 | grep "LRA:" | tail -1 | awk '{print $2}'; }
 REF=${CLIP_LUFS:--24.8}   # FIXED level for every round (round 2 matched to Gentler = 8 dB louder: unfair, peaks hit 0 dB)
 ffmpeg -v error -y -ss "$S" -i "$V" -t $D -map 0:v:0 -vf scale=-2:720 -c:v h264_videotoolbox -b:v 3M -an "$T/v.mp4"
-for lab in "1 Original" "3 Gentler" "4 Gentler + clearer voices"; do k=${lab%% *}
+SET=("1 Original" "4 Gentler + clearer voices" "5 Gentler + clearer voices + impact")
+for lab in "${SET[@]}"; do k=${lab%% *}
   g=$(python3 -c "print(round($REF - $(lufs "$T/$k.wav"), 1))")
   ffmpeg -v error -y -i "$T/v.mp4" -i "$T/$k.wav" -map 0:v -map 1:a -af "volume=${g}dB,alimiter=limit=0.95:level=disabled" -c:v copy -c:a aac_at -b:a 256k -shortest "$O/$N - $lab.mp4"
   echo "$N - $lab: gap (LRA) $(lra "$T/$k.wav") LU"
