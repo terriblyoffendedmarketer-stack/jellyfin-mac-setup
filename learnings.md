@@ -68,3 +68,4 @@ Cowboy Bebop Dub 21/23 + GiTS SAC 02 failed verify (2-4x duration) | hidden pack
 Damaged films went unnoticed for months | embed verify only decodes the tail; loudness pass samples 10x15 s | scripts/audit-library-integrity.py decodes all audio + video keyframes and checks the last 90 s has both
 yt-dlp --cookies-from-browser chrome fails on this Mac | Chrome cookie DB not at the default path | single downloads work without cookies
 Monogatari duplicate removed 2026-12-14 | 103/103 byte-identical to held originals (compare --held), only extra files were old sidecars | rm old copy, 44 GB freed
+12 Angry Men replaced 2026-12-14 | old 720p YIFY scrambled after 38 min | user-supplied 1080p Ozlem release, audit OK, same 5781.9 s length so the old YIFY srt kept (renamed to match); broken file in holding/_damaged-replaced
