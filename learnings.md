@@ -69,3 +69,4 @@ Damaged films went unnoticed for months | embed verify only decodes the tail; lo
 yt-dlp --cookies-from-browser chrome fails on this Mac | Chrome cookie DB not at the default path | single downloads work without cookies
 Monogatari duplicate removed 2026-12-14 | 103/103 byte-identical to held originals (compare --held), only extra files were old sidecars | rm old copy, 44 GB freed
 12 Angry Men replaced 2026-12-14 | old 720p YIFY scrambled after 38 min | user-supplied 1080p Ozlem release, audit OK, same 5781.9 s length so the old YIFY srt kept (renamed to match); broken file in holding/_damaged-replaced
+Drive ejected 11:17 Dec 14 (Mac on battery since 09:26) | Jellyfin SIGBUS again; watchdog restarted it in travel mode then drive mode by 11:19 as designed; db quick_check ok | my scan-status loop parsed /ScheduledTasks while Jellyfin was busy and never saw Idle -- the 10:39 scan had finished in 5 min; check LastExecutionResult.EndTimeUtc instead
