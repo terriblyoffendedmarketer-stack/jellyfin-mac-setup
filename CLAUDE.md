@@ -129,8 +129,17 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
   + command in `/Volumes/Backup Plus/Archive/Jellyfin tools until 2026-12-13/`. `scripts/process-downloads.sh` and
   `scripts/auto-normalize.sh` (LaunchAgent com.jellyfin.normalize; finds nothing since the path has a space) are
   still sidecar-era.
-- **Known:** .avi/.ts/.wmv/.mpg keep sidecars (can't hold the track). 12 Angry Men audio damaged from 39:57.
-  A Silent Voice (Dub) + Memories (1995) fail verify (extra stream); originals untouched.
+- **Known:** .avi/.ts/.wmv/.mpg keep sidecars (can't hold the track). LOST S04E05 "The Constant" is damaged
+  (breaks at ~1:37) and has no track; needs a new copy. 12 Angry Men + Tokyo.sora were replaced 2026-12-14 (broken
+  copies in `.embed-holding/originals/_damaged-replaced/`). Locked (uchg) files and overlong-data files are handled.
+- **Integrity audit (2026-12-14, paused at 454/1491 at the user's request):** `scripts/audit-library-integrity.py`
+  (resumable; `--recheck` re-audits flagged files; results `.embed-holding/integrity-audit.tsv`). First pass flags
+  are mostly false alarms (fixed in the script); no film was truncated.
+- **Parallel cinema:** `scripts/move-to-parallel-cinema.py` moved 70 art-house folders into `All Movies/Parallel
+  cinema` (undo list `.embed-holding/parallel-moves.tsv`, `--undo`). Borderline titles (Moonlight, Before trilogy,
+  Oldboy, Pyaasa...) were left where they were.
+- **Duplicates noticed (not touched):** Late Spring has a 720p and a 1080p copy on the drive; The Invite, The Life of
+  Chuck, Udaan, No One Killed Jessica exist in both ~/Movies and on the drive (both show in Jellyfin).
 
 ### Movies library went missing + film list stale — FIXED (2026-10-15)
 - **Symptom:** new films (Dark City, the Satyajit Ray/Indian films) never appeared; film-library.html showed ~37 items.
@@ -198,11 +207,11 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 
 ### TV Shows on Drive (Oct 2026)
 - **ReLIFE:** 17 episodes (S01E01-13, S02E01-04) with normalized audio sidecars. At `/Volumes/Backup Plus/TV/ReLIFE/`
-- **Monogatari Series:** 100 TV episodes + 3 Kizumonogatari movies. At `/Volumes/Backup Plus/TV/Monogatari Series/`
-  - Organized to match TMDB ID 46195: S01 Bakemonogatari(12), S02 Nisemonogatari(11), S03 Second Season(23), S04 Owarimonogatari(13), Specials(41)
-  - Kizumonogatari (3 movies) in subfolder with `.ignore` — separate movies on TMDB
-  - Original BD download preserved at `/Volumes/Backup Plus/TV/Monogatari Series [BD]/` with `.ignore`
-  - Organization script: `scripts/organize-monogatari.sh` (run with `--dry-run` to preview)
+- **Monogatari Series (re-done 2026-12-14):** one copy at `/Volumes/Backup Plus/TV/Monogatari Series/`, 15 season
+  folders `01 Bakemonogatari`, `02 Kizumonogatari`, then release order; Jellyfin season names set to match.
+  Scripts: `organize-monogatari.py` (layout), `compare-monogatari-copies.py` (`--held` compares against held
+  originals; was used before removing the old duplicate copy: 103/103 identical), `name-monogatari-jellyfin.py`.
+  If arcs vanish from Jellyfin: POST /Items/{seasonId}/Refresh?Recursive=true per season.
 
 ### TV Connection Troubleshooting
 - **Home:** Sony Bravia (10+ years old), Jellyfin Android TV app from Play Store
@@ -220,3 +229,5 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - **NEVER use DELETE /Items/{id}** — it deletes physical files from disk. Use POST /Items/{id}/Refresh instead.
 - **NEVER delete files** without explicit user instruction
 - Always launch Jellyfin via `open /Applications/Jellyfin.app`, not the binary directly
+- Drive drop-outs (2026-12-13/14, both while the Mac was on battery) crash Jellyfin (SIGBUS); the watchdog restarts
+  it in travel mode and back in drive mode within ~2 min. Check afterwards: `PRAGMA quick_check` on jellyfin.db.
