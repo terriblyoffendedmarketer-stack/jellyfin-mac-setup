@@ -1,6 +1,6 @@
 {
-  "synced_at": "2026-12-12T17:37:33Z",
-  "drive_online": true,
+  "synced_at": "2026-12-14T11:08:04Z",
+  "drive_online": false,
   "total_count": 557,
   "items": [
     {
@@ -4596,7 +4596,7 @@
         "Action & Adventure",
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.287,
       "path": "/Users/apple/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER",
       "jellyfin_id": "0bff0679762c5b1e59dd1d105ac9bc19",
       "locations": [
@@ -8492,14 +8492,14 @@
       ],
       "rating": 7.205,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-      "jellyfin_id": "46d0d63cd3406421e33388d9013f0933",
+      "jellyfin_id": "98f976bafe2da154cce191bd01e0b0b7",
       "locations": [
-        "drive",
-        "laptop"
+        "laptop",
+        "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-        "/Users/apple/Movies/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4"
+        "/Users/apple/Movies/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+        "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4"
       ]
     },
     {
@@ -8604,14 +8604,14 @@
       ],
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
-      "jellyfin_id": "a464c1022410f98e47f966fe8e8ca7bd",
+      "jellyfin_id": "bf4a8ce1648098fee0c577fd0b0bb3ca",
       "locations": [
-        "drive",
-        "laptop"
+        "laptop",
+        "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
-        "/Users/apple/Movies/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv"
+        "/Users/apple/Movies/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
+        "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv"
       ]
     },
     {
@@ -9644,16 +9644,16 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.278,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
-      "jellyfin_id": "4fbf40fc7b71d91b9943a67b4c8a551b",
+      "jellyfin_id": "9d8b3fe90b277fd37f004bec695b025e",
       "locations": [
-        "drive",
-        "laptop"
+        "laptop",
+        "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
-        "/Users/apple/Movies/Udaan (2010)/Udaan (2010).mp4"
+        "/Users/apple/Movies/Udaan (2010)/Udaan (2010).mp4",
+        "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4"
       ]
     },
     {
