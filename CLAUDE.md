@@ -115,7 +115,8 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - **Mix (MIX_VERSION 2, user's pick after 3 rounds of clips in `~/Documents/Claude Code/Jellyfin Mac/listening-tests`):**
   gentle compression (ratio 2) + voice clarity (+4 dB at 3 kHz on the stereo middle / 5.1 centre), per-film level.
   Bump MIX_VERSION to redo everything (older-mix files are rebuilt from their untouched original track).
-- **Drive:** double-click `Normalize Hard Drive.command` (copies in `~/Movies` and on the drive root). Movies / TV /
+- **Drive:** double-click `Normalize Hard Drive.command` (copies in `~/Movies`, drive root and `All Movies`;
+  on another Mac it runs the drive's `.jellyfin-tools` copy, refreshed on each home-Mac run; needs ffmpeg + python3). Movies / TV /
   both / estimate-only. Shows items to do + time estimate, then "~time left" per item. If a run is going, shows progress.
 - **Laptop:** double-click `Normalize Laptop Movies.command` in `~/Movies` (was "Normalize Audio") (`--laptop`: ~/Movies + ~/TV, skips CapCut/Final
   Cut). No holding folder (laptop space is tight): original replaced only after the new copy verifies. Films moved
