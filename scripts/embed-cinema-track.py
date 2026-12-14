@@ -24,8 +24,10 @@
 #   - The only other removals: its own hidden *.cinema-tmp.* files (remove_own_temp checks the name) and its own
 #     staging copies in ~/.cinema-embed-stage (in.*/out.*, Mac SSD).
 # Gotchas:
+# - Some files hold data past their real end (Cowboy Bebop Dub 21/23: 4x video packets hidden by an mp4 edit
+#   list; GiTS SAC 02: audio runs to 2x). -c copy keeps it, so the output is capped with -t <original duration>.
 # - Files with the Finder "Locked" flag (uchg) can't be renamed (EPERM): ~120 TV episodes failed on 2026-12-14.
-#   move_to_holding now clears the flag on the original and re-locks the new copy.
+#   It is exFAT's read-only attribute (set by Windows/torrent clients). move_to_holding clears it; the new copy is unlocked.
 #   - Staging names carry the PID (in.<pid>.mkv): a fake-drive test once shared in.mkv with the real run and the
 #     two swapped files (verify rejected the mix-up). Data/chapter tracks and cover pictures come and go with the
 #     muxer, so verify compares stream counts per kind without them. Bilibili mkv may have no duration: timed instead.
@@ -354,6 +356,7 @@ def process(video, args, info=None):
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", src, "-filter_complex", ";".join(fc),
            "-map", "0", "-map", "-0:d?", "-map", "-0:t?"] + sum([["-map", "-0:a:%d" % j] for j in old_ours], []) + cmd_maps + ["-map", "0:t?", "-c", "copy"] + cmd_codec + \
           ["-metadata", "cinema_dialogue_mix=%d" % MIX_VERSION] + \
+          ["-t", "%.3f" % float(info["format"]["duration"])] + \
           (["-movflags", "+faststart+use_metadata_tags"] if name.lower().endswith((".mp4", ".m4v")) else []) + [out]
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
@@ -374,11 +377,9 @@ def process(video, args, info=None):
     if problem:
         remove_own_temp(tmp)
         return "fail", "verify: " + problem
-    was_locked = bool(os.stat(video).st_flags & stat.UF_IMMUTABLE)
     move_to_holding([video] + sidecars_of(video), rel)
     os.rename(tmp, video)
-    if was_locked:
-        os.chflags(video, os.stat(video).st_flags | stat.UF_IMMUTABLE)   # keep the user's lock on the new copy
+
     purge_holding(args.hold_gb)
     return "done", ("redo v%d " % MIX_VERSION if redo else "") + "%.1f GB in %ds (level+write %ds, verify %ds), %s" % (size_gb, time.time() - t0 + t_lvl, t_write + t_lvl, t_verify,
                                              ", ".join("%s %s" % (l, layout(s)) for _, s, l in picks))

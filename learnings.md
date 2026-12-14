@@ -62,3 +62,6 @@ Monogatari on the drive twice (renamed copy + [BD] original, 103 identical-size 
 embed run: ~120 TV episodes failed "Operation not permitted" | Finder Locked flag (uchg) on Monster, Megalo Box, Champloo, LOGH, WandaVision files blocks rename | unlock original before moving to holding, re-lock the new copy
 Monogatari byte-compare said 0/103 identical | compare ran after the embed had rewritten the kept copy | compare against the held originals (--held) before holding is purged
 Monogatari arcs 01, 02, 05 missing in Jellyfin after the folder reorg | series refresh did not pick them up | POST /Items/{seasonId}/Refresh?Recursive=true on each season + library scan
+Locked files on the exFAT drive | exFAT read-only attribute (Windows/torrent clients) shows on macOS as Finder Locked (uchg) | chflags nouchg; embed now clears it
+Cowboy Bebop Dub 21/23 + GiTS SAC 02 failed verify (2-4x duration) | hidden packets past the real end (mp4 edit list / overlong audio); -c copy kept them | cap output with -t <original duration>
+12 Angry Men, Tokyo.sora, LOST S04E05 unrepairable | data replaced past 38 min / video missing after 112 s / container broken after 1:37; Sep-Oct sidecars stop at the same points, so damage predates the embed | needs a fresh copy
