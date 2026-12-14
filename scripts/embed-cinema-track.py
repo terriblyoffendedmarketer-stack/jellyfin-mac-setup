@@ -24,6 +24,8 @@
 #   - The only other removals: its own hidden *.cinema-tmp.* files (remove_own_temp checks the name) and its own
 #     staging copies in ~/.cinema-embed-stage (in.*/out.*, Mac SSD).
 # Gotchas:
+# - Files with the Finder "Locked" flag (uchg) can't be renamed (EPERM): ~120 TV episodes failed on 2026-12-14.
+#   move_to_holding now clears the flag on the original and re-locks the new copy.
 #   - Staging names carry the PID (in.<pid>.mkv): a fake-drive test once shared in.mkv with the real run and the
 #     two swapped files (verify rejected the mix-up). Data/chapter tracks and cover pictures come and go with the
 #     muxer, so verify compares stream counts per kind without them. Bilibili mkv may have no duration: timed instead.
@@ -41,7 +43,7 @@
 #   - mp4 stores the track name as handler_name, not title (first fake-drive test failed verify on it; original safe).
 #   - mp4 "data" streams (timecode) can break -c copy; they are dropped (-map -0:d?). Chapters are kept.
 #   - Temp names start with "." so Jellyfin ignores them; exFAT "._*" files are skipped everywhere.
-import argparse, json, os, shutil, subprocess, sys, time
+import argparse, json, os, shutil, stat, subprocess, sys, time
 
 LAPTOP = "--laptop" in sys.argv          # ~/Movies + ~/TV on the Mac SSD instead of the USB drive
 if LAPTOP:
@@ -170,6 +172,12 @@ def purge_holding(hold_gb, need_gb=0.0):
         manifest_write(entries)
 
 
+def unlock(p):
+    fl = os.stat(p).st_flags
+    if fl & stat.UF_IMMUTABLE:
+        os.chflags(p, fl & ~stat.UF_IMMUTABLE)
+
+
 def move_to_holding(paths, item):
     moved = []
     for p in paths:
@@ -177,6 +185,7 @@ def move_to_holding(paths, item):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         if os.path.exists(dest):
             dest += ".%d" % int(time.time())
+        unlock(p)                              # Finder "Locked" (uchg) blocks rename; holding copy stays unlocked so purge works
         os.rename(p, dest)
         moved.append(dest)
     entries = manifest_entries()
@@ -365,8 +374,11 @@ def process(video, args, info=None):
     if problem:
         remove_own_temp(tmp)
         return "fail", "verify: " + problem
+    was_locked = bool(os.stat(video).st_flags & stat.UF_IMMUTABLE)
     move_to_holding([video] + sidecars_of(video), rel)
     os.rename(tmp, video)
+    if was_locked:
+        os.chflags(video, os.stat(video).st_flags | stat.UF_IMMUTABLE)   # keep the user's lock on the new copy
     purge_holding(args.hold_gb)
     return "done", ("redo v%d " % MIX_VERSION if redo else "") + "%.1f GB in %ds (level+write %ds, verify %ds), %s" % (size_gb, time.time() - t0 + t_lvl, t_write + t_lvl, t_verify,
                                              ", ".join("%s %s" % (l, layout(s)) for _, s, l in picks))
