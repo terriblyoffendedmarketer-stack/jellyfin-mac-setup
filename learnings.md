@@ -65,3 +65,5 @@ Monogatari arcs 01, 02, 05 missing in Jellyfin after the folder reorg | series r
 Locked files on the exFAT drive | exFAT read-only attribute (Windows/torrent clients) shows on macOS as Finder Locked (uchg) | chflags nouchg; embed now clears it
 Cowboy Bebop Dub 21/23 + GiTS SAC 02 failed verify (2-4x duration) | hidden packets past the real end (mp4 edit list / overlong audio); -c copy kept them | cap output with -t <original duration>
 12 Angry Men, Tokyo.sora, LOST S04E05 unrepairable | data replaced past 38 min / video missing after 112 s / container broken after 1:37; Sep-Oct sidecars stop at the same points, so damage predates the embed | needs a fresh copy
+Damaged films went unnoticed for months | embed verify only decodes the tail; loudness pass samples 10x15 s | scripts/audit-library-integrity.py decodes all audio + video keyframes and checks the last 90 s has both
+yt-dlp --cookies-from-browser chrome fails on this Mac | Chrome cookie DB not at the default path | single downloads work without cookies
