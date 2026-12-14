@@ -8,7 +8,8 @@
 #   python3 scripts/embed-cinema-track.py --dry-run               # list what it would do, change nothing
 #   python3 scripts/embed-cinema-track.py --limit 3               # trial on 3 items
 #   caffeinate -i python3 scripts/embed-cinema-track.py           # everything (resumable; skips done items)
-#   Options: --only movies|tv, --path <folder> (only under it), --hold-gb 50, --min-free-gb 40
+#   Free held originals now: python3 scripts/embed-cinema-track.py --purge-only   (down to --hold-gb, default 0)
+#   Options: --only movies|tv, --path <folder> (only under it), --hold-gb 0, --min-free-gb 40
 # Requires: ffmpeg/ffprobe (Homebrew), the drive at /Volumes/Backup Plus. Python stdlib only.
 #
 # SAFETY (the user lost ReLIFE/Monogatari and ~40 GB to earlier deletions; nobody watches this run):
@@ -16,7 +17,9 @@
 #     original stream present + the new track, size >= original, the last 90 s of video and new audio decode cleanly).
 #   - Only then: original -> holding folder (rename, instant), temp -> original name. Same path, so Jellyfin keeps
 #     the item and its watch history. Old sidecars of that film also go to holding.
-#   - Holding is a rolling safety net: the newest HOLD_GB of originals are always kept. Only the oldest, verified
+#   - Holding: since 2026-12-14 the user's choice is --hold-gb 0: an original is held only while its film is being
+#     swapped and freed right after the new copy passes verify (was a rolling 50 GB; the user found it wasteful).
+#     A higher --hold-gb keeps the newest HOLD_GB of originals. Only the oldest, verified
 #     entries are purged, by safe_delete(), which refuses anything that isn't a plain file inside the holding folder
 #     and listed in the manifest. No rm -r, no wildcards. Every deletion is logged with size.
 #   - Stops by itself if free space would drop below MIN_FREE_GB.
@@ -33,7 +36,10 @@
 #     muxer, so verify compares stream counts per kind without them. Bilibili mkv may have no duration: timed instead.
 #   - Encoder speed was the bottleneck (2026-12-13 timing on Mother, 129 min): aac 384k 5.1 took ~25 min, the
 #     copy itself 2.3 min. ac3 448k fixes it. Mixing filters (pan+acompressor) cost nothing (260x realtime).
-#   - .avi/.ts/.wmv/.mpg are skipped (AVI can't hold this track properly); they keep their sidecars.
+#   - .avi is first repacked to .mkv (-c copy, no quality loss, ~6-25 s per film; convert_avi), then gets the track
+#     like any mkv. AVI can't hold a second track properly, and sidecars make subtitles drift. The .avi goes to
+#     holding. Xvid needs -fflags +genpts and mpeg4_unpack_bframes (that filter errors on h264, so mpeg4 only).
+#     Files < 50 MB or < 10 min are left alone as broken (Godzilla vs Biollante: 1.5 MB). .ts/.wmv/.mpg still skipped.
 #   - Staging: films <= 8 GB are copied to ~/.cinema-embed-stage (Mac SSD), processed there and copied back. Reading
 #     and writing the same USB HDD at once thrashed (140 s for a 2.6 GB copy vs 23 s read + ~30 s write).
 #   - Redo: a file whose Cinema Dialogue track is from an older MIX_VERSION (manifest "mix" field) is rebuilt from
@@ -154,7 +160,7 @@ def safe_delete(path, entry_files):
         raise RuntimeError("REFUSED delete (not a plain listed file): %s" % path)
     size = os.path.getsize(path)
     os.remove(path)
-    log("PURGED %.2f GB  %s" % (size / 1e9, os.path.relpath(path, HOLD_ORIG)))
+    log("Freed old backup copy (%.2f GB): %s" % (size / 1e9, os.path.relpath(path, HOLD_ORIG)))
 
 
 def purge_holding(hold_gb, need_gb=0.0):
@@ -385,6 +391,78 @@ def process(video, args, info=None):
                                              ", ".join("%s %s" % (l, layout(s)) for _, s, l in picks))
 
 
+def verify_remux(orig_info, new_path):
+    new = probe(new_path)
+    od, nd = float(orig_info["format"]["duration"]), float((new.get("format") or {}).get("duration", 0))
+    if abs(od - nd) > 1.0:
+        return "duration %.1f vs %.1f" % (nd, od)
+    def kinds(streams):
+        c = {}
+        for s in streams:
+            if s["codec_type"] != "data" and not s.get("disposition", {}).get("attached_pic"):
+                c[s["codec_type"]] = c.get(s["codec_type"], 0) + 1
+        return c
+    if kinds(orig_info["streams"]) != kinds(new["streams"]):
+        return "streams %s vs %s" % (kinds(new["streams"]), kinds(orig_info["streams"]))
+    if os.path.getsize(new_path) < 0.9 * int(orig_info["format"]["size"]):   # mkv overhead is smaller than avi's
+        return "much smaller than original"
+    for sel in ["0:v:0"] + ["0:a:%d" % i for i, _ in enumerate(s for s in new["streams"] if s["codec_type"] == "audio")]:
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(max(0, od - 20)), "-i", new_path, "-map", sel,
+                            "-f", "null", "-"], capture_output=True, text=True, errors="replace", timeout=600)
+        if r.returncode != 0 or "rror" in r.stderr:
+            return "tail decode failed on %s: %s" % (sel, r.stderr.strip()[:200])
+    return None
+
+
+def convert_avi(avi, args):
+    """Repack an .avi into an .mkv next to it (streams copied untouched), verify, original .avi -> holding."""
+    info = probe(avi)
+    try:
+        dur, size = float(info["format"]["duration"]), int(info["format"]["size"])
+    except (KeyError, ValueError, TypeError):
+        return "skip", "unreadable: re-download"
+    if size < 50e6 or dur < 600:
+        return "skip", "too small to be a whole film (%.0f MB, %.0f min): re-download" % (size / 1e6, dur / 60)
+    d, name = os.path.dirname(avi), os.path.basename(avi)
+    mkv_name = os.path.splitext(name)[0] + ".mkv"
+    mkv = os.path.join(d, mkv_name)
+    if os.path.exists(mkv):
+        return "skip", "an .mkv with the same name already exists"
+    if args.dry_run:
+        return "dry", "would repack to .mkv (%.1f GB)" % (size / 1e9)
+    need = args.min_free_gb + size / 1e9 * 1.2
+    if free_gb() < need:
+        purge_holding(args.hold_gb, need)
+        if free_gb() < need:
+            return "stop", "free %.0f GB < needed %.0f GB" % (free_gb(), need)
+    vcodec = next((s.get("codec_name") for s in info["streams"] if s["codec_type"] == "video"), "")
+    bsf = ["-bsf:v", "mpeg4_unpack_bframes"] if vcodec == "mpeg4" else []
+    tmp = os.path.join(d, "." + mkv_name + ".cinema-tmp.mkv")
+    staged = size / 1e9 <= STAGE_MAX_GB and shutil.disk_usage(os.path.expanduser("~")).free / 1e9 > size / 1e9 * 2 + 5
+    out = os.path.join(STAGE, "remux.%d.mkv" % os.getpid()) if staged else tmp
+    if staged:
+        os.makedirs(STAGE, exist_ok=True)
+    t0 = time.time()
+    r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-fflags", "+genpts", "-i", avi, "-map", "0", "-c", "copy"]
+                       + bsf + [out], capture_output=True, text=True, errors="replace")
+    if staged:
+        if r.returncode == 0:
+            shutil.copyfile(out, tmp)
+        if os.path.exists(out) and os.path.dirname(out) == STAGE:
+            os.remove(out)                     # staging copy on the Mac SSD only
+    if r.returncode != 0:
+        if os.path.exists(tmp):
+            remove_own_temp(tmp)
+        return "fail", "repack: " + r.stderr.strip()[-300:]
+    problem = verify_remux(info, tmp)
+    if problem:
+        remove_own_temp(tmp)
+        return "fail", "repack verify: " + problem
+    move_to_holding([avi] + sidecars_of(avi), os.path.relpath(mkv, DRIVE))
+    os.rename(tmp, mkv)
+    return "done", "%.1f GB repacked in %ds" % (size / 1e9, time.time() - t0)
+
+
 def recover():
     """A crash between the two renames leaves the film's path empty. Put the new copy (or the original) back."""
     for e in manifest_entries():
@@ -397,6 +475,8 @@ def recover():
             os.rename(tmp, video)
             log("RECOVERED (new copy put in place) %s" % e["item"])
         elif e["files"] and os.path.exists(e["files"][0]):
+            if e["files"][0].lower().endswith(".avi") and not video.lower().endswith(".avi"):
+                video = os.path.splitext(video)[0] + ".avi"     # crash mid-repack: put the .avi back as .avi
             os.rename(e["files"][0], video)
             log("RECOVERED (original put back) %s" % e["item"])
 
@@ -431,10 +511,11 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", choices=["movies", "tv"])
     ap.add_argument("--path")
-    ap.add_argument("--hold-gb", type=float, default=0 if LAPTOP else 50)
+    ap.add_argument("--hold-gb", type=float, default=0)
     ap.add_argument("--min-free-gb", type=float, default=5 if LAPTOP else 40)
     ap.add_argument("--laptop", action="store_true", help="~/Movies + ~/TV instead of the drive")
     ap.add_argument("--estimate", action="store_true", help="only list what needs doing and how long it would take")
+    ap.add_argument("--purge-only", action="store_true", help="free held originals down to --hold-gb, then stop")
     args = ap.parse_args()
     if another_instance_running():
         sys.exit("ALREADY RUNNING on %s (another window or the overnight run). Progress: tail -3 \"%s\"" % (
@@ -445,6 +526,11 @@ def main():
     take_lock()
     os.makedirs(HOLD_ORIG, exist_ok=True)
     recover()
+    if args.purge_only:
+        before = free_gb()
+        purge_holding(args.hold_gb)
+        log("=== purge-only: freed %.1f GB of held originals, free now %.0f GB" % (free_gb() - before, free_gb()))
+        return
     roots = [ROOTS[args.only]] if args.only else [ROOTS["movies"], ROOTS["tv"]]
     if args.path:
         roots = [args.path]
@@ -462,6 +548,23 @@ def main():
                     todo.append(os.path.join(dp, f))
                 elif low.endswith(SKIP_EXTS):
                     skipped_ext.append(os.path.join(dp, f))
+    # AVI: repack to mkv first (lossless), then the mkv joins the to-do list like any other film.
+    avis = [p for p in skipped_ext if p.lower().endswith(".avi")]
+    skipped_ext = [p for p in skipped_ext if not p.lower().endswith(".avi")]
+    for k, a in enumerate(avis, 1):
+        try:
+            st, msg = convert_avi(a, args) if not args.estimate else ("dry", "would repack to .mkv")
+        except Exception as e:
+            st, msg = "fail", "exception: %s" % e
+            if "REFUSED" in str(e):
+                log("SAFETY STOP: " + str(e))
+                return
+        if st != "skip" or not os.path.exists(os.path.splitext(a)[0] + ".mkv"):
+            log("%-4s AVI [%d/%d] %s | %s" % (st.upper(), k, len(avis), os.path.relpath(a, DRIVE), msg))
+        if st == "done":
+            todo.append(os.path.splitext(a)[0] + ".mkv")
+        if st == "stop":
+            break
     # Fast skip: items recorded as done (same size, current mix) are not opened at all. Others are probed once.
     idx = index_load()
     work, fast = [], 0

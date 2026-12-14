@@ -121,8 +121,9 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - **Laptop:** double-click `Normalize Laptop Movies.command` in `~/Movies` (was "Normalize Audio") (`--laptop`: ~/Movies + ~/TV, skips CapCut/Final
   Cut). No holding folder (laptop space is tight): original replaced only after the new copy verifies. Films moved
   to the drive afterwards are recognised as done (file tag `cinema_dialogue_mix`).
-- **Safety (drive):** originals + old sidecars go to `/Volumes/Backup Plus/.embed-holding/originals` (rolling 50 GB,
-  only oldest verified entries purged via safe_delete). Log: `.embed-holding/embed-run.log`. Lock: `run.lock`.
+- **Safety (drive):** originals + old sidecars go to `/Volumes/Backup Plus/.embed-holding/originals` and are freed
+  right after the new copy verifies (--hold-gb 0, user's choice 2026-12-14; was rolling 50 GB), via safe_delete.
+  `--purge-only` empties it. Log: `.embed-holding/embed-run.log`. Lock: `run.lock`.
   Fast skip: `done-index.json` (done items never reopened). Learned speed (s/GB) is stored there for estimates.
 - **Measure/tune tools:** `scripts/mix-compare.py`, `immersion-test.py`, `loudness_estimate.py`,
   `find-dynamic-scene.py`, `make-ab-clips.sh` (clips at ONE fixed level, -24.8 LUFS, every round).
@@ -130,8 +131,8 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
   + command in `/Volumes/Backup Plus/Archive/Jellyfin tools until 2026-12-13/`. `scripts/process-downloads.sh` and
   `scripts/auto-normalize.sh` (LaunchAgent com.jellyfin.normalize; finds nothing since the path has a space) are
   still sidecar-era.
-- **Known:** .avi/.ts/.wmv/.mpg keep sidecars (can't hold the track). LOST S04E05 "The Constant" is damaged
-  (breaks at ~1:37) and has no track; needs a new copy. 12 Angry Men + Tokyo.sora were replaced 2026-12-14 (broken
+- **Known:** .avi is repacked to .mkv first (lossless, 2026-12-14); .ts/.wmv/.mpg still skipped. Incomplete files
+  moved to the drive Trash 2026-12-14, to re-download: LOST S04E05 "The Constant", Godzilla vs Biollante (1990). 12 Angry Men + Tokyo.sora were replaced 2026-12-14 (broken
   copies in `.embed-holding/originals/_damaged-replaced/`). Locked (uchg) files and overlong-data files are handled.
 - **Integrity audit (2026-12-14, paused at 454/1491 at the user's request):** `scripts/audit-library-integrity.py`
   (resumable; `--recheck` re-audits flagged files; results `.embed-holding/integrity-audit.tsv`). First pass flags
