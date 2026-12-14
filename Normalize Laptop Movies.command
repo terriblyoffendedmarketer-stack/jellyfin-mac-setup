@@ -1,10 +1,11 @@
 #!/bin/bash
-# Normalize Audio.command — Double-click to give NEW films/episodes on the LAPTOP (~/Movies and ~/TV) the
+# Normalize Laptop Movies.command — Double-click to give NEW films/episodes on the LAPTOP (~/Movies and ~/TV) the
+# (Renamed from "Normalize Audio.command" on 2026-12-14 so it is clearly the laptop one, not the hard drive one.)
 # "Cinema Dialogue" track (clearer dialogue, same immersion) INSIDE the file. Use it for films you download to the
 # laptop first; when you later move them to the hard drive, the drive run sees they're done and skips them.
 # Films already done are skipped without being opened. Shows a time estimate before starting and "~time left".
 #
-# Usage: double-click in Finder (~/Movies), or: bash ~/Movies/"Normalize Audio.command"
+# Usage: double-click in Finder (~/Movies), or: bash ~/Movies/"Normalize Laptop Movies.command"
 # Requires: ffmpeg/ffprobe (Homebrew), ~/jellyfin-mac-setup/scripts.
 #
 # Gotchas:

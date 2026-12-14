@@ -117,7 +117,7 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
   Bump MIX_VERSION to redo everything (older-mix files are rebuilt from their untouched original track).
 - **Drive:** double-click `Normalize Hard Drive.command` (copies in `~/Movies` and on the drive root). Movies / TV /
   both / estimate-only. Shows items to do + time estimate, then "~time left" per item. If a run is going, shows progress.
-- **Laptop:** double-click `Normalize Audio.command` in `~/Movies` (`--laptop`: ~/Movies + ~/TV, skips CapCut/Final
+- **Laptop:** double-click `Normalize Laptop Movies.command` in `~/Movies` (was "Normalize Audio") (`--laptop`: ~/Movies + ~/TV, skips CapCut/Final
   Cut). No holding folder (laptop space is tight): original replaced only after the new copy verifies. Films moved
   to the drive afterwards are recognised as done (file tag `cinema_dialogue_mix`).
 - **Safety (drive):** originals + old sidecars go to `/Volumes/Backup Plus/.embed-holding/originals` (rolling 50 GB,
