@@ -62,6 +62,8 @@ def check(words, srt):
         cands = [k for k, (ts, w) in enumerate(words[:-1]) if abs(ts - start) <= 4 and w == toks[0] and words[k+1][1] == toks[1]]
         if len(cands) == 1:
             deltas.append(start - words[cands[0]][0])
+            if os.environ.get("SHOW") and abs(deltas[-1]) > 0.3:
+                print("   %+.2f s  at %d:%02d  %s" % (deltas[-1], start // 60, start % 60, text[:60]))
     if not deltas:
         return "no lines matched"
     a = [abs(d) for d in deltas]
