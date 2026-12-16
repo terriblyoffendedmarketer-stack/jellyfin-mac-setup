@@ -20,6 +20,9 @@
 #   The first version picked a shift per line at "jumps" and scrambled 20 They Live lines (overlaps, lines
 #   vanishing into the next one). Real jumps (different cut) are left to the heavy subsync tool.
 # - Line-exact timing is a second pass: fine.py (Automatic-subtitle-sync) on a voice-track speech.json.
+# - Per-10-min chunks: keep a chunk's own shift only if it is a clear peak (score >= 0.30, not at the search edge,
+#   >= 0.05 better than the overall shift). The first scan read end credits as "-30 s drift" on 100+ films,
+#   including subtitles inside the film file. SUBCHECK_TSV / SUBCHECK_LIST env: other results file / only these films.
 # - Score = share of subtitle time over speech. A wrong file (other film/cut) peaks low everywhere: score < 0.45 = suspect.
 import json, os, re, subprocess, sys, tempfile
 import numpy as np
@@ -70,6 +73,15 @@ def best_shift(mask, lines, rng=90.0):
     return best[0], best[1] / tot
 
 
+def score_at(mask, lines, sh):
+    sub = np.zeros(len(mask), dtype=np.float32)
+    for a, b in lines:
+        i, j = int((a + sh) / STEP), int((b + sh) / STEP) + 1
+        sub[max(0, i):max(0, min(len(mask), j))] = 1
+    tot = sum(int(b / STEP) + 1 - int(a / STEP) for a, b in lines)
+    return float((mask * sub).sum()) / max(1, tot)
+
+
 def measure(mask, lines):
     """-> (verdict, overall shift, match score, [(minute, shift, score)])"""
     if not lines:
@@ -79,7 +91,12 @@ def measure(mask, lines):
     for c0 in range(0, int(len(mask) * STEP), 600):
         part = [(a, b) for a, b in lines if c0 <= a < c0 + 600]
         if len(part) >= 15:
-            o, s = best_shift(mask, part, 30.0 + abs(off))
+            rng = 30.0 + abs(off)
+            o, s = best_shift(mask, part, rng)
+            # a chunk only gets its own shift when that shift is a clear, real peak: weak matches (end credits,
+            # music, few lines) and hits at the search edge just mean "no better answer" -> overall shift
+            if s < 0.30 or abs(abs(o) - rng) < 1.0 or s - score_at(mask, part, off) < 0.05:
+                o = off
             chunks.append((c0 // 60, o, s))
     offs = [o for _, o, _ in chunks]
     if all(abs(o) <= 0.5 for o in offs) and abs(off) <= 0.5:
@@ -194,7 +211,8 @@ def fix_one(mask, srt):
 
 # ---------- library scan ----------
 VIDEO = (".mkv", ".mp4", ".m4v", ".avi")
-TSV = "/Volumes/Backup Plus/.embed-holding/subtitle-check.tsv"
+TSV = os.environ.get("SUBCHECK_TSV", "/Volumes/Backup Plus/.embed-holding/subtitle-check.tsv")
+ONLY = os.environ.get("SUBCHECK_LIST")          # optional file of film paths: scan only these
 
 
 def films(root):
@@ -225,6 +243,9 @@ def scan(root, do_fix):
     if os.path.exists(TSV):
         done = {l.split("\t")[1] for l in open(TSV) if "\t" in l}
     todo = [f for f in films(root) if f not in done]
+    if ONLY:
+        keep = {l.rstrip("\n") for l in open(ONLY, encoding="utf-8")}
+        todo = [f for f in todo if f in keep]
     print("%d films to check (%d already done)" % (len(todo), len(done)), flush=True)
     for n, film in enumerate(todo, 1):
         if not os.path.isdir(root):
