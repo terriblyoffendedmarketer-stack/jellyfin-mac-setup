@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T17:49:15Z",
+  "synced_at": "2026-12-16T17:54:19Z",
   "drive_online": true,
   "total_count": 643,
   "items": [
@@ -2273,14 +2273,13 @@
         "Action"
       ],
       "rating": 7.124,
-      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 2 of 2.mp4",
-      "jellyfin_id": "625509b2aedf0ab9fc15de2a0c9b58d7",
+      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2006)/Daisy (2006).mp4",
+      "jellyfin_id": "9515c4f87a9b867ed47bfc560bc86e86",
       "locations": [
         "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 1 of 2.mp4",
-        "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 2 of 2.mp4"
+        "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2006)/Daisy (2006).mp4"
       ]
     },
     {
@@ -5539,14 +5538,13 @@
         "Drama"
       ],
       "rating": 8.015,
-      "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Late Spring (1949)/Late.Spring.1949.720p.BluRay.x264-[YTS.AM].mp4",
+      "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT.mp4",
       "jellyfin_id": "1ee2bbaf70d1b01556055e6dd96a5093",
       "locations": [
         "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Parallel cinema/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT.mp4",
-        "/Volumes/Backup Plus/All Movies/Parallel cinema/Late Spring (1949)/Late.Spring.1949.720p.BluRay.x264-[YTS.AM].mp4"
+        "/Volumes/Backup Plus/All Movies/Parallel cinema/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT.mp4"
       ]
     },
     {
@@ -6391,14 +6389,13 @@
         "Science Fiction"
       ],
       "rating": 7.028,
-      "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mothra (1964) [C4].mkv",
+      "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mothra (1964).mkv",
       "jellyfin_id": "790adbd1f5ea8b78952c3ae1d91a5558",
       "locations": [
         "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mothra (1964).mkv",
-        "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mothra (1964) [C4].mkv"
+        "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mothra (1964).mkv"
       ]
     },
     {
@@ -8782,19 +8779,18 @@
       "year": 2011,
       "type": "Movie",
       "genres": [
+        "Horror",
         "Comedy",
         "Fantasy",
-        "Horror",
         "Romance"
       ],
-      "rating": 7.5,
+      "rating": 7.425,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Spellbound (2011)/Spellbound (2011).mp4",
-      "jellyfin_id": "d72f0e0559c7f1acc7369ecf43515f8d",
+      "jellyfin_id": "e7d29c211530e252d3ed854c962b7a80",
       "locations": [
         "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Asian Movies/Spellbound (2011)/Spellbound(2011).mp4",
         "/Volumes/Backup Plus/All Movies/Asian Movies/Spellbound (2011)/Spellbound (2011).mp4"
       ]
     },
