@@ -141,6 +141,10 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
   handler_name from the release tool; may have surfaced after our remux) -> could rename to "Original" (remux each mp4).
   (2) Cinema Dialogue sometimes feels like it loses background ambience -> check with mix-compare.py on such a scene.
   (3) Chrome/Jellyfin web plays the non-default mp4 audio track silent; VLC fine (browser can't switch mp4 tracks).
+  Chrome can't decode AC3 (Cinema Dialogue) -> Jellyfin transcodes there: subs ~0.5-1 s off, subs drop on track switch.
+  6 films still carry an embedded sidecar-era "Normalized Stereo" track (Summer Ghost, Josee, Canola, Boiling Point,
+  Being John Malkovich, Big Trouble); 14 more have an untitled 2nd stereo track (likely the release's). Cinema
+  Dialogue is always built from the FIRST track of each language = the original.
 - **Integrity audit (2026-12-14, paused at 454/1491 at the user's request):** `scripts/audit-library-integrity.py`
   (resumable; `--recheck` re-audits flagged files; results `.embed-holding/integrity-audit.tsv`). First pass flags
   are mostly false alarms (fixed in the script); no film was truncated.
