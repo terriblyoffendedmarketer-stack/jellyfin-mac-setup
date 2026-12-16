@@ -137,6 +137,10 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - **Known:** .avi is repacked to .mkv first (lossless, 2026-12-14); .ts/.wmv/.mpg still skipped. Incomplete files
   moved to the drive Trash 2026-12-14, to re-download: LOST S04E05 "The Constant", Godzilla vs Biollante (1990). 12 Angry Men + Tokyo.sora were replaced 2026-12-14 (broken
   copies in `.embed-holding/originals/_damaged-replaced/`). Locked (uchg) files and overlong-data files are handled.
+- **Open (user, 2026-12-16):** (1) original tracks show odd names in Jellyfin ("GPAC ISO Audio Handler" = mp4
+  handler_name from the release tool; may have surfaced after our remux) -> could rename to "Original" (remux each mp4).
+  (2) Cinema Dialogue sometimes feels like it loses background ambience -> check with mix-compare.py on such a scene.
+  (3) Chrome/Jellyfin web plays the non-default mp4 audio track silent; VLC fine (browser can't switch mp4 tracks).
 - **Integrity audit (2026-12-14, paused at 454/1491 at the user's request):** `scripts/audit-library-integrity.py`
   (resumable; `--recheck` re-audits flagged files; results `.embed-holding/integrity-audit.tsv`). First pass flags
   are mostly false alarms (fixed in the script); no film was truncated.
