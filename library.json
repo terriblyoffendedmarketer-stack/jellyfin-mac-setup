@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-16T17:28:40Z",
+  "synced_at": "2026-12-16T17:33:44Z",
   "drive_online": true,
-  "total_count": 644,
+  "total_count": 643,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -2264,32 +2264,22 @@
       ]
     },
     {
-      "name": "Daisy Part 1 of 2",
-      "year": 2015,
+      "name": "Daisy",
+      "year": 2006,
       "type": "Movie",
-      "genres": [],
-      "rating": null,
-      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 1 of 2.mp4",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Action"
+      ],
+      "rating": 7.124,
+      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 2 of 2.mp4",
       "jellyfin_id": "625509b2aedf0ab9fc15de2a0c9b58d7",
       "locations": [
         "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 1 of 2.mp4"
-      ]
-    },
-    {
-      "name": "Daisy Part 2 of 2",
-      "year": 2015,
-      "type": "Movie",
-      "genres": [],
-      "rating": null,
-      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 2 of 2.mp4",
-      "jellyfin_id": "829f1742e5f7893dde9dd78bc8c2711a",
-      "locations": [
-        "drive"
-      ],
-      "paths": [
+        "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 1 of 2.mp4",
         "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2009)/Daisy Part 2 of 2.mp4"
       ]
     },
@@ -2911,6 +2901,23 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Parallel cinema/Eraserhead (1977)/Eraserhead.1977.720p.BluRay.X264.YIFY.mp4"
+      ]
+    },
+    {
+      "name": "Erin Brockovich",
+      "year": 2000,
+      "type": "Movie",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.431,
+      "path": "/Volumes/Backup Plus/All Movies/Movies in General/Erin Brockavich (2000)/Erin.Brockovich.2000.BRRip.YIFY.mkv",
+      "jellyfin_id": "685793a3ca197602e625328cb238c583",
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/All Movies/Movies in General/Erin Brockavich (2000)/Erin.Brockovich.2000.BRRip.YIFY.mkv"
       ]
     },
     {
@@ -5110,25 +5117,6 @@
       ]
     },
     {
-      "name": "Josee",
-      "year": 2020,
-      "type": "Movie",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Romance"
-      ],
-      "rating": 8.27,
-      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Josee (2020) Korean/Josee (2020) Korean.mp4",
-      "jellyfin_id": "1f458d8f69d57bb6c078e57346f8ee09",
-      "locations": [
-        "drive"
-      ],
-      "paths": [
-        "/Volumes/Backup Plus/All Movies/Asian Movies/Josee (2020) Korean/Josee (2020) Korean.mp4"
-      ]
-    },
-    {
       "name": "Josee, the Tiger and the Fish",
       "year": 2003,
       "type": "Movie",
@@ -5162,6 +5150,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Anime movies/Josee to Sakana-tachi (2020)/Josee to Sakana-tachi (2020).mkv"
+      ]
+    },
+    {
+      "name": "Josée",
+      "year": 2020,
+      "type": "Movie",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "rating": 7.2,
+      "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Josee (2020) Korean/Josee (2020) Korean.mp4",
+      "jellyfin_id": "1f458d8f69d57bb6c078e57346f8ee09",
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/All Movies/Asian Movies/Josee (2020) Korean/Josee (2020) Korean.mp4"
       ]
     },
     {
@@ -9139,24 +9145,6 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Terror of  Mechagodzilla (1977).mkv"
-      ]
-    },
-    {
-      "name": "The 40 Year Old Virgin",
-      "year": 2005,
-      "type": "Movie",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "rating": 6.427,
-      "path": "/Volumes/Backup Plus/All Movies/Movies in General/Erin Brockavich (2000)/Erin.Brockovich.2000.BRRip.YIFY.mkv",
-      "jellyfin_id": "685793a3ca197602e625328cb238c583",
-      "locations": [
-        "drive"
-      ],
-      "paths": [
-        "/Volumes/Backup Plus/All Movies/Movies in General/Erin Brockavich (2000)/Erin.Brockovich.2000.BRRip.YIFY.mkv"
       ]
     },
     {
