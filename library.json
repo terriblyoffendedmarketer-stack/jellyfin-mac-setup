@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-16T19:10:35Z",
+  "synced_at": "2026-12-16T19:15:42Z",
   "drive_online": true,
   "total_count": 643,
   "items": [
@@ -562,7 +562,7 @@
       "genres": [
         "Comedy"
       ],
-      "rating": 7.308,
+      "rating": 7.304,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Airplane/Airplane.mkv",
       "jellyfin_id": "bc9bdb5fe5d385ddb1f48cbdbe637ffc",
       "locations": [
