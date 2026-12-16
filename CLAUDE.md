@@ -66,6 +66,7 @@ When making changes: commit, push, create PR (NOT draft), squash merge it immedi
 - `film_comments.json`: curated comments for each film (471 films, 10 categories)
 - `sync-library.sh`: queries Jellyfin API, exports to `library.json`, regenerates HTML
   - Run manually: `./sync-library.sh --push`
+  - 2026-12-16: stuck since 12-12 ("Argument list too long": item JSON passed as argv). Now via temp file; fails loudly.
   - Auto-runs after library scan in both `jellyfin-start` (Mac) and `termux-jellyfin-start` (phone)
   - Mac LaunchAgent (`com.jellyfin.librarysync.plist`) syncs every 5 min while Jellyfin is running
   - Script silently exits (exit 0) if Jellyfin is not running — safe for background/cron use
@@ -125,6 +126,8 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
   right after the new copy verifies (--hold-gb 0, user's choice 2026-12-14; was rolling 50 GB), via safe_delete.
   `--purge-only` empties it. Log: `.embed-holding/embed-run.log`. Lock: `run.lock`.
   Fast skip: `done-index.json` (done items never reopened). Learned speed (s/GB) is stored there for estimates.
+- **Subtitle check:** `scripts/measure-sub-offset.py <film>` (run with the Automatic-subtitle-sync venv): offset per
+  10 min for every .srt next to a film and inside it. IN SYNC / OFFSET / DRIFT / MIXED / EMPTY.
 - **Measure/tune tools:** `scripts/mix-compare.py`, `immersion-test.py`, `loudness_estimate.py`,
   `find-dynamic-scene.py`, `make-ab-clips.sh` (clips at ONE fixed level, -24.8 LUFS, every round).
 - **Old sidecar tools:** archived in `archive/2026-12-13 sidecar era/` (+ the older clone's `scripts/`); old drive app

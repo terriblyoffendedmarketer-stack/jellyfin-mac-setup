@@ -60,10 +60,14 @@ log "Authenticated as $JELLYFIN_USER"
 
 # Fetch library
 log "Fetching library..."
-RAW_ITEMS=$(curl -sf "$JELLYFIN_URL/Users/$USER_ID/Items?Recursive=true&IncludeItemTypes=Movie,Series&Fields=Path,Genres,CommunityRating,ProductionYear,Overview&SortBy=SortName&SortOrder=Ascending&Limit=10000" \
-    -H "X-Emby-Token: $ACCESS_TOKEN" 2>/dev/null)
+# The list goes through a temp file: passed as an argument it outgrew macOS's limit on 2026-12-12
+# ("Argument list too long"), library.json silently stopped updating and new films never showed.
+RAW_FILE=$(mktemp -t jellyfin-items)
+trap 'rm -f "$RAW_FILE"' EXIT
+curl -sf "$JELLYFIN_URL/Users/$USER_ID/Items?Recursive=true&IncludeItemTypes=Movie,Series&Fields=Path,Genres,CommunityRating,ProductionYear,Overview&SortBy=SortName&SortOrder=Ascending&Limit=10000" \
+    -H "X-Emby-Token: $ACCESS_TOKEN" -o "$RAW_FILE" 2>/dev/null
 
-if [ -z "$RAW_ITEMS" ]; then
+if [ ! -s "$RAW_FILE" ]; then
     log "Error: Failed to fetch library items"
     exit 1
 fi
@@ -71,7 +75,7 @@ log "Library fetched"
 
 # Build library.json
 log "Building library.json..."
-python3 << 'PYEOF' - "$RAW_ITEMS" "$LIBRARY_JSON"
+python3 << 'PYEOF' - "$RAW_FILE" "$LIBRARY_JSON" || { log "Error: building library.json failed (list NOT updated)"; exit 1; }
 import json, os, sys
 
 # The list must ALWAYS include the hard-drive films, whatever mode Jellyfin is in:
@@ -79,7 +83,7 @@ import json, os, sys
 # - drive plugged in but Jellyfin returns no drive films (e.g. the Movies library went missing, Oct 2026): keep them too
 # Films found in more than one place (laptop + drive) are listed once with all locations.
 DRIVE = "/Volumes/Backup Plus"
-raw = json.loads(sys.argv[1])
+raw = json.load(open(sys.argv[1]))
 output_path = sys.argv[2]
 items = raw.get("Items", [])
 
