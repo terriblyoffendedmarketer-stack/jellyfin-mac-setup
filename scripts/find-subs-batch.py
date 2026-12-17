@@ -6,6 +6,9 @@
 #        JF_TOKEN=... JF_USER=... caffeinate -i $PY scripts/find-subs-batch.py
 # Requires: find-subs.py and its venv; OpenSubtitles reachable.
 # Gotchas:
+# - The venv python reparents under caffeinate: killing the caffeinate PID leaves the batch running.
+#   Stop it by the python PID (pgrep -f find-subs-batch.py, the one whose parent is caffeinate or 1).
+# - Non-English films: only release-matched candidates can be judged (VAD timing); no word-level fix.
 # - Films whose only subtitles are inside the file and measure IN SYNC are skipped (a new .srt would only duplicate).
 # - Wait for fix-subs-batch.py to finish first: both write the same .srt files.
 import collections, os, subprocess, sys
