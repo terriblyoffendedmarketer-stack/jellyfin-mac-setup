@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T10:56:56Z",
+  "synced_at": "2026-12-17T11:02:01Z",
   "drive_online": true,
   "total_count": 643,
   "items": [
@@ -15,6 +15,7 @@
       "rating": 7.301,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/500 Days of Summer (HD)/(500) Days Of Summer.mp4",
       "jellyfin_id": "f037fe5e8b62456279b5a60ca0147104",
+      "tmdb_id": "19913",
       "locations": [
         "drive"
       ],
@@ -32,6 +33,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/0.5mm (2014)/0.5mm (2014).mkv",
       "jellyfin_id": "7d0b461a5bf8890073e5e83576d7e2ab",
+      "tmdb_id": "279186",
       "locations": [
         "drive"
       ],
@@ -51,6 +53,7 @@
       "rating": 7.234,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/100 Yen Love (2014)/100 Yen Love (2014).mkv",
       "jellyfin_id": "97279cee3560408ae506a734a2358ecf",
+      "tmdb_id": "314606",
       "locations": [
         "drive"
       ],
@@ -68,6 +71,7 @@
       "rating": 8.561,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/12 Angry Men (1957)/12 Angry Men 1957 1080p BluRay x264 AAC - Ozlem.mp4",
       "jellyfin_id": "635f2189bce64a442a0ff86c6d36783c",
+      "tmdb_id": "389",
       "locations": [
         "drive"
       ],
@@ -86,6 +90,7 @@
       "rating": 7.931,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/12 Years a Slave/12 Years a Slave.mp4",
       "jellyfin_id": "6f2c00a7799b47a858ae747a21166149",
+      "tmdb_id": "76203",
       "locations": [
         "drive"
       ],
@@ -105,6 +110,7 @@
       "rating": 8.047,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/1987 When The Day Comes (2017)/1987.When.The.Day.Comes.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "8e07bebb2fcb9ae10dc631a114e7b242",
+      "tmdb_id": "437103",
       "locations": [
         "drive"
       ],
@@ -123,6 +129,7 @@
       "rating": 6.249,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/2.or.3.Things.I.Know.About.Her.1967.BRRip.720p.x264-Classics/2.or.3.Things.I.Know.About.Her.1967.BRRip.720p.x264-Classics.mkv",
       "jellyfin_id": "a1a73f412fad96fbd859634f9f597a2b",
+      "tmdb_id": "8074",
       "locations": [
         "drive"
       ],
@@ -142,6 +149,7 @@
       "rating": 7.228,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/2046 (2004)/2046.2004.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "d0b57a2ad24f21c134ee03eeba206121",
+      "tmdb_id": "844",
       "locations": [
         "drive"
       ],
@@ -161,6 +169,7 @@
       "rating": 7.826,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/3-Iron (2004)/3-Iron.2004.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "35c7e4e391112ce69fdb82298b2c0a59",
+      "tmdb_id": "1280",
       "locations": [
         "drive"
       ],
@@ -180,6 +189,7 @@
       "rating": 7.29,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Byousoku 5 Centimeter (Dub)/Byousoku 5 Centimeter (Dub).mp4",
       "jellyfin_id": "7a4a51208a52c804807b72db6be6003a",
+      "tmdb_id": "38142",
       "locations": [
         "drive"
       ],
@@ -197,6 +207,7 @@
       "rating": 7.521,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/71 Into the Fire (2010)/71 Into the Fire(2010).mp4",
       "jellyfin_id": "e6dc08cad275ec496c3ad55bc55a6c3b",
+      "tmdb_id": "51200",
       "locations": [
         "drive"
       ],
@@ -216,6 +227,7 @@
       "rating": 7.436,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Bittersweet Life (2005)/A.Bittersweet.Life.2005.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "77a1567cd1cedc55131a26de02d4fff6",
+      "tmdb_id": "11344",
       "locations": [
         "drive"
       ],
@@ -233,6 +245,7 @@
       "rating": 7.281,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Brand New Life (2009)/A.Brand.New.Life.2009.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "fed04a8d96dac5015545e139190d8035",
+      "tmdb_id": "48508",
       "locations": [
         "drive"
       ],
@@ -251,6 +264,7 @@
       "rating": 8.175,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/A Clockwork Orange/A Clockwork Orange.mp4",
       "jellyfin_id": "b8739c53fa0ad5a29efd579af540cf98",
+      "tmdb_id": "185",
       "locations": [
         "drive"
       ],
@@ -270,6 +284,7 @@
       "rating": 7.025,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Dirty Carnival (2006)/A.Dirty.Carnival.2006.720p.mp4",
       "jellyfin_id": "6e1f7bdea4caff4be96d186c8cbaa573",
+      "tmdb_id": "23538",
       "locations": [
         "drive"
       ],
@@ -289,6 +304,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Gentle Breeze In The Village/A Gentle Breeze In The Village (2007).mp4",
       "jellyfin_id": "e52e8637ca6d3a6fe63e82220651d2a9",
+      "tmdb_id": "83214",
       "locations": [
         "drive"
       ],
@@ -309,6 +325,7 @@
       "rating": 7.071,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Hard Day (2014)/A.Hard.Day.2014.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "23d3657f7e7eb727ee0059622b7434b2",
+      "tmdb_id": "269494",
       "locations": [
         "drive"
       ],
@@ -328,6 +345,7 @@
       "rating": 7.343,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Man Who Was Superman (2008)/A.Man.Who.Was.Superman.2008.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "87394caddb6672c1e1b44e962455cb93",
+      "tmdb_id": "35010",
       "locations": [
         "drive"
       ],
@@ -346,6 +364,7 @@
       "rating": 7.778,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Moment To Remember (2004)/A.Moment.To.Remember.2004.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "f426063804fa43f4cb0ffc9dfc9356ef",
+      "tmdb_id": "15859",
       "locations": [
         "drive"
       ],
@@ -363,6 +382,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/A Quiet Dream (2016)/A Quiet Dream (2016).mp4",
       "jellyfin_id": "55d4dbf18cf2a13c93ab8b7761a16a7f",
+      "tmdb_id": "416727",
       "locations": [
         "drive"
       ],
@@ -382,6 +402,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/A Quiet Place (2018)/A.Quiet.Place.2018.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "59dbcb0c81bbedb92d74367ff3eb3aa6",
+      "tmdb_id": "447332",
       "locations": [
         "drive"
       ],
@@ -400,6 +421,7 @@
       "rating": 6.696,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/A Serious Man (2009) [BluRay] [1080p] [YTS.AM]/A.Serious.Man.2009.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "0f2ec8f6db60623a953d525b5a97d782",
+      "tmdb_id": "12573",
       "locations": [
         "drive"
       ],
@@ -419,6 +441,7 @@
       "rating": 8.394,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Koe no Katachi/A Silent Voice (Koe no Katachi) (Dub) .mp4",
       "jellyfin_id": "518792acec4ce5f23d71fb3f0943b1b3",
+      "tmdb_id": "378064",
       "locations": [
         "drive"
       ],
@@ -439,6 +462,7 @@
       "rating": 7.094,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Tale Of Two Sisters (2003)/A.Tale.Of.Two.Sisters.2003.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "cb58fe19e918dc5013b694ea94e496e4",
+      "tmdb_id": "4552",
       "locations": [
         "drive"
       ],
@@ -458,6 +482,7 @@
       "rating": 8.039,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Taxi Driver/A Taxi Driver.mp4",
       "jellyfin_id": "dd12b8473fff03affdd57b45af97b38e",
+      "tmdb_id": "437068",
       "locations": [
         "drive"
       ],
@@ -476,6 +501,7 @@
       "rating": 7.653,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/A Werewolf Boy (2012)/A.Werewolf.Boy.2012.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "05ac196c86a2ef343ca53713a6c0f3a8",
+      "tmdb_id": "128246",
       "locations": [
         "drive"
       ],
@@ -494,6 +520,7 @@
       "rating": 7.7,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Aamis (2019)/Aamis (2019) Assamese.mkv",
       "jellyfin_id": "3285105a31881f5f03053c7f6510cb42",
+      "tmdb_id": "569912",
       "locations": [
         "drive"
       ],
@@ -511,6 +538,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Action Drama Cut (Kannada)/PSBT India - Action... Drama... Cut...mkv",
       "jellyfin_id": "9f9cb82b500ecc5891945552c792ac1e",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -530,6 +558,7 @@
       "rating": 7.329,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Adaptation (2002) 1080p/Adaptation.2002.1080p.BluRay.H264.AAC-RARBG.mp4",
       "jellyfin_id": "cd4026fd0ca7f629354d91ca212d6e8e",
+      "tmdb_id": "2757",
       "locations": [
         "drive"
       ],
@@ -548,6 +577,7 @@
       "rating": 6.932,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Air Doll (2009)/Air.Doll.2009.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "c504f6ef236233fc117024f82258dbc5",
+      "tmdb_id": "25053",
       "locations": [
         "drive"
       ],
@@ -565,6 +595,7 @@
       "rating": 7.304,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Airplane/Airplane.mkv",
       "jellyfin_id": "bc9bdb5fe5d385ddb1f48cbdbe637ffc",
+      "tmdb_id": "813",
       "locations": [
         "drive"
       ],
@@ -580,6 +611,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Albert Pinto Ko Gussa Kyun Aata Hai (1980)/Albert Pinto Ko Gussa Kyun Aata Hai (1980).mp4",
       "jellyfin_id": "a91b3c202ee0d95d36e99f8b1e1fd699",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -598,6 +630,7 @@
       "rating": 6.975,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Alice Doesnt Live Here Anymore (1974) 1080p Martin Scorsese/Alice.Doesnt.Live.Here.Anymore.1974.1080p.BluRay.x264.AAC-LAMA.mp4",
       "jellyfin_id": "ddb83d877f874097169efbb27895ffe6",
+      "tmdb_id": "16153",
       "locations": [
         "drive"
       ],
@@ -616,6 +649,7 @@
       "rating": 6.6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/All About My Wife/All About My Wife.mp4",
       "jellyfin_id": "10d55030f72e48c1c13fbd3f35a82578",
+      "tmdb_id": "116488",
       "locations": [
         "drive"
       ],
@@ -634,6 +668,7 @@
       "rating": 7.818,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Always (2011)/Always.2011.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "a08a1b889037c0d99b31f3e7b769861e",
+      "tmdb_id": "86000",
       "locations": [
         "drive"
       ],
@@ -649,6 +684,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/TV/Amagi Brillant Park",
       "jellyfin_id": "b724b361550f5316bd6ef2f095430c66",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -666,6 +702,7 @@
       "rating": 8.327,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/American History X/American History X.mp4",
       "jellyfin_id": "61aa375785c82ac87efa6e22b53e7ec5",
+      "tmdb_id": "73",
       "locations": [
         "drive"
       ],
@@ -683,6 +720,7 @@
       "rating": 6.928,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Anand (1971)/Anand (1971).mp4",
       "jellyfin_id": "71e2abdfa32614b3cc79744b8448f35e",
+      "tmdb_id": "26237",
       "locations": [
         "drive"
       ],
@@ -702,6 +740,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Andaz Apna Apna (1994)/Andaz Apna Apna (1994).mp4",
       "jellyfin_id": "b2b8fbc9caa59104eec0951eebde3b48",
+      "tmdb_id": "58128",
       "locations": [
         "drive"
       ],
@@ -720,6 +759,7 @@
       "rating": 8,
       "path": "/Volumes/Backup Plus/All Movies/Andrei Tarkovsky/Andrei Rublev (1966)/Andrei.Rublev.1966.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "d234e916b975f8c085497fb875b19090",
+      "tmdb_id": "895",
       "locations": [
         "drive"
       ],
@@ -739,6 +779,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Antarctica A Year on Ice (2013)/Antarctica.A.Year.on.Ice.2013.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "90afdb60c6121a7f9468093402d70876",
+      "tmdb_id": "201132",
       "locations": [
         "drive"
       ],
@@ -756,6 +797,7 @@
       "rating": 7.846,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Aparajito (1956)/Aparajito.1956.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "569016e275ceffac4570a449f8bf79bf",
+      "tmdb_id": "897",
       "locations": [
         "drive"
       ],
@@ -774,6 +816,7 @@
       "rating": 8.268,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Apocalypse Now (1979)/Apocalypse.Now (1979).mp4",
       "jellyfin_id": "37d0c1a77dab3cdef62f303782264b08",
+      "tmdb_id": "28",
       "locations": [
         "drive"
       ],
@@ -793,6 +836,7 @@
       "rating": 5.316,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Apollo 18 (2011)/Apollo 18 (2011)  m-HD  720p  Hindi  Eng  BHATTI87.mkv",
       "jellyfin_id": "57f6566804020ac8e9bd52d87227a036",
+      "tmdb_id": "50357",
       "locations": [
         "drive"
       ],
@@ -811,6 +855,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Architecture 101 (2012)/Architecture 101 (2012).mp4",
       "jellyfin_id": "03f4ab8a1b8bdda617e593e33350ee80",
+      "tmdb_id": "107235",
       "locations": [
         "drive"
       ],
@@ -829,6 +874,7 @@
       "rating": 7.287,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Argo (2012)/Argo.2012.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "9ae53042fe2ac267ecdb9b6efea2b5cf",
+      "tmdb_id": "68734",
       "locations": [
         "drive"
       ],
@@ -847,6 +893,7 @@
       "rating": 7.067,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Ashes Of Time (1994)/Ashes.Of.Time.1994.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "ad0f2fe181408baece8a1098b155882a",
+      "tmdb_id": "40751",
       "locations": [
         "drive"
       ],
@@ -862,6 +909,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/TV/Attack On Titan S2-S4",
       "jellyfin_id": "7f91d5b7c63e5ea84e8f2388e2bcb008",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -879,6 +927,7 @@
       "rating": 8.231,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Baraka (1992) [BluRay] [1080p] [YTS.AM]/Baraka.1992.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "50f6889c1584c9839f73f8fb51874a26",
+      "tmdb_id": "14002",
       "locations": [
         "drive"
       ],
@@ -898,6 +947,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Barking Dogs Never Bite (2000)/Barking.Dogs.Never.Bite.2000.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "d6390e922868d1b739ffadec7437620a",
+      "tmdb_id": "21531",
       "locations": [
         "drive"
       ],
@@ -917,6 +967,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Be With You (2018)/Be.With.You.2018.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "e65b29034ecbf9066260dce46d1fc77a",
+      "tmdb_id": "499028",
       "locations": [
         "drive"
       ],
@@ -937,6 +988,7 @@
       "rating": 7.066,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Beasts That Cling To The Straw (2020)/Beasts.That.Cling.To.The.Straw.2020.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "5afeabc228aed68ab2c8fde51a7022ad",
+      "tmdb_id": "571648",
       "locations": [
         "drive"
       ],
@@ -955,6 +1007,7 @@
       "rating": 7.652,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Beauty Inside/Beauty Inside.mp4",
       "jellyfin_id": "0fd1ee52b036832bdb15cd05164af1f7",
+      "tmdb_id": "338729",
       "locations": [
         "drive"
       ],
@@ -973,6 +1026,7 @@
       "rating": 7.497,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Before Midnight (2013)/Before.Midnight.2013.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "04f68c9272e6812d2a1e23599cabac53",
+      "tmdb_id": "132344",
       "locations": [
         "drive"
       ],
@@ -991,6 +1045,7 @@
       "rating": 7.974,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Before Sunrise (1995)/Before.Sunrise.1995.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "2a9113752fc137472566f694ca4082e6",
+      "tmdb_id": "76",
       "locations": [
         "drive"
       ],
@@ -1009,6 +1064,7 @@
       "rating": 7.809,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Before Sunset (2004)/Before.Sunset.2004.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "008fbacf266e1c83d8c2eea89d2a516a",
+      "tmdb_id": "80",
       "locations": [
         "drive"
       ],
@@ -1029,6 +1085,7 @@
       "rating": 7.233,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Begin Again (2013) [1080p]/Begin.Again.2013.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "8a4541720f14b56c064867922ab47d96",
+      "tmdb_id": "198277",
       "locations": [
         "drive"
       ],
@@ -1048,6 +1105,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Being John Malkovich (1999)/Being John Malkovich 1999 Criterion 1080p BluRay DD5.1 HEVC x265-RMTeam.mkv",
       "jellyfin_id": "27346771ea168bbdda468154723c8dca",
+      "tmdb_id": "492",
       "locations": [
         "drive"
       ],
@@ -1066,6 +1124,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Bhavesh Joshi Superhero (2018)/Bhavesh Joshi Superhero (2018).mp4",
       "jellyfin_id": "9d72ff3bd7582b79d299ec8e25b6705d",
+      "tmdb_id": "527511",
       "locations": [
         "drive"
       ],
@@ -1085,6 +1144,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Bhoothakaalam (2022)/Bhoothakaalam.mp4",
       "jellyfin_id": "ab780e03fddd34b6e064be8535fd8928",
+      "tmdb_id": "881099",
       "locations": [
         "drive"
       ],
@@ -1104,6 +1164,7 @@
       "rating": 7.757,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Big Fish (2003)/Big Fish (2003).720p.700mb.mkv",
       "jellyfin_id": "ac4dc39584ff7b73052683b8a54aa362",
+      "tmdb_id": "587",
       "locations": [
         "drive"
       ],
@@ -1124,6 +1185,7 @@
       "rating": 7.211,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Big Trouble in Little China (1986)/Big Trouble in Little China 1986 1080p BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "8899c26f700c657e002a008bb38075ce",
+      "tmdb_id": "6978",
       "locations": [
         "drive"
       ],
@@ -1143,6 +1205,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Billy Elliot (2000)/Billy Elliot (2000) [720p] [Deklok].mp4",
       "jellyfin_id": "2e4d94e5d460a8c14142ef8f72e94974",
+      "tmdb_id": "71",
       "locations": [
         "drive"
       ],
@@ -1161,6 +1224,7 @@
       "rating": 7.441,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Birdman or (The Unexpected Virtue of Ignorance)/Birdman or (The Unexpected Virtue of Ignorance).mp4",
       "jellyfin_id": "9e3fc691e8986d5ba531e11ee570221d",
+      "tmdb_id": "194662",
       "locations": [
         "drive"
       ],
@@ -1178,6 +1242,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Black (2005)/Black.2005.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "5e9bac104d51e5b04100aaf93532e478",
+      "tmdb_id": "31977",
       "locations": [
         "drive"
       ],
@@ -1196,6 +1261,7 @@
       "rating": 6.379,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Black Bag (2025)/Black.Bag.2025.1080p.MA.WEB-DL.DDP5.1.x265-NeoNoir.mkv",
       "jellyfin_id": "3c718eaacf224e53af65b6eb7f78f21a",
+      "tmdb_id": "1233575",
       "locations": [
         "drive"
       ],
@@ -1214,6 +1280,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Black Friday (2004)/Black Friday (2004).mp4",
       "jellyfin_id": "3795cd1a2434a0ce134f4ecdcd0f3800",
+      "tmdb_id": "28740",
       "locations": [
         "drive"
       ],
@@ -1233,6 +1300,7 @@
       "rating": 6.572,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Black Rain (1989) [1080p]/Black.Rain.1989.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "b2d44288147f557c5b9ee4b4ffd84a17",
+      "tmdb_id": "4105",
       "locations": [
         "drive"
       ],
@@ -1253,6 +1321,7 @@
       "rating": 7.491,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/BlacKkKlansman (2018)/BlacKkKlansman.2018.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "65cd37a7888aa575e2202fe233f0d784",
+      "tmdb_id": "487558",
       "locations": [
         "drive"
       ],
@@ -1272,6 +1341,7 @@
       "rating": 6.691,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Blade Of The Immortal (2017)/Blade.Of.The.Immortal (2017).mp4",
       "jellyfin_id": "1c326223983d6dd8485a987d57194475",
+      "tmdb_id": "426284",
       "locations": [
         "drive"
       ],
@@ -1290,6 +1360,7 @@
       "rating": 7.594,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Blade Runner 2049 (2017)/Blade.Runner.2049.2017.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "1583c3363ce3aa1f43ac5ee6562e3db4",
+      "tmdb_id": "335984",
       "locations": [
         "drive"
       ],
@@ -1309,6 +1380,7 @@
       "rating": 7.251,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Blood Simple. (1984) [BluRay] [1080p] [YTS.AM]/Blood.Simple..1984.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "73d47c69d95c16bb830a235f2fafc74d",
+      "tmdb_id": "11368",
       "locations": [
         "drive"
       ],
@@ -1327,6 +1399,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Blue.Collar.1978.1080p.BluRay.x265-RARBG/Blue.Collar.1978.1080p.BluRay.x265-RARBG.mp4",
       "jellyfin_id": "f889458ec32f89fabeb23e3743f4be31",
+      "tmdb_id": "14839",
       "locations": [
         "drive"
       ],
@@ -1345,6 +1418,7 @@
       "rating": 7.071,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Blue Is the Warmest Colour (2013)/Blue.Is.the.Warmest.Color.2013.SUBBED.WORKPRiNT.X264.AC3-PLAYNOW.mkv",
       "jellyfin_id": "d6ba08a1edd42827110aa8b8d7869b1a",
+      "tmdb_id": "152584",
       "locations": [
         "drive"
       ],
@@ -1364,6 +1438,7 @@
       "rating": 6.524,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Bob Biswas (2021)/Bob Biswas (2021.mkv",
       "jellyfin_id": "17178171a7b10ca14337ae4491796e6a",
+      "tmdb_id": "674531",
       "locations": [
         "drive"
       ],
@@ -1382,6 +1457,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Boiling.Point.2021.1080p/Boiling.Point.2021.1080p.WEBRip.1400MB.DD5.1.x264-GalaxyRG.mkv",
       "jellyfin_id": "954c6161fbd0aff47e7b1a4cc21afffa",
+      "tmdb_id": "807196",
       "locations": [
         "drive"
       ],
@@ -1400,6 +1476,7 @@
       "rating": 7.326,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Bombay (1995) Mani Ratnam/Bombay (1995) Mani Ratnam.mp4",
       "jellyfin_id": "1af053cb257b8e2828b969b836d669eb",
+      "tmdb_id": "26247",
       "locations": [
         "drive"
       ],
@@ -1418,6 +1495,7 @@
       "rating": 6.3,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Bombay Talkies (2013)/Bombay Talkies (2013).mp4",
       "jellyfin_id": "3cce36f9005e809e749d9f0dc5959ef2",
+      "tmdb_id": "190940",
       "locations": [
         "drive"
       ],
@@ -1436,6 +1514,7 @@
       "rating": 7.494,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Bonnie And Clyde (1967) 1080p/Bonnie.And.Clyde.1967.1080p.BluRay.H264.AAC-RARBG.mp4",
       "jellyfin_id": "ec9cd37d82439012df8f29b3e171eab5",
+      "tmdb_id": "475",
       "locations": [
         "drive"
       ],
@@ -1453,6 +1532,7 @@
       "rating": 7.493,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Boyhood (2014)/Boyhood.mp4",
       "jellyfin_id": "05bdab6f2c44cff7287a84939d35fcb8",
+      "tmdb_id": "85350",
       "locations": [
         "drive"
       ],
@@ -1472,6 +1552,7 @@
       "rating": 7.472,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Breathless (Jean-Luc Godard, 1960)/Breathless (Jean-Luc Godard, 1960).mkv",
       "jellyfin_id": "5322995ec892a420b41264de9538c5b5",
+      "tmdb_id": "269",
       "locations": [
         "drive"
       ],
@@ -1490,6 +1571,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Breathless (2008)/Breathless (2008).mp4",
       "jellyfin_id": "addbda3baa11294d6e93c560773b4534",
+      "tmdb_id": "31850",
       "locations": [
         "drive"
       ],
@@ -1507,6 +1589,7 @@
       "rating": 7.158,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Broker (2022)/Broker (2022).mp4",
       "jellyfin_id": "687df1f752a9bf6dbcd976d346d3b2e0",
+      "tmdb_id": "736732",
       "locations": [
         "drive"
       ],
@@ -1522,6 +1605,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shuruaat Ka Interval (2014)/Bubbles & Stars (2014).mp4",
       "jellyfin_id": "659d1e0f2288119806d69202b54a4e61",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -1541,6 +1625,7 @@
       "rating": 7.375,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Burning (2018)/Burning.2018.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "5a36d24bbddf88b8e30b2ff931cc3e56",
+      "tmdb_id": "491584",
       "locations": [
         "drive"
       ],
@@ -1560,6 +1645,7 @@
       "rating": 7.011,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Cache Hidden (2005)/Cache.Hidden.2005.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "04bb74e5697ddf683ce42b309f400a0f",
+      "tmdb_id": "445",
       "locations": [
         "drive"
       ],
@@ -1578,6 +1664,7 @@
       "rating": 8.086,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Call Me By Your Name (2017)/Call.Me.By.Your.Name.2017.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "d6f5612515efe56a4d93b3c69c251dae",
+      "tmdb_id": "398818",
       "locations": [
         "drive"
       ],
@@ -1595,6 +1682,7 @@
       "rating": 7.895,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Canola (2016)/Canola (2016).mkv",
       "jellyfin_id": "9de273e2086167dd7dbeb040cc394768",
+      "tmdb_id": "387886",
       "locations": [
         "drive"
       ],
@@ -1613,6 +1701,7 @@
       "rating": 8.002,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Casino (1995) - Martin Scorsese/Casino 1995 Remastered 1080p BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "6d97916c06bbd03659575db763c54c75",
+      "tmdb_id": "524",
       "locations": [
         "drive"
       ],
@@ -1631,6 +1720,7 @@
       "rating": 7.665,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Castaway (2000)/Cast.Away.2000.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "e610a76372cf5dc65b05cdc010d4ce75",
+      "tmdb_id": "8358",
       "locations": [
         "drive"
       ],
@@ -1650,6 +1740,7 @@
       "rating": 7.905,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Castaway On The Moon (2009)/Castaway.On.The.Moon.2009.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "c5d69b8eeb566681e8b775542f465298",
+      "tmdb_id": "18438",
       "locations": [
         "drive"
       ],
@@ -1667,6 +1758,7 @@
       "rating": 10,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Chaar Phool Hain Aur Duniya Hai (2025)/Chaar Phool Hain Aur Duniya Hai (2025).mp4",
       "jellyfin_id": "bd1d50fcaacb7b7768ff1d9c53a63352",
+      "tmdb_id": "1379874",
       "locations": [
         "drive"
       ],
@@ -1686,6 +1778,7 @@
       "rating": 8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Cheer up Mr. Lee (2019) Lee Gae-byok/Cheer up Mr. Lee (2019) Lee Gae-byok.mp4",
       "jellyfin_id": "f7477de5e5a86277c6247d575ceea6d4",
+      "tmdb_id": "570511",
       "locations": [
         "drive"
       ],
@@ -1704,6 +1797,7 @@
       "rating": 7.597,
       "path": "/Volumes/Backup Plus/TV/Chihayafuru",
       "jellyfin_id": "6a522e2e388cc226de7ef98ab4b012ba",
+      "tmdb_id": "45247",
       "locations": [
         "drive"
       ],
@@ -1723,6 +1817,7 @@
       "rating": 7.611,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Children of Men/Children of Men {2006}.mp4",
       "jellyfin_id": "6a65dc18a035874ccbec4aff5eb131c5",
+      "tmdb_id": "9693",
       "locations": [
         "drive"
       ],
@@ -1743,6 +1838,7 @@
       "rating": 7.246,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Chimes.At.Midnight.1965.REMASTERED.BDRip.x264-RedBlade[1337x][SN]/Chimes.At.Midnight.1965.REMASTERED.BDRip.x264-RedBlade.mkv",
       "jellyfin_id": "71ea36b71369e6f3bd0db9e02b72f147",
+      "tmdb_id": "986",
       "locations": [
         "drive"
       ],
@@ -1760,6 +1856,7 @@
       "rating": 6.913,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Chintu Ka Birthday (2020)/Chintu.Ka.Birthday.2020.1080p.Zee5.WEB-DL.AAC.x264.Esub-BonsaiHD.mkv",
       "jellyfin_id": "3e90a010c5e2c240858c68aa1b9789e8",
+      "tmdb_id": "652049",
       "locations": [
         "drive"
       ],
@@ -1779,6 +1876,7 @@
       "rating": 7.967,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Chungking Express (1994)/Chungking.Express.1994.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "566825ffe2102ef2d668e235d3be35d8",
+      "tmdb_id": "11104",
       "locations": [
         "drive"
       ],
@@ -1797,6 +1895,7 @@
       "rating": 7.964,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Citizen Kane (1941)/Citizen.Kane.1941.1080p.BluRay.x265-RARBG.mp4",
       "jellyfin_id": "b2f0353102fd3b23a39075a5daa4ee8a",
+      "tmdb_id": "15",
       "locations": [
         "drive"
       ],
@@ -1815,6 +1914,7 @@
       "rating": 7.192,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Citizen X [1995] HBO Film About Soviet Serial Killer/Citizen X [2005].mkv",
       "jellyfin_id": "15961af7855b124780adda1bdc0b8f25",
+      "tmdb_id": "12554",
       "locations": [
         "drive"
       ],
@@ -1833,6 +1933,7 @@
       "rating": 8.429,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/City of God (2002)/City of God[2002]DvDrip[Port]-FXG.mkv",
       "jellyfin_id": "e83b819072e7ec306c8f20b3c3bb9eb2",
+      "tmdb_id": "598",
       "locations": [
         "drive"
       ],
@@ -1850,6 +1951,7 @@
       "rating": 3.8,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/CityLights (2014)/CityLights.2014.720p.DVDRiP.999MB.ShAaNiG.com.mkv",
       "jellyfin_id": "9962eb9e3cd12d4adf4b38894f246e59",
+      "tmdb_id": "277223",
       "locations": [
         "drive"
       ],
@@ -1868,6 +1970,7 @@
       "rating": 6.28,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Claire's Camera (2017)/Claire's Camera (2017).mp4",
       "jellyfin_id": "ba21219c5756e51b8004f49bcbf87277",
+      "tmdb_id": "432507",
       "locations": [
         "drive"
       ],
@@ -1887,6 +1990,7 @@
       "rating": 7.017,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Climax.2018.BRRip.XviD.AC3-EVO[EtMovies]/Climax.2018.BRRip.XviD.AC3-EVO[EtMovies].mkv",
       "jellyfin_id": "802418e721fb65746910b4648f421d1c",
+      "tmdb_id": "507076",
       "locations": [
         "drive"
       ],
@@ -1905,6 +2009,7 @@
       "rating": 7.359,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Close Encounters of the Third Kind (1977)/Close.Encounters.of.the.Third.Kind.720p.BrRip.YIFY.mp4",
       "jellyfin_id": "4c75a59b0e6e99c2acb0a2dd1de6117a",
+      "tmdb_id": "840",
       "locations": [
         "drive"
       ],
@@ -1923,6 +2028,7 @@
       "rating": 6.896,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Cloud Atlas (2012)/Cloud.Atlas.2012.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "df4db60f28fdf1eaaf4c1de9cedbbc50",
+      "tmdb_id": "83542",
       "locations": [
         "drive"
       ],
@@ -1942,6 +2048,7 @@
       "rating": 6.72,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Cloverfield (2008) [1080p]/Cloverfield.2008.1080p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "b9e231ffd4ffdb6d9f3da555251ad52a",
+      "tmdb_id": "7191",
       "locations": [
         "drive"
       ],
@@ -1959,6 +2066,7 @@
       "rating": 7.664,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Cleo From 5 To 7/Cleo From 5 To 7.mkv",
       "jellyfin_id": "17e7bad904f5b0db2803776ced9b911d",
+      "tmdb_id": "499",
       "locations": [
         "drive"
       ],
@@ -1977,6 +2085,7 @@
       "rating": 7.207,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Coherence (2013) [1080p]/Coherence.2013.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "72799bd06a1d00fea9a97cfc76f08c8f",
+      "tmdb_id": "220289",
       "locations": [
         "drive"
       ],
@@ -1997,6 +2106,7 @@
       "rating": 6.932,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Cold Fish (2010) [1080p] [BluRay] [5.1] [YTS.MX]/Cold.Fish.2010.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "bad77d9f400fb3df8be08637fdeed18f",
+      "tmdb_id": "68341",
       "locations": [
         "drive"
       ],
@@ -2017,6 +2127,7 @@
       "rating": 8.192,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Come and See (1985)/Va e vedi - Come and See (1985) Ac3 Ita Rus Sub Ita Eng-MIRCrew.mkv",
       "jellyfin_id": "8df6a2648a25bbf98421ded6d86cfe81",
+      "tmdb_id": "25237",
       "locations": [
         "drive"
       ],
@@ -2035,6 +2146,7 @@
       "rating": 7.274,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Gui lai. Coming Home (2014)/Coming Home - Gui Lai (2014).mp4",
       "jellyfin_id": "4fb4bc3a236ca7f5b01ad27292fab32f",
+      "tmdb_id": "259943",
       "locations": [
         "drive"
       ],
@@ -2053,6 +2165,7 @@
       "rating": 5.864,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Coming Out (2000)/Coming Out (2001).mp4",
       "jellyfin_id": "ff9968cc5406e316d91eb2f852a7bd60",
+      "tmdb_id": "195807",
       "locations": [
         "drive"
       ],
@@ -2071,6 +2184,7 @@
       "rating": 6.324,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Coming Soon (2008)/Coming.Soon.2008.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6bc36c134e45cd8ab20dc2b00255c5b8",
+      "tmdb_id": "16313",
       "locations": [
         "drive"
       ],
@@ -2088,6 +2202,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Seemabaddha (1971)/Seemabaddha (1971).mp4",
       "jellyfin_id": "af47ee997ec021a7696aaa5f0a8f75d5",
+      "tmdb_id": "45940",
       "locations": [
         "drive"
       ],
@@ -2107,6 +2222,7 @@
       "rating": 7.581,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Confessions (2010)/Confessions.2010.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "5547cffc3103cf0dd0aa57e6659b6595",
+      "tmdb_id": "54186",
       "locations": [
         "drive"
       ],
@@ -2126,6 +2242,7 @@
       "rating": 7.924,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Coraline (2009)/Coraline.2009.BluRay.720p.x264.YIFY.mp4",
       "jellyfin_id": "b2a630bd8f7a90c03e5fcb576fa4ccfb",
+      "tmdb_id": "14836",
       "locations": [
         "drive"
       ],
@@ -2143,6 +2260,7 @@
       "rating": 6.93,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Court (2014)/Court.2014.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "021d82b101ac1ff1e8a9a5fd6990be64",
+      "tmdb_id": "290815",
       "locations": [
         "drive"
       ],
@@ -2163,6 +2281,7 @@
       "rating": 8.499,
       "path": "/Volumes/Backup Plus/TV/Cowboy Bebop",
       "jellyfin_id": "80192378883976bea7b30482b06a5737",
+      "tmdb_id": "30991",
       "locations": [
         "drive"
       ],
@@ -2181,6 +2300,7 @@
       "rating": 6.802,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Crazy Romance (2019)/Crazy Romance.mp4",
       "jellyfin_id": "157436b6e66cb18d82b75d5efdd57092",
+      "tmdb_id": "579188",
       "locations": [
         "drive"
       ],
@@ -2198,6 +2318,7 @@
       "rating": 7.408,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Creed (2015)/Creed.2015.720p.BRRip.x264.AAC-ETRG.mp4",
       "jellyfin_id": "541c34ecaefaece3b97131ee29d8844f",
+      "tmdb_id": "312221",
       "locations": [
         "drive"
       ],
@@ -2218,6 +2339,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Crouching Tiger Hidden Dragon (2000)/Crouching Tiger Hidden Dragon (2000) 720p BRRiP x264 AAC [Team Nanban].mp4",
       "jellyfin_id": "200ea46947e5c2650673c8bb976b303f",
+      "tmdb_id": "146",
       "locations": [
         "drive"
       ],
@@ -2238,6 +2360,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Cure (1997)/Cure.1997.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "f5172fbba0c30ec3ebeeff43cbc6120d",
+      "tmdb_id": "36095",
       "locations": [
         "drive"
       ],
@@ -2256,6 +2379,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Daisies (1966)/Daisies (1966) Věra Chytilová.mp4",
       "jellyfin_id": "f9a037afbaeb66dd01960743435b4328",
+      "tmdb_id": "46919",
       "locations": [
         "drive"
       ],
@@ -2275,6 +2399,7 @@
       "rating": 7.124,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2006)/Daisy (2006).mp4",
       "jellyfin_id": "9515c4f87a9b867ed47bfc560bc86e86",
+      "tmdb_id": "18426",
       "locations": [
         "drive"
       ],
@@ -2293,6 +2418,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dark City (1998)/Dark.City.1998.DC.1080p.BluRay.DDP5.1.x265.10bit-GalaxyRG265.mkv",
       "jellyfin_id": "bffc2cd57d1e8024911dbdb16f8f9489",
+      "tmdb_id": "2666",
       "locations": [
         "drive"
       ],
@@ -2311,6 +2437,7 @@
       "rating": 6.611,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Dark Figure Of Crime (2018)/Dark.Figure.Of.Crime.2018.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "7c9c906d2d50378f4b7b741a09bb0dee",
+      "tmdb_id": "544627",
       "locations": [
         "drive"
       ],
@@ -2330,6 +2457,7 @@
       "rating": 7.276,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Days Of Being Wild (1990)/Days.Of.Being.Wild.1990.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "2523fc9c0fe83f69a6e67a7d28ebc0ab",
+      "tmdb_id": "18311",
       "locations": [
         "drive"
       ],
@@ -2347,6 +2475,7 @@
       "rating": 8.299,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dead Poets Society (1989)/Dead.Poets.Society.1989.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "efd1e290febbcfedad69c662e3685f99",
+      "tmdb_id": "207",
       "locations": [
         "drive"
       ],
@@ -2366,6 +2495,7 @@
       "rating": 6.835,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dear John (2010)/Dear.John.2010.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "03cc66f16dc65068469d1f300ee74c9c",
+      "tmdb_id": "22971",
       "locations": [
         "drive"
       ],
@@ -2385,6 +2515,7 @@
       "rating": 7.325,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Decision To Leave (2022)/Decision.To.Leave.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6442c962715f1a2b594c4b6283285e3e",
+      "tmdb_id": "705996",
       "locations": [
         "drive"
       ],
@@ -2403,6 +2534,7 @@
       "rating": 7.078,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Delhi Belly 2011/Delhi Belly 2011 720p DvDRip [Dual Audio] English-Hindi CharmeLeon Silver RG.mkv",
       "jellyfin_id": "582c967b5394722212bda2e2dd5dbb58",
+      "tmdb_id": "67109",
       "locations": [
         "drive"
       ],
@@ -2421,6 +2553,7 @@
       "rating": 6.867,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Demolition (2015) [1080p] [YTS.AG]/Demolition.2015.1080p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "e707026d4c2ffca767d029e5ae3bff6b",
+      "tmdb_id": "303991",
       "locations": [
         "drive"
       ],
@@ -2439,6 +2572,7 @@
       "rating": 7.688,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Demons ⧸ Shura (1971)/Demons ⧸ Shura (1971).mp4",
       "jellyfin_id": "ac5219d7c05a4d6fc4d31fb95b58f8bc",
+      "tmdb_id": "104548",
       "locations": [
         "drive"
       ],
@@ -2456,6 +2590,7 @@
       "rating": 7.628,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Detachment (2011)/Detachment.2011.720p.BluRay.X264.YIFY.mp4",
       "jellyfin_id": "cac9638963fddbad8d6e245070fac03e",
+      "tmdb_id": "74308",
       "locations": [
         "drive"
       ],
@@ -2475,6 +2610,7 @@
       "rating": 7.023,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Dev D (2009)/Dev.D.2009.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "fcd03f46a214f40f56b10b865ea7e3f7",
+      "tmdb_id": "15977",
       "locations": [
         "drive"
       ],
@@ -2492,6 +2628,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Walden (1968) Jonas Mekas/Walden.mp4",
       "jellyfin_id": "ef84891621492e69c301e9517d664073",
+      "tmdb_id": "105583",
       "locations": [
         "drive"
       ],
@@ -2510,6 +2647,7 @@
       "rating": 7.814,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Die Hard (1988)/Die.Hard.BluRay.1080p.x264.5.1.Judas.mp4",
       "jellyfin_id": "865118a356d78f66a06c8d21a8549b8e",
+      "tmdb_id": "562",
       "locations": [
         "drive"
       ],
@@ -2528,6 +2666,7 @@
       "rating": 6.97,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Die Hard 2 Die Harder (1990)/02 Die Hard 2 Die Harder - Bruce Willis Action 1990 Eng Subs 1080p [H264-mp4].mp4",
       "jellyfin_id": "8064b5989ca1da9f03e503476a028696",
+      "tmdb_id": "1573",
       "locations": [
         "drive"
       ],
@@ -2546,6 +2685,7 @@
       "rating": 7.283,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Die Hard 3 Die Hard With A Vengeance (1995)/03 Die Hard 3 Die Hard With A Vengeance - Bruce Willis Action 1995 1080p [H264-mp4] English.mp4",
       "jellyfin_id": "9cc582f77630ec20f2467e4f16c25e7e",
+      "tmdb_id": "1572",
       "locations": [
         "drive"
       ],
@@ -2563,6 +2703,7 @@
       "rating": 5.722,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dinner for Schmucks (2010)/Dinner For Schmucks.2010.mkv",
       "jellyfin_id": "0606562c9638225682cd3a3d486aa74a",
+      "tmdb_id": "38778",
       "locations": [
         "drive"
       ],
@@ -2583,6 +2724,7 @@
       "rating": 6.887,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ditto(2000)/Ditto(2000).mp4",
       "jellyfin_id": "d54b43ac8ca948c43bed80fb2ef81f80",
+      "tmdb_id": "81760",
       "locations": [
         "drive"
       ],
@@ -2601,6 +2743,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Tarantino/Django Unchained (2012)/Django.Unchained.2012.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "cf7f8dcf291498ef3012f17e69f779fa",
+      "tmdb_id": "68718",
       "locations": [
         "drive"
       ],
@@ -2619,6 +2762,7 @@
       "rating": 8.141,
       "path": "/Volumes/Backup Plus/TV/Domestic Girlfriend",
       "jellyfin_id": "78d50d02fa0b0e29f6c9f6cddb879b2c",
+      "tmdb_id": "83103",
       "locations": [
         "drive"
       ],
@@ -2638,6 +2782,7 @@
       "rating": 7.763,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Donnie Darko (2001)/Donnie.Darko.DIRECTORS.CUT.2001.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "c46470dd6ae8b00c1bac861987da74b9",
+      "tmdb_id": "141",
       "locations": [
         "drive"
       ],
@@ -2656,6 +2801,7 @@
       "rating": 8.119,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dr. Strangelove or How I Learned to Stop Worrying and Love the Bomb/Dr. Strangelove or How I Learned to Stop Worrying and Love the Bomb.mkv",
       "jellyfin_id": "10e4d448c9929ca1fea05e1316a1f470",
+      "tmdb_id": "935",
       "locations": [
         "drive"
       ],
@@ -2675,6 +2821,7 @@
       "rating": 6.894,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Dragon (2011)/Dragon.2011.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6a5cdbc9772b073a44fd48ac3aeeade0",
+      "tmdb_id": "70057",
       "locations": [
         "drive"
       ],
@@ -2694,6 +2841,7 @@
       "rating": 6.202,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dream House[2011]/Dream House[2011]BRRip XviD-ExtraTorrentRG.mkv",
       "jellyfin_id": "38caa818662e5546cf4474af0d1dbbd4",
+      "tmdb_id": "69668",
       "locations": [
         "drive"
       ],
@@ -2711,6 +2859,7 @@
       "rating": 7.44,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Drive My Car(2021)/Drive.My.Car.2021.JAPANESE.720p.WEBRip.900MB.x264-GalaxyRG.mkv",
       "jellyfin_id": "f3aa7ee8ac0f5d6a567d3789cc1d44d4",
+      "tmdb_id": "758866",
       "locations": [
         "drive"
       ],
@@ -2729,6 +2878,7 @@
       "rating": 7.781,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dune (2021)/Dune (2021).mp4",
       "jellyfin_id": "1e3d7b9edd5454342b2580d98df4088c",
+      "tmdb_id": "438631",
       "locations": [
         "drive"
       ],
@@ -2748,6 +2898,7 @@
       "rating": 7.45,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Dunkirk (2017) 1080p/Dunkirk.2017.1080p.10bit.BluRay.6CH.x265.HEVC-PSA.mkv",
       "jellyfin_id": "f386383bf4f395b3b5ca22a24029ed97",
+      "tmdb_id": "374720",
       "locations": [
         "drive"
       ],
@@ -2767,6 +2918,7 @@
       "rating": 7.518,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/E.T. the Extra-Terrestrial (1982)/E.T. the Extra-Terrestrial (1982) BluRay 720p 750MB Ganool.mkv",
       "jellyfin_id": "6c0b13c17f4c46a27c33e780be616a5b",
+      "tmdb_id": "601",
       "locations": [
         "drive"
       ],
@@ -2784,6 +2936,7 @@
       "rating": 5.9,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Ek Doctor Ki Maut (1990)/Ek Doctor Ki Maut (1990).mp4",
       "jellyfin_id": "008b628b0b9296e986e9539bdcd437f9",
+      "tmdb_id": "212051",
       "locations": [
         "drive"
       ],
@@ -2802,6 +2955,7 @@
       "rating": 7.306,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Eko (2025)/Eko - Malayalam film.mp4",
       "jellyfin_id": "00741406d6e971db39ec1ddab4bd70ea",
+      "tmdb_id": "1070186",
       "locations": [
         "drive"
       ],
@@ -2821,6 +2975,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Emergency Declaration (2021)/Emergency.Declaration.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b297e0d6657b94971842733c45faaca5",
+      "tmdb_id": "626872",
       "locations": [
         "drive"
       ],
@@ -2840,6 +2995,7 @@
       "rating": 7.358,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/End of Watch (2012)/End of Watch (2012).mp4",
       "jellyfin_id": "a3c53763bca0304258e924d461f18c19",
+      "tmdb_id": "77016",
       "locations": [
         "drive"
       ],
@@ -2858,6 +3014,7 @@
       "rating": 6.846,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Enemy (2013)/Enemy.2013.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "e047569145bf64fa0f83b23b154f4ec4",
+      "tmdb_id": "181886",
       "locations": [
         "drive"
       ],
@@ -2876,6 +3033,7 @@
       "rating": 6.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Epitaph 기담 (2007)/Epitaph 기담 2007 [2-2].mp4",
       "jellyfin_id": "67a61223a8650294114f7bd6e2e5c854",
+      "tmdb_id": "77449",
       "locations": [
         "drive"
       ],
@@ -2895,6 +3053,7 @@
       "rating": 7.334,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Eraserhead (1977)/Eraserhead.1977.720p.BluRay.X264.YIFY.mp4",
       "jellyfin_id": "88b81fcfeda75a47f92d5ed9c3ede26c",
+      "tmdb_id": "985",
       "locations": [
         "drive"
       ],
@@ -2912,6 +3071,7 @@
       "rating": 7.431,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Erin Brockavich (2000)/Erin.Brockovich.2000.BRRip.YIFY.mkv",
       "jellyfin_id": "685793a3ca197602e625328cb238c583",
+      "tmdb_id": "462",
       "locations": [
         "drive"
       ],
@@ -2933,6 +3093,7 @@
       "rating": 7.113,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Escape From Mogadishu (2021)/Escape.From.Mogadishu.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b792c6ce03a6578bc1b7a9683ef64d31",
+      "tmdb_id": "607844",
       "locations": [
         "drive"
       ],
@@ -2952,6 +3113,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Eternal Sunshine of the Spotless Mind (2004)/Eternal.Sunshine.of.the.Spotless.Mind.2004.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
       "jellyfin_id": "cd7fe01fc2df04a71123b23a958549f3",
+      "tmdb_id": "38",
       "locations": [
         "drive"
       ],
@@ -2971,6 +3133,7 @@
       "rating": 7.72,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Everything Everywhere All At Once (2022)/Everything.Everywhere.All.At.Once.2022.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "c4b7dc798c9c231a638309c668655a08",
+      "tmdb_id": "545611",
       "locations": [
         "drive"
       ],
@@ -2990,6 +3153,7 @@
       "rating": 7.535,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Exhuma/Exhuma.mp4",
       "jellyfin_id": "2a82fed2604763a4f4f683cb184a5ca9",
+      "tmdb_id": "838209",
       "locations": [
         "drive"
       ],
@@ -3009,6 +3173,7 @@
       "rating": 7.193,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Extreme Job (2019)/Extreme.Job.2019.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "5d4e1d3befcb23194c561fb1e82e91ea",
+      "tmdb_id": "567646",
       "locations": [
         "drive"
       ],
@@ -3026,6 +3191,7 @@
       "rating": 7.427,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/F for Fake (1973) [1080p]/F.for.Fake.1973.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "d8a1945c213c61cc8446d639ba589c9f",
+      "tmdb_id": "43003",
       "locations": [
         "drive"
       ],
@@ -3045,6 +3211,7 @@
       "rating": 7.06,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Face Off (1997)/Face.Off.1997.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "5d2e77c7bd3e8f2251c90bc58a83e465",
+      "tmdb_id": "754",
       "locations": [
         "drive"
       ],
@@ -3064,6 +3231,7 @@
       "rating": 7.69,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Fallen Angels (1995)/Fallen.Angels.1995.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "a605ce80b90bbe76ffbd14572e85800f",
+      "tmdb_id": "11220",
       "locations": [
         "drive"
       ],
@@ -3082,6 +3250,7 @@
       "rating": 5.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Fantasy Of The Girls (2016)/Fantasy.Of.The.Girls.2016.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "38ab4907192661792ce7b514e1035ba9",
+      "tmdb_id": "462698",
       "locations": [
         "drive"
       ],
@@ -3099,6 +3268,7 @@
       "rating": 7.915,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Farewell My Concubine (1993)/Farewell.My.Concubine.1993.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "db98a178db97a0f9dddb6bc569bbb809",
+      "tmdb_id": "10997",
       "locations": [
         "drive"
       ],
@@ -3117,6 +3287,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Fearless (2006)/Fearless.2006.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "0c93ff2d2a0551965714f5848d9981a8",
+      "tmdb_id": "7549",
       "locations": [
         "drive"
       ],
@@ -3134,6 +3305,7 @@
       "rating": 7.566,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Ferris Bueller's Day Off/Ferris Bueller's Day Off.mp4",
       "jellyfin_id": "3cdbe3773c7314917a82680f3264fe2f",
+      "tmdb_id": "9377",
       "locations": [
         "drive"
       ],
@@ -3154,6 +3326,7 @@
       "rating": 7.024,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Fight Back To School 1 (1991)/Fight Back To School 1 (1991).mp4",
       "jellyfin_id": "192cb7d6d240a451fd186113aee199fc",
+      "tmdb_id": "47647",
       "locations": [
         "drive"
       ],
@@ -3173,6 +3346,7 @@
       "rating": 6.858,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Fight Back To School 2 (1992)/Fight Back To School 2 (1992).mp4",
       "jellyfin_id": "c451d0a84b42d9180d7acee86b0b8056",
+      "tmdb_id": "53165",
       "locations": [
         "drive"
       ],
@@ -3191,6 +3365,7 @@
       "rating": 8.438,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Fight Club (1999) [1080p]/Fight.Club.10th.Anniversary.Edition.1999.1080p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "ef77806a441af359370cce45673723a5",
+      "tmdb_id": "550",
       "locations": [
         "drive"
       ],
@@ -3209,6 +3384,7 @@
       "rating": 9,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shuruaat Ka Interval (2014)/Final Interval (2014).mp4",
       "jellyfin_id": "3180b32f6cdfb712c43f2295ca532951",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -3227,6 +3403,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Finding Mr Destiny(2010)/Finding Mr Destiny(2010).mp4",
       "jellyfin_id": "90e9736f35ff167a51f7a0b6f37cfd9f",
+      "tmdb_id": "64882",
       "locations": [
         "drive"
       ],
@@ -3246,6 +3423,7 @@
       "rating": 7.514,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/First Blood (1982) [BluRay] [1080p] [YTS.AM]/First.Blood.1982.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "61e555b2dc9f5d9f386966b9536e4dc9",
+      "tmdb_id": "1368",
       "locations": [
         "drive"
       ],
@@ -3266,6 +3444,7 @@
       "rating": 8.075,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Flow (2024) 2160p 4K/Flow.2024.2160p.4K.WEB.x265.10bit.AAC5.1-WORLD.mkv",
       "jellyfin_id": "a4ccab3755ded10aaf9769034a218ea5",
+      "tmdb_id": "823219",
       "locations": [
         "drive"
       ],
@@ -3284,6 +3463,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/TV/Hogu's Love",
       "jellyfin_id": "24c2df5372a0edbd07049e8912a4f412",
+      "tmdb_id": "62271",
       "locations": [
         "drive"
       ],
@@ -3301,6 +3481,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Force Majeure (2014)/Force.Majeure.2014.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "c1316715fecdb6f91206ef01ed349a07",
+      "tmdb_id": "265189",
       "locations": [
         "drive"
       ],
@@ -3320,6 +3501,7 @@
       "rating": 6.3,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Forget Me Not (2015)/Forget me not (2015).mp4",
       "jellyfin_id": "5477cf8b37c15693d62043cca366de1d",
+      "tmdb_id": "334030",
       "locations": [
         "drive"
       ],
@@ -3339,6 +3521,7 @@
       "rating": 6.772,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Four Weddings and a Funeral (1994)/Four Weddings and a Funeral 1994 720p BRrip_sujaidr.mkv",
       "jellyfin_id": "9fdf51a39b7738850b19e4fd6b07cc70",
+      "tmdb_id": "712",
       "locations": [
         "drive"
       ],
@@ -3357,6 +3540,7 @@
       "rating": 7.332,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Frances Ha (2012)/Frances.Ha.2012.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "789aff97fd32afc1bfa2ab4b477e5fe7",
+      "tmdb_id": "121986",
       "locations": [
         "drive"
       ],
@@ -3376,6 +3560,7 @@
       "rating": 7.268,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Frequency (2000)/Frequency.2000.720p.HDTV.x264.YIFY.mkv",
       "jellyfin_id": "1c070a6ba445acafc4b32bfdcf2a3b65",
+      "tmdb_id": "10559",
       "locations": [
         "drive"
       ],
@@ -3394,6 +3579,7 @@
       "rating": 7.702,
       "path": "/Volumes/Backup Plus/TV/Shinsekai yori",
       "jellyfin_id": "09e75b487d0e45a47d7dee019f4c8dda",
+      "tmdb_id": "53052",
       "locations": [
         "drive"
       ],
@@ -3411,6 +3597,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Fukuoka (2020)/Fukuoka (2020).mp4",
       "jellyfin_id": "8c8d27f316090dbbfd95b81cccb172ca",
+      "tmdb_id": "576112",
       "locations": [
         "drive"
       ],
@@ -3428,6 +3615,7 @@
       "rating": 7.547,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Funeral Parade of Roses (1969)/Funeral Parade of Roses (1969).mkv",
       "jellyfin_id": "35e1a958006bdc82655e8a96a182af2e",
+      "tmdb_id": "1556",
       "locations": [
         "drive"
       ],
@@ -3447,6 +3635,7 @@
       "rating": 7.311,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Funny Games (1997)/Funny.Games.1997.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "cbef8bd22227a7753945bdaecb4eabd3",
+      "tmdb_id": "10234",
       "locations": [
         "drive"
       ],
@@ -3466,6 +3655,7 @@
       "rating": 7.546,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Fury/Fury.mkv",
       "jellyfin_id": "83405ddd44d42bec3da34294f17bb5ab",
+      "tmdb_id": "228150",
       "locations": [
         "drive"
       ],
@@ -3486,6 +3676,7 @@
       "rating": 5.663,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/G.I. Joe Retaliation (2013)/G.I..Joe_.Retaliation.2013.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "b3e22f199f626dbbfd7729fd16059584",
+      "tmdb_id": "72559",
       "locations": [
         "drive"
       ],
@@ -3504,6 +3695,7 @@
       "rating": 7.563,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Gandhi (1982)/Gandhi 1982 720p BrRip x264 [Dual-Audio] English - Hindi NimitMak SilverRG.mkv",
       "jellyfin_id": "6a96239d04b648730aa2e8338f0e49d0",
+      "tmdb_id": "783",
       "locations": [
         "drive"
       ],
@@ -3523,6 +3715,7 @@
       "rating": 7.079,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Garden State (2004)/Garden.State.720pHDTV.x264.YIFY.mkv",
       "jellyfin_id": "e4173b7dfb4117ff0bd6bd1359b61856",
+      "tmdb_id": "401",
       "locations": [
         "drive"
       ],
@@ -3538,6 +3731,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Geek Out (Short Film))/Geek Out Official  Movie - Directed by Vasan Bala.mp4",
       "jellyfin_id": "88ba880a96de2cf006dd80a9c218334a",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -3557,6 +3751,7 @@
       "rating": 7.624,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Get Out (2017)/Get.Out.2017.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "d31b696603bc0b38899a9e349f9a8fe3",
+      "tmdb_id": "419430",
       "locations": [
         "drive"
       ],
@@ -3576,6 +3771,7 @@
       "rating": 6.957,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Ghidorah - The Three-Headed Monster (1965).mkv",
       "jellyfin_id": "e5a50d9a94f2ce024585f7a0caa84ee7",
+      "tmdb_id": "15766",
       "locations": [
         "drive"
       ],
@@ -3596,6 +3792,7 @@
       "rating": 8.219,
       "path": "/Volumes/Backup Plus/TV/Ghost in the Shell - Stand Alone Complex",
       "jellyfin_id": "1188da4f0542e329861d5f541ae7af5d",
+      "tmdb_id": "1095",
       "locations": [
         "drive"
       ],
@@ -3613,6 +3810,7 @@
       "rating": 7.417,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Gi-Juk (2021)/Gi-Juk.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "7f4480dd15255165521b28ee318ba35a",
+      "tmdb_id": "730823",
       "locations": [
         "drive"
       ],
@@ -3631,6 +3829,7 @@
       "rating": 6.665,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Girlfriends (1978) by Claudia Weill/Girlfriends (1978) by Claudia Weill.mp4",
       "jellyfin_id": "441ada74c64faff83841df82b202341f",
+      "tmdb_id": "111469",
       "locations": [
         "drive"
       ],
@@ -3650,6 +3849,7 @@
       "rating": 7.478,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Glory (1989)/Glory 1989.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "af632b742cff1ffacba3d892502ce7a9",
+      "tmdb_id": "9665",
       "locations": [
         "drive"
       ],
@@ -3669,6 +3869,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Godzilla (1954)/Godzilla.1954.1080p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "5c7f5b4fd17f5a927f80e00f93d8b311",
+      "tmdb_id": "1678",
       "locations": [
         "drive"
       ],
@@ -3688,6 +3889,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mechagodzilla (2002).mkv",
       "jellyfin_id": "f55eeaed5f5869285722edcef7cb988e",
+      "tmdb_id": "12636",
       "locations": [
         "drive"
       ],
@@ -3707,6 +3909,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs King Ghidorah (1991) (J).mkv",
       "jellyfin_id": "f7e697ff8ed97b9ff7958ed865b48baf",
+      "tmdb_id": "36679",
       "locations": [
         "drive"
       ],
@@ -3726,6 +3929,7 @@
       "rating": 6.893,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mechagodzilla (1974).mkv",
       "jellyfin_id": "ec5356e34b7cc93da741ceb092312097",
+      "tmdb_id": "38582",
       "locations": [
         "drive"
       ],
@@ -3745,6 +3949,7 @@
       "rating": 7.219,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mechagodzilla II (1993)/Godzilla vs Mechagodzilla II (1993).mkv",
       "jellyfin_id": "ed869be85cf58e29f038e6008fbe376e",
+      "tmdb_id": "6593",
       "locations": [
         "drive"
       ],
@@ -3764,6 +3969,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs SpaceGodzilla (1994).mkv",
       "jellyfin_id": "2bcdff78c8d1a5c37e126f4593a1ed2f",
+      "tmdb_id": "39466",
       "locations": [
         "drive"
       ],
@@ -3785,6 +3991,7 @@
       "rating": 7.487,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla, Mothra and King Ghidorah - Giant Monsters All-Out Attack (2001).mkv",
       "jellyfin_id": "f1d3b0ae266972730d9edc06366c4403",
+      "tmdb_id": "36243",
       "locations": [
         "drive"
       ],
@@ -3805,6 +4012,7 @@
       "rating": 7.16,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla - Tokyo SOS (2003).mkv",
       "jellyfin_id": "8338e30834b8be34a87f021b9c18d872",
+      "tmdb_id": "39469",
       "locations": [
         "drive"
       ],
@@ -3822,6 +4030,7 @@
       "rating": 6.833,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Good Boys (2019)/Good.Boys.2019.720p.WEBRip.x264-[YTS.LT].mp4",
       "jellyfin_id": "862d44d75f327100eca64d2434a810f6",
+      "tmdb_id": "521777",
       "locations": [
         "drive"
       ],
@@ -3839,6 +4048,7 @@
       "rating": 6.6,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Grass (2018)/Grass.2018.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "2d2a75c7448ee5dca59573d8b337ebec",
+      "tmdb_id": "499255",
       "locations": [
         "drive"
       ],
@@ -3858,6 +4068,7 @@
       "rating": 7.172,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Gravity/Gravity.mp4",
       "jellyfin_id": "bc4ea377adf53b6599ffff69cc82a838",
+      "tmdb_id": "49047",
       "locations": [
         "drive"
       ],
@@ -3880,6 +4091,7 @@
       "rating": 8.619,
       "path": "/Volumes/Backup Plus/TV/Gravity Falls 2012  Season 2 Complete + EXTRAS 720p BluRay x264 [i_c]",
       "jellyfin_id": "5d0991444c05e3f24f11167267f5e218",
+      "tmdb_id": "40075",
       "locations": [
         "drive"
       ],
@@ -3898,6 +4110,7 @@
       "rating": 8,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Green Day Bullet in a Bible/Green.Day-Bullet.In.A.Bible[2005]DvDrip[Eng]-aXXo.mkv",
       "jellyfin_id": "ab9125feec6c482b58639b9dc8e1b7c6",
+      "tmdb_id": "26627",
       "locations": [
         "drive"
       ],
@@ -3917,6 +4130,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Guilty Of Romance (2011) [1080p] [BluRay] [YTS.MX]/Guilty.Of.Romance.2011.1080p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "41ec36847f488e0667a29c659f9d09cd",
+      "tmdb_id": "80662",
       "locations": [
         "drive"
       ],
@@ -3935,6 +4149,7 @@
       "rating": 7.323,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Guzaarish (2010)/Guzaarish.2010.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "75ce83df99194edbf4b654d9a78e6811",
+      "tmdb_id": "41518",
       "locations": [
         "drive"
       ],
@@ -3954,6 +4169,7 @@
       "rating": 6.3,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Hahaha (2010)/Hahaha.2010.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "611a383456de1ca38412bd5a3469a5ee",
+      "tmdb_id": "60098",
       "locations": [
         "drive"
       ],
@@ -3971,6 +4187,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Han Gong ju (2014)/Han Gong ju (2014).mp4",
       "jellyfin_id": "4124c84e3e7807029baea592aec01164",
+      "tmdb_id": "229304",
       "locations": [
         "drive"
       ],
@@ -3990,6 +4207,7 @@
       "rating": 6.66,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Happy Death Day (2017)/Happy.Death.Day.2017.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "f378aa457ab980d6c901325477288c57",
+      "tmdb_id": "440021",
       "locations": [
         "drive"
       ],
@@ -4008,6 +4226,7 @@
       "rating": 7.576,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Happy Together (1997)/Happy.Together.1997.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "2a178e49f8b3ddaa3a33d336cd73cfb4",
+      "tmdb_id": "18329",
       "locations": [
         "drive"
       ],
@@ -4027,6 +4246,7 @@
       "rating": 8.476,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Harakiri (1962)/Harakiri (1962).mp4",
       "jellyfin_id": "99916497635df917b30f86d442cf0453",
+      "tmdb_id": "14537",
       "locations": [
         "drive"
       ],
@@ -4046,6 +4266,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Hard Boiled (1992)/Hard Boiled (1992).mp4",
       "jellyfin_id": "38689b35d4e4a610ad1867d1f458eef9",
+      "tmdb_id": "11782",
       "locations": [
         "drive"
       ],
@@ -4064,6 +4285,7 @@
       "rating": 7.707,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/2.Harry Potter and the Chamber of Secrets (2002)720p.mkv",
       "jellyfin_id": "d237fb4408665b352d83762c69c93ef5",
+      "tmdb_id": "672",
       "locations": [
         "drive"
       ],
@@ -4082,6 +4304,7 @@
       "rating": 7.7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/Harry Potter and the Deathly Hallows - Part I/Harry Potter and the Deathly Hallows - Part I.mkv",
       "jellyfin_id": "0a1d3bc4bd8c8a146bde2a909d0d815c",
+      "tmdb_id": "12444",
       "locations": [
         "drive"
       ],
@@ -4100,6 +4323,7 @@
       "rating": 8.08,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/Harry Potter and the Deathly Hallows Part 2 (2011) 1080p.BRrip.scOrp.sujaidr (pimprg)/Harry Potter and the Deathly Hallows Part 2 (2011) 1080p.BRrip.scOrp.sujaidr (pimprg).mkv",
       "jellyfin_id": "a0c41f69a7444907b5cf8504649e6620",
+      "tmdb_id": "12445",
       "locations": [
         "drive"
       ],
@@ -4118,6 +4342,7 @@
       "rating": 7.802,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/4.Harry Potter and the Goblet of Fire (2005)720p.mkv",
       "jellyfin_id": "78002aab4d8e78e5da4403b9dce667f6",
+      "tmdb_id": "674",
       "locations": [
         "drive"
       ],
@@ -4136,6 +4361,7 @@
       "rating": 7.682,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/6.Harry Potter and the Half Blood Prince (2009)720p.mkv",
       "jellyfin_id": "edbc192e81c668aa0e6e35c919f3891f",
+      "tmdb_id": "767",
       "locations": [
         "drive"
       ],
@@ -4154,6 +4380,7 @@
       "rating": 7.673,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/5.Harry Potter and the Order of the Phoenix (2007)720p.mkv",
       "jellyfin_id": "c0140ea37567666aa564f99af918fcbe",
+      "tmdb_id": "675",
       "locations": [
         "drive"
       ],
@@ -4172,6 +4399,7 @@
       "rating": 7.903,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/1. Harry Potter and the Sorcerer's Stone (2001)720p.mkv",
       "jellyfin_id": "34383849b39d552cabdad27c52951f84",
+      "tmdb_id": "671",
       "locations": [
         "drive"
       ],
@@ -4190,6 +4418,7 @@
       "rating": 8.011,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Harry Potter Series/3.Harry Potter and the Prisoner of Azkaban (2004)720p.mkv",
       "jellyfin_id": "f265232e6acff40498f4144b8cb64a0e",
+      "tmdb_id": "673",
       "locations": [
         "drive"
       ],
@@ -4207,6 +4436,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Heart of Darkness - A Filmmakers Apocalypse (1991)/Heart of Darkness - A Filmmakers Apocalypse (1991).mp4",
       "jellyfin_id": "142c49a36c9aceecabeac04ebe85612e",
+      "tmdb_id": "4539",
       "locations": [
         "drive"
       ],
@@ -4226,6 +4456,7 @@
       "rating": 7.941,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Heat (1995) [1080p]/Heat.1995.1080p.BRrip.x264.YIFY.mp4",
       "jellyfin_id": "859749d40bf74dfdf7fda3356c736e26",
+      "tmdb_id": "949",
       "locations": [
         "drive"
       ],
@@ -4246,6 +4477,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Hello Ghost/Hello Ghost.mp4",
       "jellyfin_id": "fd96c6ac36fc47fe8f38ae1b20a51062",
+      "tmdb_id": "62439",
       "locations": [
         "drive"
       ],
@@ -4265,6 +4497,7 @@
       "rating": 7.838,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Her (2012)/Her.mp4",
       "jellyfin_id": "6b46ffba293dc7bea304e937b669cb78",
+      "tmdb_id": "152601",
       "locations": [
         "drive"
       ],
@@ -4282,6 +4515,7 @@
       "rating": 7.403,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Her Love Boils Bathwater (2016)/Her Love Boils Bathwater (2016).mp4",
       "jellyfin_id": "bdd5a7c601aa45b9454ee020ee28c22f",
+      "tmdb_id": "412120",
       "locations": [
         "drive"
       ],
@@ -4302,6 +4536,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Hero (2002)/Hero (2002).mkv",
       "jellyfin_id": "1f8ed2a2dc314ff61a8454b39a0aef5f",
+      "tmdb_id": "79",
       "locations": [
         "drive"
       ],
@@ -4321,6 +4556,7 @@
       "rating": 7.036,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Himizu (2011) - Sion sono/Himizu (2011).mp4",
       "jellyfin_id": "a84f59b877c1e798cf8c1db3b25b7200",
+      "tmdb_id": "98631",
       "locations": [
         "drive"
       ],
@@ -4339,6 +4575,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Hitman Agent Jun/Hitman Agent Jun (2020).mp4",
       "jellyfin_id": "69f7947288a2cdcb1ab30777049c2f89",
+      "tmdb_id": "604362",
       "locations": [
         "drive"
       ],
@@ -4357,6 +4594,7 @@
       "rating": 5.789,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Honeysweet (2023)/Honeysweet (2023).mp4",
       "jellyfin_id": "138e3f63d8e1d01a94a0820da2818561",
+      "tmdb_id": "978202",
       "locations": [
         "drive"
       ],
@@ -4374,6 +4612,7 @@
       "rating": 8.398,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Hope (2013)/Hope.2013.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "7ef144e009dff43f0a632638d7f30396",
+      "tmdb_id": "255709",
       "locations": [
         "drive"
       ],
@@ -4391,6 +4630,7 @@
       "rating": 6.431,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Hotel By The River (2018)/Hotel.By.The.River.2018.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "f17d28d813e70427185d88f272b91ded",
+      "tmdb_id": "535550",
       "locations": [
         "drive"
       ],
@@ -4409,6 +4649,7 @@
       "rating": 6.896,
       "path": "/Volumes/Backup Plus/All Movies/Wes Anderson/Hotel Chevalier (2007)/Hotel.Chevalier.2007.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "efb15df6782d6a6bfc2286c9cb1a6435",
+      "tmdb_id": "6418",
       "locations": [
         "drive"
       ],
@@ -4428,6 +4669,7 @@
       "rating": 7.265,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/House Of Flying Daggers (2004)/House.Of.Flying.Daggers.2004.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "8981fc9a0063e6f0f105d6ec366929d0",
+      "tmdb_id": "9550",
       "locations": [
         "drive"
       ],
@@ -4445,6 +4687,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/House of Hummingbird (2018)/House of Hummingbird (2018).mp4",
       "jellyfin_id": "8eddb9c04c4a1f012b6c563722d02dcc",
+      "tmdb_id": "547404",
       "locations": [
         "drive"
       ],
@@ -4464,6 +4707,7 @@
       "rating": 8.388,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Howl's Moving Castle/Howl's Moving Castle.mp4",
       "jellyfin_id": "a2494c93e5051f9aa933069ae7749e48",
+      "tmdb_id": "4935",
       "locations": [
         "drive"
       ],
@@ -4482,6 +4726,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Hridayam (2022)/Hridayam (2022).mkv",
       "jellyfin_id": "3991b8303b46b343f243dcb0be9ebc6a",
+      "tmdb_id": "653221",
       "locations": [
         "drive"
       ],
@@ -4500,6 +4745,7 @@
       "rating": 6.1,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Hunterrr (2015)/Hunterrr (2015).mp4",
       "jellyfin_id": "9ddc59c6636c21710f07117a4de2f2d4",
+      "tmdb_id": "325892",
       "locations": [
         "drive"
       ],
@@ -4519,6 +4765,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Hwayi A Monster Boy (2013)/Hwayi.A.Monster.Boy.2013.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "1967db2658b4c4842807004a86227c03",
+      "tmdb_id": "214910",
       "locations": [
         "drive"
       ],
@@ -4536,6 +4783,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/I Am Heath Ledger (2017)/I.Am.Heath.Ledger.2017.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "b408a1e2d5b5ef6cf3c5187acad9259a",
+      "tmdb_id": "450945",
       "locations": [
         "drive"
       ],
@@ -4554,6 +4802,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/I Can Speak (2017)/I.Can.Speak.2017.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "842ecd8ab809c3ee7ad9e5d4d0e6655e",
+      "tmdb_id": "470524",
       "locations": [
         "drive"
       ],
@@ -4572,6 +4821,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/I Saw the Devil (2010)/I Saw the Devil.mkv",
       "jellyfin_id": "721e6029a6d5cca76932546ec2f4539b",
+      "tmdb_id": "49797",
       "locations": [
         "drive"
       ],
@@ -4591,6 +4841,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/I Want To Eat Your Pancreas (2018)/I.Want.To.Eat.Your.Pancreas.2018.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "8f8ca39dfc6206be1dcb6434901b41aa",
+      "tmdb_id": "504253",
       "locations": [
         "drive"
       ],
@@ -4610,6 +4861,7 @@
       "rating": 7.029,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/I'm A Cyborg, But That's OK (2006)/I'm.A.Cyborg,.But.That's.OK.2006.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "5700eb64e3b21d541d55270c9c7ec0b0",
+      "tmdb_id": "5488",
       "locations": [
         "drive"
       ],
@@ -4629,6 +4881,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Il Mare (2000)/Il.Mare.2000.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "33f6d38884b76151e3cdf267ff75e566",
+      "tmdb_id": "12650",
       "locations": [
         "drive"
       ],
@@ -4648,6 +4901,7 @@
       "rating": 7.499,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/In Bruges (2008)/In.Bruges.2008.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "7bd185e10518f29e063c2acce91c498c",
+      "tmdb_id": "8321",
       "locations": [
         "drive"
       ],
@@ -4665,6 +4919,7 @@
       "rating": 6.776,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/In Front Of Your Face (2021)/In.Front.Of.Your.Face.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "3a5332f310684c8686dd4aeb14798413",
+      "tmdb_id": "820517",
       "locations": [
         "drive"
       ],
@@ -4683,6 +4938,7 @@
       "rating": 6.904,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/In The Fade (2017)/In.The.Fade.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "6e65380415aa5ae794aa3a41a5dcd80e",
+      "tmdb_id": "423646",
       "locations": [
         "drive"
       ],
@@ -4700,6 +4956,7 @@
       "rating": 7.025,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/In the Loop (2009)/In.the.Loop.2009.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "d8b6b2dc218f8dd78bc14f514227eaf6",
+      "tmdb_id": "19833",
       "locations": [
         "drive"
       ],
@@ -4718,6 +4975,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/In The Mood For Love (2000)/In the Mood for Love (2000).mp4",
       "jellyfin_id": "8ef96a234008f49cc9e68429b2ea23aa",
+      "tmdb_id": "843",
       "locations": [
         "drive"
       ],
@@ -4737,6 +4995,7 @@
       "rating": 8.107,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Incendies 2010 1080p BluRay x264 AAC - Ozlem/Incendies 2010 1080p BluRay x264 AAC - Ozlem.mp4",
       "jellyfin_id": "0b8a410d6925d73f5cba1a1731195360",
+      "tmdb_id": "46738",
       "locations": [
         "drive"
       ],
@@ -4756,6 +5015,7 @@
       "rating": 8.372,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Inception (2010)/Inception.2010.720p.x264.mkv",
       "jellyfin_id": "0afc2e429466c940d2aaed377fbcf291",
+      "tmdb_id": "27205",
       "locations": [
         "drive"
       ],
@@ -4777,6 +5037,7 @@
       "rating": 7.808,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Infernal Affairs (2002)/Infernal.Affairs.2002.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "c2705c2a89b95cfad93eb8c94e7f6d0b",
+      "tmdb_id": "10775",
       "locations": [
         "drive"
       ],
@@ -4795,6 +5056,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/ing (2003)/ing (2003).mp4",
       "jellyfin_id": "d260e79356615c8d8aa16d7f056e3781",
+      "tmdb_id": "41091",
       "locations": [
         "drive"
       ],
@@ -4812,6 +5074,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Innocent Witness (2019)/Innocent Witness.2019.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "d458475132b28833f4279691ab5a29cc",
+      "tmdb_id": "570508",
       "locations": [
         "drive"
       ],
@@ -4830,6 +5093,7 @@
       "rating": 7.181,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Inside Llewyn Davis (2013)/Inside.Llewyn.Davis.2013.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "000ad025b332fd41d5f0e40f005f571a",
+      "tmdb_id": "86829",
       "locations": [
         "drive"
       ],
@@ -4848,6 +5112,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Inside Men (2015)/Inside.Men.2015.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "4d06c51f85b8bbdf3608077a15194a4f",
+      "tmdb_id": "293413",
       "locations": [
         "drive"
       ],
@@ -4866,6 +5131,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Initimate Strangers/Initimate Strangers.mp4",
       "jellyfin_id": "1d810358e8abfd8a26e9fb3ee87dc26d",
+      "tmdb_id": "548352",
       "locations": [
         "drive"
       ],
@@ -4884,6 +5150,7 @@
       "rating": 7.796,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Into The Wild (2007)/Into.The.Wild.2007.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "195bb6294dc628a8a75b23a20e4766c9",
+      "tmdb_id": "5915",
       "locations": [
         "drive"
       ],
@@ -4903,6 +5170,7 @@
       "rating": 7.763,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/IP Man (2008)/Ip Man 2008.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "4da3e71fb319f7139429d7a1054ba60a",
+      "tmdb_id": "14756",
       "locations": [
         "drive"
       ],
@@ -4922,6 +5190,7 @@
       "rating": 7.461,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ip Man 2 (2010)/Ip Man 2.2010.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "041f49b49de3c8a96ade0abe19ccece8",
+      "tmdb_id": "37472",
       "locations": [
         "drive"
       ],
@@ -4941,6 +5210,7 @@
       "rating": 7.037,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ip Man 3 (2015)/Ip.Man.3.2015.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "9209eea6c6b12afd660b81544a3456f4",
+      "tmdb_id": "365222",
       "locations": [
         "drive"
       ],
@@ -4960,6 +5230,7 @@
       "rating": 7.267,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ip Man 4 The Finale (2019)/Ip.Man.4.The.Finale.2019.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "1a24cf396e75ca2802a834e15e6d999a",
+      "tmdb_id": "449924",
       "locations": [
         "drive"
       ],
@@ -4978,6 +5249,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Iruvar (1997) Mani Ratnam/Iruvar (1997) Mani Ratnam.mp4",
       "jellyfin_id": "496c6be35671335a0ee8a100cb5bdd73",
+      "tmdb_id": "49032",
       "locations": [
         "drive"
       ],
@@ -4997,6 +5269,7 @@
       "rating": 7.241,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/It (2017)/It.2017.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "1f9314756f10fb55b9d50bae047e7f21",
+      "tmdb_id": "346364",
       "locations": [
         "drive"
       ],
@@ -5015,6 +5288,7 @@
       "rating": 7.826,
       "path": "/Volumes/Backup Plus/All Movies/Andrei Tarkovsky/Ivan's Childhood (1962)/Ivan's Childhood (1962).mp4",
       "jellyfin_id": "c4b20ca272938a883422e4f778d0ace2",
+      "tmdb_id": "31442",
       "locations": [
         "drive"
       ],
@@ -5033,6 +5307,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Jaane Bhi Do Yaaro (1983)/Jaane Bhi Do Yaaro (1983).mp4",
       "jellyfin_id": "6b8ae731e98b7923c4387b7712e645b3",
+      "tmdb_id": "25499",
       "locations": [
         "drive"
       ],
@@ -5053,6 +5328,7 @@
       "rating": 6.151,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Jagga Jasoos (2017)/Jagga.Jasoos.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "1579d9843e41fd3b7dd16ad5b9ac4f49",
+      "tmdb_id": "401285",
       "locations": [
         "drive"
       ],
@@ -5070,6 +5346,7 @@
       "rating": 8.048,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Jersey (2019)/Jersey 2019 720p Telugu  WEB-DL AVC AAC 1GB ESub [MB].mkv",
       "jellyfin_id": "b0cd6a21ca32f42fc864b3436e681c9c",
+      "tmdb_id": "592898",
       "locations": [
         "drive"
       ],
@@ -5089,6 +5366,7 @@
       "rating": 6.556,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Jhankaar Beats (2003)/Jhankaar Beats (2003).mp4",
       "jellyfin_id": "2e359265f507fe2dea1d35854630d8ca",
+      "tmdb_id": "161834",
       "locations": [
         "drive"
       ],
@@ -5108,6 +5386,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Joint Security Area (2000)/Joint.Security.Area.2000.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "f4fac427c2a0cc8118bd40088dc5091c",
+      "tmdb_id": "2440",
       "locations": [
         "drive"
       ],
@@ -5126,6 +5405,7 @@
       "rating": 6.955,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Josee the Tiger and the Fish (2003) - Japanese/Josee the Tiger and the Fish (2003) - Japanese.mp4",
       "jellyfin_id": "a52b983e178dcbd7ad5d48eaaacae73b",
+      "tmdb_id": "72443",
       "locations": [
         "drive"
       ],
@@ -5144,6 +5424,7 @@
       "rating": 7.219,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Josee to Sakana-tachi (2020)/Josee to Sakana-tachi (2020).mkv",
       "jellyfin_id": "f257878374c4cb7be9f4c11b56b4a36d",
+      "tmdb_id": "652837",
       "locations": [
         "drive"
       ],
@@ -5162,6 +5443,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Josee (2020) Korean/Josee (2020) Korean.mp4",
       "jellyfin_id": "1f458d8f69d57bb6c078e57346f8ee09",
+      "tmdb_id": "602301",
       "locations": [
         "drive"
       ],
@@ -5179,6 +5461,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Journals of Musan (2010)/Journals of Musan (2010).mp4",
       "jellyfin_id": "4a15956280db8a5675a4c30244db82d5",
+      "tmdb_id": "81635",
       "locations": [
         "drive"
       ],
@@ -5197,6 +5480,7 @@
       "rating": 6.784,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ju-on The Curse (2000)/Ju-on.The.Curse.2000.1080p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "4d5de5b89da28fe9bd1aef27d81e0f60",
+      "tmdb_id": "32250",
       "locations": [
         "drive"
       ],
@@ -5214,6 +5498,7 @@
       "rating": 6.758,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ju-On the Grudge/Ju-On The Grudge 2002 (DUAL) Remastered 1080p BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "7598a67c7cbb9ca3fbd2cc9a51b25e23",
+      "tmdb_id": "11838",
       "locations": [
         "drive"
       ],
@@ -5233,6 +5518,7 @@
       "rating": 5.442,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Kaante (2002)/Kaante (2002).mp4",
       "jellyfin_id": "7beac7b34f1797a61cc6e7603253b8ba",
+      "tmdb_id": "35907",
       "locations": [
         "drive"
       ],
@@ -5250,6 +5536,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Kanchana Seetha - Epic Retelling of the Ramayana (1978)/Deepak Vijayakumar - Kanchana Seetha Malayalam Movie｜ G. Aravindan’s Epic Retelling of the Ramayana ｜.mkv",
       "jellyfin_id": "a374e64eb7ea05498e9c0b0b90510a94",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -5268,6 +5555,7 @@
       "rating": 3,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Kang Deoksun's Love History/Kang Deoksun's Love History _ 강덕순 애정 변천사.mp4",
       "jellyfin_id": "ae7928d2853ae1ba4b28facd93d4ab32",
+      "tmdb_id": "1281319",
       "locations": [
         "drive"
       ],
@@ -5287,6 +5575,7 @@
       "rating": 7.297,
       "path": "/Volumes/Backup Plus/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER",
       "jellyfin_id": "79711d4640d6a66ae7cede33123643c6",
+      "tmdb_id": "46374",
       "locations": [
         "drive"
       ],
@@ -5305,6 +5594,7 @@
       "rating": 8.042,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Keys To The Heart (2018)/Keys To The Heart (2018).mp4",
       "jellyfin_id": "61d7855e90ab9e01fa8b2b02de5292b6",
+      "tmdb_id": "438623",
       "locations": [
         "drive"
       ],
@@ -5322,6 +5612,7 @@
       "rating": 7.307,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Khosla Ka Ghosla (2006)/Khosla.Ka.Ghosla.2006.720p.BluRay.nHD.x264-NhaNc3.mkv",
       "jellyfin_id": "e19270c23fbe501a0ab73e8a32be2bdd",
+      "tmdb_id": "15412",
       "locations": [
         "drive"
       ],
@@ -5341,6 +5632,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Tarantino/Kill Bill Vol 2 (2004)/Kill.Bill.Vol.2.2004.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "cc10533b9c6221e987ebfa3001f1dfe9",
+      "tmdb_id": "393",
       "locations": [
         "drive"
       ],
@@ -5358,6 +5650,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Kim Ji Young Born 1982 (2019)/Kim Ji Young Born 1982 (2019).mp4",
       "jellyfin_id": "944cd5e78a972d948d2a762298737315",
+      "tmdb_id": "586048",
       "locations": [
         "drive"
       ],
@@ -5377,6 +5670,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/King of Comedy (1999)/King of Comedy (1999).mp4",
       "jellyfin_id": "e2008a3caa3c4b84f847d04907e064eb",
+      "tmdb_id": "53168",
       "locations": [
         "drive"
       ],
@@ -5395,6 +5689,7 @@
       "rating": 7.879,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Koyaanisqatsi (1982) REMASTERED 1080p/Koyaanisqatsi.1982.REMASTERED.1080p.BluRay.H264.AAC-LAMA.mp4",
       "jellyfin_id": "8882f3b00786ae191495a8a563bfb5de",
+      "tmdb_id": "11314",
       "locations": [
         "drive"
       ],
@@ -5414,6 +5709,7 @@
       "rating": 7.746,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Kwaidan (1964)/Kwaidan (1964).mkv",
       "jellyfin_id": "21945ececd5cd85b89209f98657b2ac2",
+      "tmdb_id": "30959",
       "locations": [
         "drive"
       ],
@@ -5431,6 +5727,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/La.Strada.1954.(Federico.Fellini).1080p.BRRip.x264-Classics/La.Strada.1954.(Federico.Fellini).1080p.BRRip.x264-Classics.mkv",
       "jellyfin_id": "ca127a78d662d3e9931d80c94a77b085",
+      "tmdb_id": "405",
       "locations": [
         "drive"
       ],
@@ -5449,6 +5746,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Lady Bird (2017)/Lady.Bird.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "fae1fdd64470529f97b501bc4eaadc58",
+      "tmdb_id": "391713",
       "locations": [
         "drive"
       ],
@@ -5468,6 +5766,7 @@
       "rating": 7.52,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Lady Snowblood (1973)/Lady.Snowblood.1973.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "bfe71dc03109b1f23bdc77827c4ec57a",
+      "tmdb_id": "2487",
       "locations": [
         "drive"
       ],
@@ -5486,6 +5785,7 @@
       "rating": 7.532,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Lady Vengeance (2005)/Lady.Vengeance.2005.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "2ca584d1c5152d8c1142a5687b55134a",
+      "tmdb_id": "4550",
       "locations": [
         "drive"
       ],
@@ -5505,6 +5805,7 @@
       "rating": 7.12,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Last Life In the Universe (2003)/Last Life In the Universe.2003.DVDRip.AC3.x264-ENGAM.mkv",
       "jellyfin_id": "e0f3e34b5fdc58333e2b7d5eeab19cd6",
+      "tmdb_id": "11606",
       "locations": [
         "drive"
       ],
@@ -5523,6 +5824,7 @@
       "rating": 7.268,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Last Night In Soho (2021)/Last.Night.In.Soho.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "1c210b06e3119a9e7223e07c0aaad98d",
+      "tmdb_id": "576845",
       "locations": [
         "drive"
       ],
@@ -5540,6 +5842,7 @@
       "rating": 8.015,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT/Late.Spring.1949.JAPANESE.1080p.BluRay.H264.AAC-VXT.mp4",
       "jellyfin_id": "1ee2bbaf70d1b01556055e6dd96a5093",
+      "tmdb_id": "20530",
       "locations": [
         "drive"
       ],
@@ -5560,6 +5863,7 @@
       "rating": 8.674,
       "path": "/Volumes/Backup Plus/TV/Legend of the Galactic Heroes",
       "jellyfin_id": "d81048daebfc06023d214f32ffb3a07b",
+      "tmdb_id": "27660",
       "locations": [
         "drive"
       ],
@@ -5579,6 +5883,7 @@
       "rating": 8.295,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Leon The Professional Extended (1994)/Leon.the.Professional.Extended.1994.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "1da08d2de4f6081525f88b84ba63f6d5",
+      "tmdb_id": "101",
       "locations": [
         "drive"
       ],
@@ -5597,6 +5902,7 @@
       "rating": 6.391,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Life In A Metro (2007)/Life In A Metro 2007 Hindi 720p DvDRip CharmeLeon SilverRG.mkv",
       "jellyfin_id": "29c1c1802291245f477f8f0cfb14b318",
+      "tmdb_id": "20492",
       "locations": [
         "drive"
       ],
@@ -5614,6 +5920,7 @@
       "rating": 7.701,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Like Father Like Son (2013)/Like Father, Like Son (2013).mkv",
       "jellyfin_id": "63f280fedb863e4fa5f16e617d9e0420",
+      "tmdb_id": "177945",
       "locations": [
         "drive"
       ],
@@ -5633,6 +5940,7 @@
       "rating": 7.571,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Linda Linda Linda (2005)/Linda Linda Linda.mp4",
       "jellyfin_id": "1a636434252fff0c6463a52e24a6a4d9",
+      "tmdb_id": "27337",
       "locations": [
         "drive"
       ],
@@ -5653,6 +5961,7 @@
       "rating": 8.218,
       "path": "/Volumes/Backup Plus/TV/Link Click",
       "jellyfin_id": "712650b326a4f1ad15b47e5101100b31",
+      "tmdb_id": "123542",
       "locations": [
         "drive"
       ],
@@ -5670,6 +5979,7 @@
       "rating": 7.613,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Little Forest (2018)/Little.Forest.2018.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "8de10c8e5594e25d87db7c30e3708520",
+      "tmdb_id": "448491",
       "locations": [
         "drive"
       ],
@@ -5688,6 +5998,7 @@
       "rating": 7.693,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Little Miss Sunshine (2006)/Little.Miss.Sunshine.2006.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "8105352b41885c81602bcf7a9bcd5100",
+      "tmdb_id": "773",
       "locations": [
         "drive"
       ],
@@ -5706,6 +6017,7 @@
       "rating": 7.855,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Little Women (2019)/Little.Women.2019.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "4ec49a63b5407afcec60d7d43d2f1d1d",
+      "tmdb_id": "331482",
       "locations": [
         "drive"
       ],
@@ -5724,6 +6036,7 @@
       "rating": 7.275,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Little Women (1994)/Little.Women.1994.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "4fd4675ffdcc8ee24f72c840b26ab60c",
+      "tmdb_id": "9587",
       "locations": [
         "drive"
       ],
@@ -5743,6 +6056,7 @@
       "rating": 7.821,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Logan (2017) [1080p] [YTS.AG]/Logan.2017.1080p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "900989a6a6952f82db1614daf8d6de25",
+      "tmdb_id": "263115",
       "locations": [
         "drive"
       ],
@@ -5761,6 +6075,7 @@
       "rating": 6.743,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Logan.Lucky.2017.1080p.BrRip.6CH.x265.HEVC-PSA/Logan.Lucky.2017.1080p.BrRip.6CH.x265.HEVC-PSA.mkv",
       "jellyfin_id": "788e2debc6db09a31ce61c74ef8ae28c",
+      "tmdb_id": "399170",
       "locations": [
         "drive"
       ],
@@ -5778,6 +6093,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Look Who's Back (2015)/Look.Who's.Back.2015.mp4",
       "jellyfin_id": "4a0398f220e13f81a8c4263e2cf7bc89",
+      "tmdb_id": "318917",
       "locations": [
         "drive"
       ],
@@ -5793,6 +6109,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/TV/LOST (2004-2010) Complete Box Set BRRip 720p x264 + ENG Sub",
       "jellyfin_id": "70c04b85e04c8c4f122822f1d380e507",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -5812,6 +6129,7 @@
       "rating": 7.928,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Love Exposure (2008)/Love.Exposure.2008.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b0a63d9356dec231816713534ab0d77a",
+      "tmdb_id": "28422",
       "locations": [
         "drive"
       ],
@@ -5832,6 +6150,7 @@
       "rating": 7.272,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Lust, Caution (2007)/Lust,.Caution.2007.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "d000c71622533ca9d024efce3838eea8",
+      "tmdb_id": "4588",
       "locations": [
         "drive"
       ],
@@ -5849,6 +6168,7 @@
       "rating": 5.125,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Luxurious Bone (2001)/Luxurious Bone (2001).mp4",
       "jellyfin_id": "859b3f32333d86ea77a564d81bbc2af0",
+      "tmdb_id": "241410",
       "locations": [
         "drive"
       ],
@@ -5867,6 +6187,7 @@
       "rating": 7.355,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Madaari (2016)/Madaari 2016 Hindi 720p - HDRip - x264 - AAC - Zi$t-WWRG.mp4",
       "jellyfin_id": "514ef6c1175414743199907d18d8a5d7",
+      "tmdb_id": "397365",
       "locations": [
         "drive"
       ],
@@ -5886,6 +6207,7 @@
       "rating": 6.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Make the Last Wish (2009)/Make the Last Wish (2009).mp4",
       "jellyfin_id": "80474e046dadc2afabc77191107511f4",
+      "tmdb_id": "639369",
       "locations": [
         "drive"
       ],
@@ -5905,6 +6227,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Mal Mo E The Secret Mission (2019)/Mal Mo E The Secret Mission (2019).mp4",
       "jellyfin_id": "75f7ed5af773417cff145999e131a94c",
+      "tmdb_id": "564863",
       "locations": [
         "drive"
       ],
@@ -5922,6 +6245,7 @@
       "rating": 7.553,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Manchester By The Sea (2016)/Manchester.By.The.Sea.2016.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "1f1bb2410519a4c90ced556b1ea35926",
+      "tmdb_id": "334541",
       "locations": [
         "drive"
       ],
@@ -5941,6 +6265,7 @@
       "rating": 6.208,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Mandy (2018)/Mandy.2018.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "ddb240a5302d581730d24e2e8856ed27",
+      "tmdb_id": "460885",
       "locations": [
         "drive"
       ],
@@ -5959,6 +6284,7 @@
       "rating": 6.792,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Manmarziyaan (2018)/Manmarziyaan 2018 Hindi Movie 720p WEB-DL x264 [MoviesEv.com].mp4",
       "jellyfin_id": "64173cf252636a882ab90c15e7e2a7a6",
+      "tmdb_id": "523277",
       "locations": [
         "drive"
       ],
@@ -5977,6 +6303,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Manto (2018)/Manto (2018).mp4",
       "jellyfin_id": "b813b3e2d4d99e09c4e11103ac9d0002",
+      "tmdb_id": "517975",
       "locations": [
         "drive"
       ],
@@ -5994,6 +6321,7 @@
       "rating": 7.103,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Masaan (2015)/Masaan.2015.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "60c03c43a17188292d269bbafe5d9b23",
+      "tmdb_id": "336203",
       "locations": [
         "drive"
       ],
@@ -6009,6 +6337,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/TV/Megalo Box (Season 1)",
       "jellyfin_id": "d538b49520e00268fa654e46c874d489",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -6028,6 +6357,7 @@
       "rating": 7.639,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Memoirs of a Geisha (2005)/Memoirs.of.a.Geisha.2005.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "b3c742b5ee5aebd8e32df956274f3c07",
+      "tmdb_id": "1904",
       "locations": [
         "drive"
       ],
@@ -6047,6 +6377,7 @@
       "rating": 7.466,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Memories.[1995]-Magnetic.Rose+Stink.Bomb+Cannon.Fodder-.x264.DVDrip.(Anime)/Memories.[1995]-Magnetic.Rose+Stink.Bomb+Cannon.Fodder-.x264.DVDrip.(Anime).mp4",
       "jellyfin_id": "2272551aa3e07c2e0bc04569c7932461",
+      "tmdb_id": "42994",
       "locations": [
         "drive"
       ],
@@ -6066,6 +6397,7 @@
       "rating": 8.058,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Memories of Murder (2003)/Memories of Murder (2003) 1080p BluRay 5.1Ch x265 HEVC SUJAIDR.mkv",
       "jellyfin_id": "67df02c4e9eb521602c3a1225905e601",
+      "tmdb_id": "11423",
       "locations": [
         "drive"
       ],
@@ -6084,6 +6416,7 @@
       "rating": 7.556,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Microhabitat/Microhabitat.mp4",
       "jellyfin_id": "4c3524397a0f7b7d1fd00ed47e3f1346",
+      "tmdb_id": "483297",
       "locations": [
         "drive"
       ],
@@ -6103,6 +6436,7 @@
       "rating": 7.848,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Millennium Actress (2001)/Millennium.Actress.2001.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "afcf831cd27b9e669e387ed0c8349c46",
+      "tmdb_id": "33320",
       "locations": [
         "drive"
       ],
@@ -6120,6 +6454,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Minari (2020)/Minari.2020.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "f811278cc6d8303798a13777a8f5df82",
+      "tmdb_id": "615643",
       "locations": [
         "drive"
       ],
@@ -6137,6 +6472,7 @@
       "rating": 8.251,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Miracle in cell No 7/Miracle in cell No 7.mp4",
       "jellyfin_id": "ac37a1a455d51fc05398c776af205f4e",
+      "tmdb_id": "158445",
       "locations": [
         "drive"
       ],
@@ -6155,6 +6491,7 @@
       "rating": 8,
       "path": "/Volumes/Backup Plus/All Movies/Andrei Tarkovsky/The Mirror (1974)/The Mirror (1974).mp4",
       "jellyfin_id": "9031dab304546149e042b2fdbc3d02a7",
+      "tmdb_id": "1396",
       "locations": [
         "drive"
       ],
@@ -6172,6 +6509,7 @@
       "rating": 7.826,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Mishima.A.Life.in.Four.Chapters.1985./Mishima.A.Life.in.Four.Chapters.1985.Japanese.Narration.Version.BDRip.1080p.x264.AAC-PoNg.mkv",
       "jellyfin_id": "f04ba651a18bfc35b3361c7a6abf83c8",
+      "tmdb_id": "27064",
       "locations": [
         "drive"
       ],
@@ -6189,6 +6527,7 @@
       "rating": 4,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Mom (2017)/Mom 2017 Hindi 720p HDTvRip x264 - LOKI - M2Tv.mkv",
       "jellyfin_id": "95c9beb4ce6161035293732af2d488c5",
+      "tmdb_id": "441889",
       "locations": [
         "drive"
       ],
@@ -6206,6 +6545,7 @@
       "rating": 6.646,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Monga (2010)/Monga aka Bang kah (2010) 720p.BRrip.Sujaidr.mkv",
       "jellyfin_id": "c2ffc6636e8c84c0ccb7a7bf3cee18f9",
+      "tmdb_id": "40911",
       "locations": [
         "drive"
       ],
@@ -6224,6 +6564,7 @@
       "rating": 6.864,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Monkey Man (2024) [1080p]/Monkey.Man.2024.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "9fdc31cf7cfd96e5255872594692685e",
+      "tmdb_id": "560016",
       "locations": [
         "drive"
       ],
@@ -6244,6 +6585,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/TV/Monogatari Series",
       "jellyfin_id": "b82154edbfe4390732c9127b5b3599a9",
+      "tmdb_id": "46195",
       "locations": [
         "drive"
       ],
@@ -6263,6 +6605,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Monsoon Wedding (2001)/Monsoon Wedding (2001).mp4",
       "jellyfin_id": "74e645739ab664a558893a867708a15d",
+      "tmdb_id": "480",
       "locations": [
         "drive"
       ],
@@ -6283,6 +6626,7 @@
       "rating": 8.5,
       "path": "/Volumes/Backup Plus/TV/Monster",
       "jellyfin_id": "a58fca1560388849b20b76b144c5345a",
+      "tmdb_id": "30981",
       "locations": [
         "drive"
       ],
@@ -6301,6 +6645,7 @@
       "rating": 7.565,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Moon (2009)/Moon.2009 720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "cc2ec4eb7431914f141a42bd058c4f26",
+      "tmdb_id": "17431",
       "locations": [
         "drive"
       ],
@@ -6318,6 +6663,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Moon-young (2015)/Moon-young (2015).mp4",
       "jellyfin_id": "c568e18b0e39c4d20d015f3f3191dd0b",
+      "tmdb_id": "423248",
       "locations": [
         "drive"
       ],
@@ -6335,6 +6681,7 @@
       "rating": 7.358,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Moonlight (2016)/Moonlight.2016.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "abf2cd370120a6cdc2c5719df14caa71",
+      "tmdb_id": "376867",
       "locations": [
         "drive"
       ],
@@ -6353,6 +6700,7 @@
       "rating": 6.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/More Than Family (2020)/More.Than.Family.2020.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "f7cf3423554b6c2e89b0c8dab0ac291a",
+      "tmdb_id": "626415",
       "locations": [
         "drive"
       ],
@@ -6372,6 +6720,7 @@
       "rating": 7.699,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Mother (2009)/Mother.2009.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "9a4a1088c6771bb3397b6dbb3d6151e8",
+      "tmdb_id": "30018",
       "locations": [
         "drive"
       ],
@@ -6391,6 +6740,7 @@
       "rating": 7.028,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla vs Mothra (1964).mkv",
       "jellyfin_id": "790adbd1f5ea8b78952c3ae1d91a5558",
+      "tmdb_id": "1682",
       "locations": [
         "drive"
       ],
@@ -6410,6 +6760,7 @@
       "rating": 7.902,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Mulan (1998)/Mulan.1998.720p.BRrip.x264.GAZ.YIFY.mp4",
       "jellyfin_id": "a74acccc8669d49bf00f8e59e27be882",
+      "tmdb_id": "10674",
       "locations": [
         "drive"
       ],
@@ -6427,6 +6778,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Mulk (2018)/Mulk (2018).mp4",
       "jellyfin_id": "0bb733ae214b2325b678940a48f7fbd4",
+      "tmdb_id": "526090",
       "locations": [
         "drive"
       ],
@@ -6444,6 +6796,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Mumbai Meri Jaan (2008)/Mumbai Meri Jaan (2008).mp4",
       "jellyfin_id": "63b811a76a05450b5b9c0f28d69efe0c",
+      "tmdb_id": "16537",
       "locations": [
         "drive"
       ],
@@ -6461,6 +6814,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My Brilliant Life (2014)/My.Brilliant.Life.2014.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "912c8632f0017a5533ff53f77c1eb788",
+      "tmdb_id": "282058",
       "locations": [
         "drive"
       ],
@@ -6479,6 +6833,7 @@
       "rating": 6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My Dream Class (2018)/[Movie]'별리섬' (My Dream Class)_HD.mp4",
       "jellyfin_id": "7de0832bc0fffaf2c4169ba8dc464370",
+      "tmdb_id": "556762",
       "locations": [
         "drive"
       ],
@@ -6496,6 +6851,7 @@
       "rating": 8.602,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My First Client (2019)/My.First.Client.2019.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "04167bb776940ccb9841f5ce1e28af84",
+      "tmdb_id": "591322",
       "locations": [
         "drive"
       ],
@@ -6516,6 +6872,7 @@
       "rating": 6.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My Girlfirend is a Serial Killer(2019)/Love.And.Murder.Of.Sheep.And.Wolf.2019.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "d99e3854ee390c3dc13698ad3950f68d",
+      "tmdb_id": "638210",
       "locations": [
         "drive"
       ],
@@ -6534,6 +6891,7 @@
       "rating": 7.119,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My Little Bride (2004)/My Little Bride.mkv",
       "jellyfin_id": "90c59cdfd1c3080857c259b971d15b20",
+      "tmdb_id": "44656",
       "locations": [
         "drive"
       ],
@@ -6554,6 +6912,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My Missing Valentine (2020)/My Missing Valentine (2020).mp4",
       "jellyfin_id": "6b24e4ee1996384cdf67d2c7d965bd68",
+      "tmdb_id": "733573",
       "locations": [
         "drive"
       ],
@@ -6574,6 +6933,7 @@
       "rating": 7.921,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/My Way (2011)/My.Way.2011.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b55c71a6a46d9aa0909cd6724c9d13c2",
+      "tmdb_id": "94047",
       "locations": [
         "drive"
       ],
@@ -6592,6 +6952,7 @@
       "rating": 6.914,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Nameless Gangster Rules Of The Time (2012)/Nameless.Gangster.Rules.Of.The.Time.2012.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "cdb19ff7bd6befed5b454fe4e31b57d9",
+      "tmdb_id": "89501",
       "locations": [
         "drive"
       ],
@@ -6610,6 +6971,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Nayakan (1987)/Nayakan (1987).mp4",
       "jellyfin_id": "253f69de5948565a5656e4142a198de5",
+      "tmdb_id": "29971",
       "locations": [
         "drive"
       ],
@@ -6629,6 +6991,7 @@
       "rating": 7.422,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/New World (2013)/New.World.2013.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "0d3aafa19de35aa554cfb5ea8d0116a8",
+      "tmdb_id": "165213",
       "locations": [
         "drive"
       ],
@@ -6646,6 +7009,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Night and Day (2008)/Night and Day (2008).mp4",
       "jellyfin_id": "7a20d27d718eff5a2bc3fb0a9d1036ee",
+      "tmdb_id": "57859",
       "locations": [
         "drive"
       ],
@@ -6666,6 +7030,7 @@
       "rating": 7.443,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Life is Short Walk on Girl/Life is Short Walk on Girl.mp4",
       "jellyfin_id": "ba80a844e32c2b9459b31fc112761d39",
+      "tmdb_id": "430214",
       "locations": [
         "drive"
       ],
@@ -6685,6 +7050,7 @@
       "rating": 7.371,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Nna Than Case Kodu (2022)/Nna Than Case Kodu (2022).mkv",
       "jellyfin_id": "710bd51c8a288e2d7c3ac3b0f894615b",
+      "tmdb_id": "864761",
       "locations": [
         "drive"
       ],
@@ -6704,6 +7070,7 @@
       "rating": 7.951,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/No Country For Old Men (2007)/No Country For Old Men.mp4",
       "jellyfin_id": "1f7e37f38110a5971bfcdc7c085dc7ca",
+      "tmdb_id": "6977",
       "locations": [
         "drive"
       ],
@@ -6722,6 +7089,7 @@
       "rating": 6.835,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/No One Killed Jessica (2011)/No One Killed Jessica (2011).mp4",
       "jellyfin_id": "228dcc41947c6325bbf0f9de2cf1b964",
+      "tmdb_id": "53569",
       "locations": [
         "laptop",
         "drive"
@@ -6742,6 +7110,7 @@
       "rating": 6.369,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/No Sudden Move (2021) [1080p] [WEBRip] [5.1] [YTS.MX]/No.Sudden.Move.2021.1080p.WEBRip.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "76e204d5aa39108f87a5316477757cda",
+      "tmdb_id": "649409",
       "locations": [
         "drive"
       ],
@@ -6759,6 +7128,7 @@
       "rating": 7.996,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Nobody Knows (2004) Japanese/Nobody Knows (2004).mp4",
       "jellyfin_id": "ee7535242f65098defaa2fcce76f07a0",
+      "tmdb_id": "2517",
       "locations": [
         "drive"
       ],
@@ -6776,6 +7146,7 @@
       "rating": 6.5,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Nobodys Daughter Haewon (2013)/Nobodys Daughter Haewon.mp4",
       "jellyfin_id": "3f1e6e97dc6e47255cafb4d25068958a",
+      "tmdb_id": "160075",
       "locations": [
         "drive"
       ],
@@ -6793,6 +7164,7 @@
       "rating": 7.174,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Nomadland (2020)/Chloe Zhao - Nomadland.2020.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "d9fcc50d8921048865b879a7c32648d5",
+      "tmdb_id": "581734",
       "locations": [
         "drive"
       ],
@@ -6811,6 +7183,7 @@
       "rating": 6.825,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Nope (2022)/Nope.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "dd5a69493bccdd07c02d5f3bf8bec72e",
+      "tmdb_id": "762504",
       "locations": [
         "drive"
       ],
@@ -6830,6 +7203,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Noriko’s Dinner Table (2005) - Sion Sono/Noriko’s Dinner Table (2005).mp4",
       "jellyfin_id": "48d12fc7f77aa4e8210752fa93455cea",
+      "tmdb_id": "42041",
       "locations": [
         "drive"
       ],
@@ -6849,6 +7223,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Noroi (2005)/Noroi (2005).mp4",
       "jellyfin_id": "4f6ca21d5880f896ef13c40c3b6dfac3",
+      "tmdb_id": "21506",
       "locations": [
         "drive"
       ],
@@ -6867,6 +7242,7 @@
       "rating": 7.265,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Notting Hill (1999)/Notting.Hill.1999.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
       "jellyfin_id": "655f058416bd6d682430f594076b20c0",
+      "tmdb_id": "509",
       "locations": [
         "drive"
       ],
@@ -6885,6 +7261,7 @@
       "rating": 7.7,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Oasis (2002)/Oasis.2002.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "1fa2f7dc2a586359b3f1c66d5b6758b4",
+      "tmdb_id": "26955",
       "locations": [
         "drive"
       ],
@@ -6904,6 +7281,7 @@
       "rating": 7.269,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Odd Man Out (1947) [1080p]/Odd.Man.Out.1947.1080p.BluRay.x264.[YTS.AG].mp4",
       "jellyfin_id": "cc30a0f40ade1a6b8c7ebea7d591377d",
+      "tmdb_id": "43461",
       "locations": [
         "drive"
       ],
@@ -6924,6 +7302,7 @@
       "rating": 8.277,
       "path": "/Volumes/Backup Plus/TV/Odd Taxi S01",
       "jellyfin_id": "1b6698001fb1d0e5c331e980df45c64a",
+      "tmdb_id": "116727",
       "locations": [
         "drive"
       ],
@@ -6941,6 +7320,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ode To My Father (2014)/Ode.To.My.Father.2014.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "507697842ec3ac1273747ba11eed461a",
+      "tmdb_id": "313108",
       "locations": [
         "drive"
       ],
@@ -6958,6 +7338,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ode to Goose/Ode to Goose.mp4",
       "jellyfin_id": "430bcc803e42e6bdc87255e830dcd890",
+      "tmdb_id": "546493",
       "locations": [
         "drive"
       ],
@@ -6976,6 +7357,7 @@
       "rating": 7.054,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Okay! Madam/Okay! Madam.mp4",
       "jellyfin_id": "639a0d18c176527503ba1d83cc9acaa8",
+      "tmdb_id": "599335",
       "locations": [
         "drive"
       ],
@@ -6993,6 +7375,7 @@
       "rating": 6.6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Old Days (2016)/Old.Days.2016.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "f6c8276ff698fd9679e9eb05caa397d4",
+      "tmdb_id": "427185",
       "locations": [
         "drive"
       ],
@@ -7013,6 +7396,7 @@
       "rating": 8.238,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Oldboy (2003)/Oldboy.2003.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "a724e82a88974553b99ea1ebf17374b0",
+      "tmdb_id": "670",
       "locations": [
         "drive"
       ],
@@ -7032,6 +7416,7 @@
       "rating": 6.958,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Om-Dar-B-Dar (1988)/Om Dar-B-Dar (1988) _ Full Movie HD (1080p).mp4",
       "jellyfin_id": "0d0283e0079927565a07e69dffb1c0db",
+      "tmdb_id": "242618",
       "locations": [
         "drive"
       ],
@@ -7049,6 +7434,7 @@
       "rating": 6.6,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/On The Beach At Night Alone (2017)/On.The.Beach.At.Night.Alone.2017.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b6c17633e0ed38ae3ef652bd1cdb8139",
+      "tmdb_id": "434773",
       "locations": [
         "drive"
       ],
@@ -7067,6 +7453,7 @@
       "rating": 7.604,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/On the Silver Globe (1988)/On the Silver Globe - Andrzej Żuławski (1988) 720p.mp4",
       "jellyfin_id": "65dce2598a31a0217db9a9a502dbe60d",
+      "tmdb_id": "27072",
       "locations": [
         "drive"
       ],
@@ -7085,6 +7472,7 @@
       "rating": 7.524,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/On Your Wedding Day (2018)/On.Your.Wedding.Day.2018.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "542629399db68d4c511d99e53814d485",
+      "tmdb_id": "532444",
       "locations": [
         "drive"
       ],
@@ -7104,6 +7492,7 @@
       "rating": 7.629,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/One Cut of the Dead (2017)/One.Cut.of.the.Dead.2017.BluRay.720p.Ganool.mkv",
       "jellyfin_id": "715fb3ea3d870cc587225e86df370968",
+      "tmdb_id": "513434",
       "locations": [
         "drive"
       ],
@@ -7121,6 +7510,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/One Night in Miami (2021)/One.Night.in.Miami.2021.720p.WEBRip.800MB.x264-GalaxyRG.mkv",
       "jellyfin_id": "be8569c3fb9a9e6cf30a6fc21fd5a5a8",
+      "tmdb_id": "661914",
       "locations": [
         "drive"
       ],
@@ -7139,6 +7529,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/One Sings The Other Doesnt (1977) [1080p] [BluRay] [YTS.MX]/One.Sings.The.Other.Doesnt.1977.1080p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "08682918d421c6f36ec495e6db2850db",
+      "tmdb_id": "63318",
       "locations": [
         "drive"
       ],
@@ -7157,6 +7548,7 @@
       "rating": 6.604,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Our Sunhi (2013)/Our.Sunhi.2013.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "1817ab7ae97eec3e754ca08ff37a72d8",
+      "tmdb_id": "211579",
       "locations": [
         "drive"
       ],
@@ -7176,6 +7568,7 @@
       "rating": 6.676,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Out of Sight 1998/Out of Sight 1998 1080p REMASTERED BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "7bf9616dd790dc02853d111e0c3e2117",
+      "tmdb_id": "1389",
       "locations": [
         "drive"
       ],
@@ -7194,6 +7587,7 @@
       "rating": 7.022,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Oye Lucky! Lucky Oye! (2009)/Oye Lucky! Lucky Oye! 2009 Hindi 720p BRRip CharmeLeon SilverRG.mkv",
       "jellyfin_id": "cb359654ade9aa901975e60bba073482",
+      "tmdb_id": "15975",
       "locations": [
         "drive"
       ],
@@ -7212,6 +7606,7 @@
       "rating": 7.391,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Paan Singh Tomar (2012)/Paan Singh Tomar.mp4",
       "jellyfin_id": "604eb5e85a4ec603b6016f576126d1fe",
+      "tmdb_id": "96398",
       "locations": [
         "drive"
       ],
@@ -7229,6 +7624,7 @@
       "rating": 6.155,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Page 3 (2005)/Page 3 (2005).mp4",
       "jellyfin_id": "51286fb780d419af526c88f7599fc936",
+      "tmdb_id": "20623",
       "locations": [
         "drive"
       ],
@@ -7248,6 +7644,7 @@
       "rating": 7.813,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Paprika (2006)/Paprika.2006.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "312f649a04d6a38a797dea1ec792b783",
+      "tmdb_id": "4977",
       "locations": [
         "drive"
       ],
@@ -7265,6 +7662,7 @@
       "rating": 6.4,
       "path": "/Volumes/Backup Plus/All Movies/Unsorted Get srt files/Park Hwa-young (2018)/Park Hwa-young (2018).mp4",
       "jellyfin_id": "6fbbf13d7d0b10b227cca5efccdc23e4",
+      "tmdb_id": "483295",
       "locations": [
         "drive"
       ],
@@ -7283,6 +7681,7 @@
       "rating": 7.808,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Pather Panchali (1955)/Pather.Panchali.1955.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "244225b298e4ded0a082385c56f50d5a",
+      "tmdb_id": "5801",
       "locations": [
         "drive"
       ],
@@ -7302,6 +7701,7 @@
       "rating": 8.329,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Pawn (2020)/Pawn.mp4",
       "jellyfin_id": "bf71b74e9b4afa7e9d87670a14d0a9f7",
+      "tmdb_id": "589174",
       "locations": [
         "drive"
       ],
@@ -7319,6 +7719,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Peppermint Candy (1999)/Peppermint.Candy.1999.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b26f4da669b3f62c68e4a0ef2edf9410",
+      "tmdb_id": "41245",
       "locations": [
         "drive"
       ],
@@ -7337,6 +7738,7 @@
       "rating": 8.302,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Perfect Blue (1997)/Perfect.Blue.1997.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "b9360a05db2f0c8c10b1b4e96106a1ee",
+      "tmdb_id": "10494",
       "locations": [
         "drive"
       ],
@@ -7354,6 +7756,7 @@
       "rating": 7.854,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Perfect Strangers (2017)/Perfect.Strangers.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "7b9d613e88f552b15a7068d2715e15ec",
+      "tmdb_id": "381341",
       "locations": [
         "drive"
       ],
@@ -7373,6 +7776,7 @@
       "rating": 3.5,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Phoonk (2008)/Phoonk (2008).mp4",
       "jellyfin_id": "f95d753c1926a27f0e29cf099ef4efdb",
+      "tmdb_id": "15979",
       "locations": [
         "drive"
       ],
@@ -7392,6 +7796,7 @@
       "rating": 7.111,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Pi (1998)/Pi.mp4",
       "jellyfin_id": "597edba63679ee7dc3c0aa66a19bf277",
+      "tmdb_id": "473",
       "locations": [
         "drive"
       ],
@@ -7410,6 +7815,7 @@
       "rating": 7.285,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Pickpocket (1959) [1080p] [BluRay] [YTS.MX]/Pickpocket.1959.1080p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "82da8d0c8f2cce3a251770f8cb6ea28d",
+      "tmdb_id": "690",
       "locations": [
         "drive"
       ],
@@ -7429,6 +7835,7 @@
       "rating": 7.291,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Pierrot.Le.Fou.1965.(Jean-Luc.Godard).1080p.BRRip.x264-Classics/Pierrot.Le.Fou.1965.(Jean-Luc.Godard).1080p.BRRip.x264-Classics.mkv",
       "jellyfin_id": "059432e7454987fe11a3456aa47df099",
+      "tmdb_id": "2786",
       "locations": [
         "drive"
       ],
@@ -7448,6 +7855,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Pitfall.1962.(Hiroshi.Teshigahara-Crime).720p.x264-Classics/Pitfall.1962.(Hiroshi.Teshigahara-Crime).720p.x264-Classics.mkv",
       "jellyfin_id": "845c21a9bb96b092522865022d37bb05",
+      "tmdb_id": "54146",
       "locations": [
         "drive"
       ],
@@ -7465,6 +7873,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Please Don't Save Me (2020)/Please Don't Save me (2020).mp4",
       "jellyfin_id": "d4cf36e2af106e59a3a78d13b04186a8",
+      "tmdb_id": "705989",
       "locations": [
         "drive"
       ],
@@ -7482,6 +7891,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Poetry (2010)/Poetry.2010.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "2cc7b411ba104284910eaa89fde634d0",
+      "tmdb_id": "47909",
       "locations": [
         "drive"
       ],
@@ -7501,6 +7911,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Ponyo/Ponyo 2008.mp4",
       "jellyfin_id": "b476aafc6ef0424d87c3d1692edf7d79",
+      "tmdb_id": "12429",
       "locations": [
         "drive"
       ],
@@ -7519,6 +7930,7 @@
       "rating": 6.686,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Pretty In Pink (1986) [WEBRip] [1080p] [YTS.AM]/Pretty.In.Pink.1986.1080p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "78a1f2aebd73ea6d3076ad9ca3fa294e",
+      "tmdb_id": "11522",
       "locations": [
         "drive"
       ],
@@ -7537,6 +7949,7 @@
       "rating": 7.443,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Pretty Woman (1990)/Pretty.Woman.1990.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "c8cfaa70631314617348e5ff1df48eb1",
+      "tmdb_id": "114",
       "locations": [
         "drive"
       ],
@@ -7555,6 +7968,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Pride and Prejudice (2005)/pride.and.prejudice.2005.720p.bluray.x264-nezu.mkv",
       "jellyfin_id": "4b63e0f504f921d0884f5cdbe3d345b1",
+      "tmdb_id": "4348",
       "locations": [
         "drive"
       ],
@@ -7574,6 +7988,7 @@
       "rating": 6.755,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Primer (2004)/Primer.2004.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "356a43d01e4dc546129dbfb19515ce19",
+      "tmdb_id": "14337",
       "locations": [
         "drive"
       ],
@@ -7593,6 +8008,7 @@
       "rating": 8.322,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Mononoke hime - Princess Mononoke/Mononoke hime - Princess Mononoke.mkv",
       "jellyfin_id": "31fd9d8d36250fb3ea3f3799362dfe9f",
+      "tmdb_id": "128",
       "locations": [
         "drive"
       ],
@@ -7610,6 +8026,7 @@
       "rating": 6.219,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Prospect (2018)/Prospect.2018.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "380df64f59dbef25fec3d050133d0e7e",
+      "tmdb_id": "506072",
       "locations": [
         "drive"
       ],
@@ -7629,6 +8046,7 @@
       "rating": 8.484,
       "path": "/Volumes/Backup Plus/All Movies/Tarantino/Pulp Fiction (1994)/Pulp.Fiction.1994.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "d6480a04305a9ffad11be1b3eb29e4ba",
+      "tmdb_id": "680",
       "locations": [
         "drive"
       ],
@@ -7648,6 +8066,7 @@
       "rating": 6.701,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Pulse/Pulse (Kairo) 2001 BD 720p (x265).mkv",
       "jellyfin_id": "cce7a5da7982c794398361159b757869",
+      "tmdb_id": "27324",
       "locations": [
         "drive"
       ],
@@ -7667,6 +8086,7 @@
       "rating": 6.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Punch (2011)/Punch.mp4",
       "jellyfin_id": "7281a20a87edec723614914e93351e10",
+      "tmdb_id": "91078",
       "locations": [
         "drive"
       ],
@@ -7686,6 +8106,7 @@
       "rating": 7.105,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Punch Drunk Love (2002)/Punch Drunk Love 2002 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "3ba280c59260cf23d71e9685f8182fb0",
+      "tmdb_id": "8051",
       "locations": [
         "drive"
       ],
@@ -7704,6 +8125,7 @@
       "rating": 7.226,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Pyaasa (1957)/Pyaasa (1957).mp4",
       "jellyfin_id": "70d04f04dd7139faa2b161fe1f9e9269",
+      "tmdb_id": "41053",
       "locations": [
         "drive"
       ],
@@ -7723,6 +8145,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Qarib Qarib Singlle (2017)/Qarib Qarib Singlle (2017).mp4",
       "jellyfin_id": "20b722bb718bed695e12af25fb1a91bf",
+      "tmdb_id": "479918",
       "locations": [
         "drive"
       ],
@@ -7741,6 +8164,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Rabindranath Tagore (1961)/Rabindranath Tagore (1961).mp4",
       "jellyfin_id": "bcd2c02519c6344627df9d836636322f",
+      "tmdb_id": "159213",
       "locations": [
         "drive"
       ],
@@ -7759,6 +8183,7 @@
       "rating": 7.887,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Raging Bull (1980) [1080p]/Raging.Bull.1980.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "cbdd619b289de42c3dae60064e5784db",
+      "tmdb_id": "1578",
       "locations": [
         "drive"
       ],
@@ -7776,6 +8201,7 @@
       "rating": 7.752,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Rain Man (1988)/Rain.Man.Br.YIFY.mkv",
       "jellyfin_id": "0b561c3f35e4b27e0885d4b2bce13982",
+      "tmdb_id": "380",
       "locations": [
         "drive"
       ],
@@ -7793,6 +8219,7 @@
       "rating": 7.919,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Raise The Red Lantern (1991)/Raise.The.Red.Lantern.1991.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "a31346462c03815f9423a66e3801bce6",
+      "tmdb_id": "10404",
       "locations": [
         "drive"
       ],
@@ -7812,6 +8239,7 @@
       "rating": 6.813,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Rangi Taranga (2019)/Rangi Taranga (2019) Hindi dub.mp4",
       "jellyfin_id": "b50d0bbf661b963fb00c58e09786bdc4",
+      "tmdb_id": "354667",
       "locations": [
         "drive"
       ],
@@ -7831,6 +8259,7 @@
       "rating": 8.037,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Rashomon (1950)/Rashomon.1950.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "3b228521f5acca8b93bdd28a330c8e56",
+      "tmdb_id": "548",
       "locations": [
         "drive"
       ],
@@ -7849,6 +8278,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Red Post on Escher Street (2020) Sion Sono/Red Post on Escher Street (2020) Sion Sono.mp4",
       "jellyfin_id": "60e5803d0cca5ef3bb7e8589057718a9",
+      "tmdb_id": "676211",
       "locations": [
         "drive"
       ],
@@ -7868,6 +8298,7 @@
       "rating": 7.507,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Redline (2009)/Redline 2009.1080p.BluRay.x264 . NVEE.mp4",
       "jellyfin_id": "fecaf2d1eff970c473fe009ad9f596ad",
+      "tmdb_id": "71883",
       "locations": [
         "drive"
       ],
@@ -7887,6 +8318,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/TV/ReLIFE",
       "jellyfin_id": "f095dd93c41a5ede15207786523eb527",
+      "tmdb_id": "66941",
       "locations": [
         "drive"
       ],
@@ -7905,6 +8337,7 @@
       "rating": 8.115,
       "path": "/Volumes/Backup Plus/All Movies/Tarantino/Reservoir Dogs (1992)/Reservoir Dogs.1992.BluRay.720p.x264.YIFY.mp4",
       "jellyfin_id": "cc62ed4e4ff0f87252e6ed50b49d4ed4",
+      "tmdb_id": "500",
       "locations": [
         "drive"
       ],
@@ -7920,6 +8353,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Review Notebook of My Embarrassing Days/Review Notebook of My Embarrassing Days.mp4",
       "jellyfin_id": "02b4e1d0027e2d13021efaa2019e0c21",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -7938,6 +8372,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Right Then, Wrong Now (2015)/Right Now, Wrong Then.mp4",
       "jellyfin_id": "c5afa82e0e734c420b59c5f6d2e69d8f",
+      "tmdb_id": "354275",
       "locations": [
         "drive"
       ],
@@ -7956,6 +8391,7 @@
       "rating": 7.082,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Ring [Ringu].1998.DVDRip.XviD-VLiS/Ring [Ringu].1998.DVDRip.XviD-VLiS.mkv",
       "jellyfin_id": "ca72f6bce45900f3002902650c80ad9e",
+      "tmdb_id": "2671",
       "locations": [
         "drive"
       ],
@@ -7971,6 +8407,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Road To Sangam (2010)/Road To Sangam (2010).mp4",
       "jellyfin_id": "9ab6a28b0536fd0d93f247ffa65616d3",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -7988,6 +8425,7 @@
       "rating": 8.362,
       "path": "/Volumes/Backup Plus/TV/Rocket Boys S01",
       "jellyfin_id": "dba1fa03a6f8c88d53ec8ff915b34f0a",
+      "tmdb_id": "138211",
       "locations": [
         "drive"
       ],
@@ -8005,6 +8443,7 @@
       "rating": 7.801,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Rocky (1976) [1080p]/Rocky.1976.1080p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "8cea82d7ff6eedc208904a486a1775c9",
+      "tmdb_id": "1366",
       "locations": [
         "drive"
       ],
@@ -8022,6 +8461,7 @@
       "rating": 7.303,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Rocky II (1979) [1080p]/Rocky.II.1979.1080p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "2be01ec0eeef9136f2c55f306444d074",
+      "tmdb_id": "1367",
       "locations": [
         "drive"
       ],
@@ -8039,6 +8479,7 @@
       "rating": 7.622,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Roma (2018)/Roma.2018.1080p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "6cca1255c1015489d39a8d3ad5b8606d",
+      "tmdb_id": "426426",
       "locations": [
         "drive"
       ],
@@ -8059,6 +8500,7 @@
       "rating": 7.121,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Ruby Sparks (2012)/Ruby.Sparks.2012.720p.BRrip.x264.YIFY.mp4",
       "jellyfin_id": "b809de1930463faad1c48144e52c6579",
+      "tmdb_id": "103332",
       "locations": [
         "drive"
       ],
@@ -8080,6 +8522,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Rurouni Kenshin Part I Origins (2012)/Rurouni.Kenshin.Part.I.Origins.2012.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "1db6ecab0b8205ee9bd86016d1af3469",
+      "tmdb_id": "127533",
       "locations": [
         "drive"
       ],
@@ -8100,6 +8543,7 @@
       "rating": 7.568,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Rurouni Kenshin Part II Kyoto Inferno (2014)/Rurouni.Kenshin.Part.II.Kyoto.Inferno.2014.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6a0b572f3c26573cc7776fe1c50621ff",
+      "tmdb_id": "221731",
       "locations": [
         "drive"
       ],
@@ -8119,6 +8563,7 @@
       "rating": 7.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Rurouni Kenshin Part III The Legend Ends (2014)/Rurouni.Kenshin.Part.III.The.Legend.Ends.2014.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "f56a2c9bb87d7a11aa9bb22dee0d0bd0",
+      "tmdb_id": "221732",
       "locations": [
         "drive"
       ],
@@ -8137,6 +8582,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Wes Anderson/Rushmore (1998)/Rushmore.1998.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "f043ee6cf97c02805234674ffe674684",
+      "tmdb_id": "11545",
       "locations": [
         "drive"
       ],
@@ -8156,6 +8602,7 @@
       "rating": 5.6,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/RX 100 (2018)/RX 100 (2018) Hindi 1080p WEB-DL x264 AAC [Team DRSD].mkv",
       "jellyfin_id": "473468d16e8521dc7d20d777183c97d7",
+      "tmdb_id": "535369",
       "locations": [
         "drive"
       ],
@@ -8175,6 +8622,7 @@
       "rating": 6.6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Sad Movie (2005)/Sad.Movie.2005.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6c59ea1080f8f0eff26943c8a0042bf2",
+      "tmdb_id": "18422",
       "locations": [
         "drive"
       ],
@@ -8194,6 +8642,7 @@
       "rating": 6.776,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Safety Not Guaranteed (2012)/Safety.Not.Guaranteed.2012.720p.BRrip.x264.YIFY.mp4",
       "jellyfin_id": "d4a270ba40bae9bc94edabc455eecc83",
+      "tmdb_id": "84332",
       "locations": [
         "drive"
       ],
@@ -8212,6 +8661,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Sairat (2016)/Sairat 2016.mp4",
       "jellyfin_id": "c07537e204ff92882566b578e1cfd9ea",
+      "tmdb_id": "383367",
       "locations": [
         "drive"
       ],
@@ -8230,6 +8680,7 @@
       "rating": 7.269,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Salaam Bombay! (1988) - Mira Nair/Salaam Bombay! (1988) - Mira Nair.mp4",
       "jellyfin_id": "c4432963940050ebb10f406bd0fff870",
+      "tmdb_id": "45129",
       "locations": [
         "drive"
       ],
@@ -8247,6 +8698,7 @@
       "rating": 8.06,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Samsara (2011) 1080p/Samsara.2011.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "f49ab4385a36bdcd101d3b651c345681",
+      "tmdb_id": "89708",
       "locations": [
         "drive"
       ],
@@ -8266,6 +8718,7 @@
       "rating": 8.3,
       "path": "/Volumes/Backup Plus/TV/Samurai Champloo",
       "jellyfin_id": "56c9327e62eca5b6c9cb70cfa29cb5c8",
+      "tmdb_id": "1063",
       "locations": [
         "drive"
       ],
@@ -8284,6 +8737,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Sarfarosh (1999)/Sarfarosh (1999).mp4",
       "jellyfin_id": "c974ed168fe82a6612cbf843af141428",
+      "tmdb_id": "31524",
       "locations": [
         "drive"
       ],
@@ -8303,6 +8757,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Sarkar (2005)/Sarkar (2005).mp4",
       "jellyfin_id": "b84aed12f6167fb93169e5709246cb66",
+      "tmdb_id": "20968",
       "locations": [
         "drive"
       ],
@@ -8323,6 +8778,7 @@
       "rating": 6.5,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Sarkar Raj (2008)/Sarkar Raj (2008).mp4",
       "jellyfin_id": "691c638c709625249f6939a63436494f",
+      "tmdb_id": "14394",
       "locations": [
         "drive"
       ],
@@ -8342,6 +8798,7 @@
       "rating": 8.6,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Schindlers List (1993)/Schindlers.List.1993.720p.BrRip.x264.BOKUTOX.YIFY.mp4",
       "jellyfin_id": "2aa58477a055493d6465ae2c40c8ab77",
+      "tmdb_id": "424",
       "locations": [
         "drive"
       ],
@@ -8360,6 +8817,7 @@
       "rating": 6.423,
       "path": "/Volumes/Backup Plus/TV/Scum's Wish",
       "jellyfin_id": "04f556bd72b0a8f0135180873ef268f1",
+      "tmdb_id": "69292",
       "locations": [
         "drive"
       ],
@@ -8378,6 +8836,7 @@
       "rating": 6.857,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Sea Fog (2014)/Sea.Fog.2014.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "10b7f75581ae3625e7b9a199b46b48c6",
+      "tmdb_id": "272691",
       "locations": [
         "drive"
       ],
@@ -8396,6 +8855,7 @@
       "rating": 6.561,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Searching (2018)/Searching.2018.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "7f6af6995996aaba16b69c49540f05f9",
+      "tmdb_id": "489999",
       "locations": [
         "drive"
       ],
@@ -8414,6 +8874,7 @@
       "rating": 7.421,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Sense And Sensibility (1995)/Sense.And.Sensibility.1995.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "226dc37b9067b54be462a70f06704bf6",
+      "tmdb_id": "4584",
       "locations": [
         "drive"
       ],
@@ -8434,6 +8895,7 @@
       "rating": 8.222,
       "path": "/Volumes/Backup Plus/TV/Serial Experiments Lain (1998)",
       "jellyfin_id": "234cebfa4fb7fe17861024d9c8fe84d0",
+      "tmdb_id": "1087",
       "locations": [
         "drive"
       ],
@@ -8452,6 +8914,7 @@
       "rating": 8.451,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Seven Samurai (1954)/Seven.Samurai.1954.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "97f96bc1f3a8866d6c4c365cfb64805a",
+      "tmdb_id": "346",
       "locations": [
         "drive"
       ],
@@ -8471,6 +8934,7 @@
       "rating": 8.389,
       "path": "/Volumes/Backup Plus/TV/Severance S01",
       "jellyfin_id": "24952880f8426a5ec89e0ac2349d3d0a",
+      "tmdb_id": "95396",
       "locations": [
         "drive"
       ],
@@ -8488,6 +8952,7 @@
       "rating": 5.2,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shahid/Shahid.mkv",
       "jellyfin_id": "14f71e6457ef92d1b5d0fa3935c3d1ef",
+      "tmdb_id": "1233297",
       "locations": [
         "drive"
       ],
@@ -8507,6 +8972,7 @@
       "rating": 7.228,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Shin Godzilla (2016)/Shin.Godzilla.2016.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "10659d7411a7453105a7faebaff66b8d",
+      "tmdb_id": "315011",
       "locations": [
         "drive"
       ],
@@ -8524,6 +8990,7 @@
       "rating": 6.923,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Ship Of Theseus (2012)/Ship.Of.Theseus.2012.720p.BluRay.x264.[YTS.AG].mp4",
       "jellyfin_id": "e9905292ab826136f58b23a68653e7ee",
+      "tmdb_id": "128207",
       "locations": [
         "drive"
       ],
@@ -8543,6 +9010,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Shoplifters (2018)/Shoplifters (2018) ‧ Drama Crime.mkv",
       "jellyfin_id": "277462effb258ec8a4ae0fe235d36926",
+      "tmdb_id": "505192",
       "locations": [
         "drive"
       ],
@@ -8561,6 +9029,7 @@
       "rating": 6.3,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shor In The City (2011)/Shor In The City (2011).mp4",
       "jellyfin_id": "bb51a922b8c91839bfe58c9ed3831612",
+      "tmdb_id": "61203",
       "locations": [
         "drive"
       ],
@@ -8584,6 +9053,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shuruaat Ka Interval (2014)/Interval 3D (2014).mp4",
       "jellyfin_id": "56dcd5f11f5edaa4a3f50c5fe47b9782",
+      "tmdb_id": "651878",
       "locations": [
         "drive"
       ],
@@ -8603,6 +9073,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Shutter/Shutter.mkv",
       "jellyfin_id": "fcc3c9c7623d603ca809bbd60c9de8e9",
+      "tmdb_id": "17111",
       "locations": [
         "drive"
       ],
@@ -8621,6 +9092,7 @@
       "rating": 8.419,
       "path": "/Volumes/Backup Plus/TV/Shogun S01",
       "jellyfin_id": "7676e761ada84c123c553ee8d94c429b",
+      "tmdb_id": "126308",
       "locations": [
         "drive"
       ],
@@ -8638,6 +9110,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Sikkim (1981) Satyajit Ray/Sikkim (1981) Satyajit Ray.mp4",
       "jellyfin_id": "b5f9af663b41a9b57033c1f3bbc338b6",
+      "tmdb_id": "265631",
       "locations": [
         "drive"
       ],
@@ -8655,6 +9128,7 @@
       "rating": 8.158,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Silenced (2011)/Silenced 2011 1080p BluRay x264 Korean AAC - Ozlem.mp4",
       "jellyfin_id": "268fc1d0e2670766c3553c9d6919bdc9",
+      "tmdb_id": "81481",
       "locations": [
         "drive"
       ],
@@ -8674,6 +9148,7 @@
       "rating": 7.493,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Sinners (2025)/Sinners.2025.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "91f4f920c62c49b7840c5f28e8d5415f",
+      "tmdb_id": "1233413",
       "locations": [
         "drive"
       ],
@@ -8691,6 +9166,7 @@
       "rating": 6.743,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Sixteen Candles (1984)/Sixten Candles 1984 Extended 1080p BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "78c919a880c5d3cbb0ab59904ff58bd3",
+      "tmdb_id": "15144",
       "locations": [
         "drive"
       ],
@@ -8710,6 +9186,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Sleepless in Seattle (1993)/Sleepless in Seattle 1993 REMASTERED 1080p BluRay HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "7a00756ea284aed5e1ef85250548d75e",
+      "tmdb_id": "858",
       "locations": [
         "drive"
       ],
@@ -8729,6 +9206,7 @@
       "rating": 6.9,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Solanin (2010)/Solanin (2010).mp4",
       "jellyfin_id": "494a4d8446864662b21795ab341f9b35",
+      "tmdb_id": "45580",
       "locations": [
         "drive"
       ],
@@ -8748,6 +9226,7 @@
       "rating": 7.802,
       "path": "/Volumes/Backup Plus/TV/Solar Opposites",
       "jellyfin_id": "ef41d21c15e3fa989061f95ad10313a1",
+      "tmdb_id": "97645",
       "locations": [
         "drive"
       ],
@@ -8767,6 +9246,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Andrei Tarkovsky/Solaris (1971)/Solaris.1971.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "afcbe90b279b0c4f65cd2b632bd32f7a",
+      "tmdb_id": "593",
       "locations": [
         "drive"
       ],
@@ -8787,6 +9267,7 @@
       "rating": 7.425,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Spellbound (2011)/Spellbound (2011).mp4",
       "jellyfin_id": "e7d29c211530e252d3ed854c962b7a80",
+      "tmdb_id": "92499",
       "locations": [
         "drive"
       ],
@@ -8806,6 +9287,7 @@
       "rating": 8.535,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Spirited Away/Spirited Away (2001).mkv",
       "jellyfin_id": "bcb74f215b7626f9f5cdb7f240429f86",
+      "tmdb_id": "129",
       "locations": [
         "drive"
       ],
@@ -8824,6 +9306,7 @@
       "rating": 7.341,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Split (2016)/Split.2016.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "143108ca3ffb3739feb84fa98d9d4e6e",
+      "tmdb_id": "381288",
       "locations": [
         "drive"
       ],
@@ -8842,6 +9325,7 @@
       "rating": 5.257,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Spring Breakers (2012)/Spring.Breakers.2012.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "e0492c8923f5005262a0bdaa6dc89384",
+      "tmdb_id": "122081",
       "locations": [
         "drive"
       ],
@@ -8859,6 +9343,7 @@
       "rating": 7.794,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Spring Summer Fall Winter And Spring (2003)/Spring,.Summer,.Fall,.Winter....And.Spring (2003).mp4",
       "jellyfin_id": "1ff36d195a1d7cd96887af85f5ea2e70",
+      "tmdb_id": "113",
       "locations": [
         "drive"
       ],
@@ -8877,6 +9362,7 @@
       "rating": 8.094,
       "path": "/Volumes/Backup Plus/All Movies/Andrei Tarkovsky/Stalker (1979)/Stalker (1979).mp4",
       "jellyfin_id": "213461ce04b4c6e82336c78273ef7e11",
+      "tmdb_id": "1398",
       "locations": [
         "drive"
       ],
@@ -8892,6 +9378,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Steins;Gate Live Stage Adptation /Steins;Gate Live Stage Adaptation – LIVING ADV SG Route.mp4",
       "jellyfin_id": "6f61a8497406a0b95fe5d1a3c8799262",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -8909,6 +9396,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Stone Skipping (2020)/Stone Skipping (2020).mp4",
       "jellyfin_id": "628781fae1272ac39f1b117622de7aa1",
+      "tmdb_id": "546775",
       "locations": [
         "drive"
       ],
@@ -8928,6 +9416,7 @@
       "rating": 6.475,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Suicide Club 2001 DVDRip Xvid LKRG/Suicide Club 2001 DVDRip Xvid LKRG.mkv",
       "jellyfin_id": "27d8778ca90481c2ff2804c0949bcac4",
+      "tmdb_id": "12720",
       "locations": [
         "drive"
       ],
@@ -8948,6 +9437,7 @@
       "rating": 7.247,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Summer Ghost (2021) [Movie] [V2] [BD 1080p HEVC OPUS] [Dual-Audio]/Summer Ghost (2021).mkv",
       "jellyfin_id": "d58f09750fc5c6013a248f435e45d712",
+      "tmdb_id": "798544",
       "locations": [
         "drive"
       ],
@@ -8966,6 +9456,7 @@
       "rating": 7.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Sunny (2011)/Sunny.mp4",
       "jellyfin_id": "a5fd9b490f43b384863e8b9852f6a306",
+      "tmdb_id": "77117",
       "locations": [
         "drive"
       ],
@@ -8984,6 +9475,7 @@
       "rating": 6.967,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Sunshine (2007)/Sunshine.2007.1080p.BrRip.x264.BOKUTOX.YIFY.mp4",
       "jellyfin_id": "4f8b41d5323143140e734e51c7348d70",
+      "tmdb_id": "1272",
       "locations": [
         "drive"
       ],
@@ -9002,6 +9494,7 @@
       "rating": 8.131,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Swing Kids (2018)/Swing.Kids.2018.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "00d930f8ed0a3be0c8660f4112bf8643",
+      "tmdb_id": "554779",
       "locations": [
         "drive"
       ],
@@ -9023,6 +9516,7 @@
       "rating": 6.925,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Swiss Army Man/Swiss.Army.Man.2016.1080p.BluRay.6CH.ShAaNiG.mkv",
       "jellyfin_id": "464bc54053a555b0699ebca092eea605",
+      "tmdb_id": "347031",
       "locations": [
         "drive"
       ],
@@ -9042,6 +9536,7 @@
       "rating": 7.464,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Sympathy For Mr. Vengeance (2002)/Sympathy.For.Mr..Vengeance.2002.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "3d29506192073f91f28e57287d6fd6f9",
+      "tmdb_id": "4689",
       "locations": [
         "drive"
       ],
@@ -9063,6 +9558,7 @@
       "rating": 7.998,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Tae Guk Gi The Brotherhood Of War (2004)/Tae.Guk.Gi.The.Brotherhood.Of.War.2004.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "c7ca1987317c4b7543d9df8ba7806fcb",
+      "tmdb_id": "11658",
       "locations": [
         "drive"
       ],
@@ -9082,6 +9578,7 @@
       "rating": 8.772,
       "path": "/Volumes/Backup Plus/TV/Takopii no Genzai S01 1080p WEBRip DD+ x265-EMBER",
       "jellyfin_id": "78527d38ac7378f97f83de4defcc78b0",
+      "tmdb_id": "284445",
       "locations": [
         "drive"
       ],
@@ -9099,6 +9596,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Tale Of Cinema (2005)/Tale.Of.Cinema.2005.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "159b698e0eae98b410081a06a0501d59",
+      "tmdb_id": "85550",
       "locations": [
         "drive"
       ],
@@ -9117,6 +9615,7 @@
       "rating": 4.75,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Teenage Hooker Became Killing Machine (2000)/Teenage Hooker Became Killing Machine (2000).mp4",
       "jellyfin_id": "9533c136ec588c50d83e5aa391bab81d",
+      "tmdb_id": "76819",
       "locations": [
         "drive"
       ],
@@ -9136,6 +9635,7 @@
       "rating": 6.774,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Terror of  Mechagodzilla (1977).mkv",
       "jellyfin_id": "26bad2a92468e1c6b12fcd4d9613bb53",
+      "tmdb_id": "19333",
       "locations": [
         "drive"
       ],
@@ -9155,6 +9655,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Adjustment Bureau (2011)/The.Adjustment.Bureau.2011.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "70109e232f2ef22ca9fa360f482a3f87",
+      "tmdb_id": "38050",
       "locations": [
         "drive"
       ],
@@ -9172,6 +9673,7 @@
       "rating": 7.22,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Pratidwandi (1970)/Pratidwandi (1970).mp4",
       "jellyfin_id": "479cc01243a250ddb18927a13a6d43a0",
+      "tmdb_id": "42498",
       "locations": [
         "drive"
       ],
@@ -9191,6 +9693,7 @@
       "rating": 8.186,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Apartment (1960) [1080p] [YTS.AG]/The.Apartment.1960.1080p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "de554c7cbe3e95343d977e0ecdc24a3e",
+      "tmdb_id": "284",
       "locations": [
         "drive"
       ],
@@ -9209,6 +9712,7 @@
       "rating": 8.14,
       "path": "/Volumes/Backup Plus/TV/The Bear",
       "jellyfin_id": "0ec909f4b51a670b83fdb3f647edd40d",
+      "tmdb_id": "136315",
       "locations": [
         "drive"
       ],
@@ -9228,6 +9732,7 @@
       "rating": 7.252,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Boondock Saints (1999)/The.Boondock.Saints.1999.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "29d801ed651efa83a7b976e80e351f70",
+      "tmdb_id": "8374",
       "locations": [
         "drive"
       ],
@@ -9246,6 +9751,7 @@
       "rating": 7.719,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Breakfast Club (1985)/The Breakfast Club 1985 Criterion 1080p BluRay HEVC x265 BONE.mkv",
       "jellyfin_id": "b909a145aebfb1b8285a85b4e2eef5a2",
+      "tmdb_id": "2108",
       "locations": [
         "drive"
       ],
@@ -9265,6 +9771,7 @@
       "rating": 7.767,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Chaser (2008)/The.Chaser.2008.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "257eafbc8647efdb19443f4d5e23c041",
+      "tmdb_id": "13855",
       "locations": [
         "drive"
       ],
@@ -9282,6 +9789,7 @@
       "rating": 7.61,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Classic (2002)/The Classic.mp4",
       "jellyfin_id": "d112f5f6816ed15af7376564a8de892a",
+      "tmdb_id": "42190",
       "locations": [
         "drive"
       ],
@@ -9301,6 +9809,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Wes Anderson/The Darjeeling Limited (2007)/The.Darjeeling.Limited.2007.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "6c96a0f400b2c5864ec560db270c1c8e",
+      "tmdb_id": "4538",
       "locations": [
         "drive"
       ],
@@ -9320,6 +9829,7 @@
       "rating": 7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Day I Died Unclosed Case/The Day I Died Unclosed Case.mkv",
       "jellyfin_id": "7b16dd4b08b52eb4a1a0d5e6dc9dffa1",
+      "tmdb_id": "609598",
       "locations": [
         "drive"
       ],
@@ -9341,6 +9851,7 @@
       "rating": 7.836,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/The Disappearance Of Haruhi Suzumiya/The Disappearance Of Haruhi Suzumiya.mkv",
       "jellyfin_id": "c6d80820f14e4a9aaf715bb423d48cb5",
+      "tmdb_id": "36865",
       "locations": [
         "drive"
       ],
@@ -9359,6 +9870,7 @@
       "rating": 7.177,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Dreamers (2003)/The Dreamers.2003.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "72d05d481e179d7b0340a27c5de31a96",
+      "tmdb_id": "1278",
       "locations": [
         "drive"
       ],
@@ -9378,6 +9890,7 @@
       "rating": 7.788,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Dude In Me (2019)/The.Dude.In.Me.2019.1080p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "1dc275b5d6bcfac184fcbaf14e19bca4",
+      "tmdb_id": "560527",
       "locations": [
         "drive"
       ],
@@ -9397,6 +9910,7 @@
       "rating": 6.306,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Endless (2017)/The.Endless.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "c0ba4d34dbc4ff82712182a598d44df7",
+      "tmdb_id": "430231",
       "locations": [
         "drive"
       ],
@@ -9414,6 +9928,7 @@
       "rating": 6.561,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Eye (Chinese)/The Eye (Chinese).mp4",
       "jellyfin_id": "61c65ed5e53f74ead745f5d9ab778159",
+      "tmdb_id": "10389",
       "locations": [
         "drive"
       ],
@@ -9432,6 +9947,7 @@
       "rating": 7.765,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Face of Another (1966)/The Face of Another (1966).mkv",
       "jellyfin_id": "b282b153dc795b4334ca9a5b90acb05e",
+      "tmdb_id": "29452",
       "locations": [
         "drive"
       ],
@@ -9450,6 +9966,7 @@
       "rating": 7.417,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Farewell (2019)/The.Farewell.2019.720p.WEBRip.x264-[YTS.LT].mp4",
       "jellyfin_id": "2ee788ea4978372487bae5366f3a9856",
+      "tmdb_id": "565310",
       "locations": [
         "drive"
       ],
@@ -9468,6 +9985,7 @@
       "rating": 7.443,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Fly (1986) [1080p]/The.Fly.1986.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "861d8a258b08b860a39065d336f98242",
+      "tmdb_id": "9426",
       "locations": [
         "drive"
       ],
@@ -9486,6 +10004,7 @@
       "rating": 7.014,
       "path": "/Volumes/Backup Plus/All Movies/Wes Anderson/The French Dispatch (2021)/The French Dispatch (2021).mp4",
       "jellyfin_id": "a160c5e7b9a582130af0d45370e1b540",
+      "tmdb_id": "542178",
       "locations": [
         "drive"
       ],
@@ -9505,6 +10024,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Front Line (2011)/The.Front.Line.2011.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "bd1c984bbd959d5567e80eb81016df60",
+      "tmdb_id": "79553",
       "locations": [
         "drive"
       ],
@@ -9524,6 +10044,7 @@
       "rating": 7.884,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Gangster, The Cop and The Devil/The Gangster, The Cop and The Devil.mp4",
       "jellyfin_id": "eef50dd46e569ac679ed3cad40690d2c",
+      "tmdb_id": "581528",
       "locations": [
         "drive"
       ],
@@ -9543,6 +10064,7 @@
       "rating": 7.588,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Kotonoha no Niwa Garden of Words/Kotonoha no Niwa Garden of Words.mp4",
       "jellyfin_id": "5f8a40a129d4cdfd41737776431439d5",
+      "tmdb_id": "198375",
       "locations": [
         "drive"
       ],
@@ -9561,6 +10083,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shuruaat Ka Interval (2014)/The Gatekeeper (2014).mp4",
       "jellyfin_id": "0e6e9bce5c827b752c075458af29291a",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -9580,6 +10103,7 @@
       "rating": 7.7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Gentlemen (2019)/The.Gentlemen.2019.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "bf46e6c94eb6182403f90bc03ad413fd",
+      "tmdb_id": "522627",
       "locations": [
         "drive"
       ],
@@ -9600,6 +10124,7 @@
       "rating": 7.773,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Toki wo Kakeru Shoujo (Dub)/Toki wo Kakeru Shoujo (Dub).mp4",
       "jellyfin_id": "57a82710bd7d8d5e40478f6494db3b0c",
+      "tmdb_id": "14069",
       "locations": [
         "drive"
       ],
@@ -9619,6 +10144,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The God of Cookery/The God of Cookery.mp4",
       "jellyfin_id": "b89c5cfe005393705af889af72b2c4d8",
+      "tmdb_id": "41343",
       "locations": [
         "drive"
       ],
@@ -9639,6 +10165,7 @@
       "rating": 7.165,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Good The Bad The Weird (2008)/The.Good.The.Bad.The.Weird.2008.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "1f88f10a3b55e61192f9433b570fe0c9",
+      "tmdb_id": "15067",
       "locations": [
         "drive"
       ],
@@ -9658,6 +10185,7 @@
       "rating": 6.613,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Grandmaster (2013)/The Grandmaster (2013) YTS.mp4",
       "jellyfin_id": "7a8435ef817e65de4521ce632ea04d5c",
+      "tmdb_id": "44865",
       "locations": [
         "drive"
       ],
@@ -9675,6 +10203,7 @@
       "rating": 7.796,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Grapes Of Wrath (1940) [BluRay] [720p] [YTS.AM]/The.Grapes.Of.Wrath.1940.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "2ca1cee5fba110d4d93683ed281b354f",
+      "tmdb_id": "596",
       "locations": [
         "drive"
       ],
@@ -9693,6 +10222,7 @@
       "rating": 8.28,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Charlie Chaplin - The Great Dictator (1940)/The.Great.Dictator.1940.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "e75963f3de4c21828e147310d9df7e8f",
+      "tmdb_id": "914",
       "locations": [
         "drive"
       ],
@@ -9712,6 +10242,7 @@
       "rating": 8.507,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Green Mile (1999)/The.Green.Mile.1999.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "937e42f387a0d70b28054eb3a4192192",
+      "tmdb_id": "497",
       "locations": [
         "drive"
       ],
@@ -9731,6 +10262,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Handmaiden (2016)/The Handmaiden (2016) BluRay 720p x264 875MB (nItRo)-XpoZ.mkv",
       "jellyfin_id": "953806c1c1a0d85a361b5dbb02f7faf6",
+      "tmdb_id": "290098",
       "locations": [
         "drive"
       ],
@@ -9750,6 +10282,7 @@
       "rating": 7.757,
       "path": "/Volumes/Backup Plus/All Movies/Tarantino/The Hateful Eight (2015)/The.Hateful.Eight.2015.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "67b087bb7b7c7a1259254557e80bbd77",
+      "tmdb_id": "273248",
       "locations": [
         "drive"
       ],
@@ -9767,6 +10300,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Nayak (1966)/Nayak (1966).mp4",
       "jellyfin_id": "0eda13fe775a5ceceeb0f01c20329453",
+      "tmdb_id": "112999",
       "locations": [
         "drive"
       ],
@@ -9786,6 +10320,7 @@
       "rating": 6.974,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Host (2006)/The.Host.2006.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "9db659e65c39c0e52df6d23262ab54c5",
+      "tmdb_id": "1255",
       "locations": [
         "drive"
       ],
@@ -9805,6 +10340,7 @@
       "rating": 8.17,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Human Condition I - No Greater Love (1959)/The Human Condition I - No Greater Love (1959).mkv",
       "jellyfin_id": "0d47c88831b678d33206f1e3354622fe",
+      "tmdb_id": "31217",
       "locations": [
         "drive"
       ],
@@ -9824,6 +10360,7 @@
       "rating": 6.2,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Invention of Lying (2009) {1080p]/The.Invention.of.Lying.2009.1080p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "0f0b41b1f6dc0e99c7c279f248873d49",
+      "tmdb_id": "23082",
       "locations": [
         "drive"
       ],
@@ -9843,6 +10380,7 @@
       "rating": 7.09,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Invisible Man (2020)/The.Invisible.Man.2020.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "13bec4f14c08b44768dd8e9a6a773422",
+      "tmdb_id": "570670",
       "locations": [
         "drive"
       ],
@@ -9862,6 +10400,7 @@
       "rating": 7.194,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
       "jellyfin_id": "46d0d63cd3406421e33388d9013f0933",
+      "tmdb_id": "950028",
       "locations": [
         "drive",
         "laptop"
@@ -9883,6 +10422,7 @@
       "rating": 7.576,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Irishman (2019)/The.Irishman.2019.720p.WEBRip.x264-[YTS.LT].mp4",
       "jellyfin_id": "60480dd2ea32dbc1da2f775bc7e30165",
+      "tmdb_id": "398978",
       "locations": [
         "drive"
       ],
@@ -9903,6 +10443,7 @@
       "rating": 7.962,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Iron Giant (1999)/The.Iron.Giant.1999.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "22cabb04f45916ab54e4a96e417ccd5f",
+      "tmdb_id": "10386",
       "locations": [
         "drive"
       ],
@@ -9920,6 +10461,7 @@
       "rating": 7.332,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Judge (2014)/The.Judge.2014.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "34a1b2b5bf36e9c5a31fefafc3304a3b",
+      "tmdb_id": "205587",
       "locations": [
         "drive"
       ],
@@ -9939,6 +10481,7 @@
       "rating": 6.965,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The King And The Clown (2005)/The.King.And.The.Clown.2005.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "eff3a57edc6ce6949a2ba6f9b1918580",
+      "tmdb_id": "45035",
       "locations": [
         "drive"
       ],
@@ -9956,6 +10499,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shuruaat Ka Interval (2014)/The Last Audition (2014).mp4",
       "jellyfin_id": "e49fb14bec4545a8917ded8eeedd5bbb",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -9974,6 +10518,7 @@
       "rating": 7.666,
       "path": "/Volumes/Backup Plus/TV/The Leftovers S01",
       "jellyfin_id": "c48d874afb785de4e21671a5e604c25d",
+      "tmdb_id": "54344",
       "locations": [
         "drive"
       ],
@@ -9992,6 +10537,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
       "jellyfin_id": "a464c1022410f98e47f966fe8e8ca7bd",
+      "tmdb_id": "842924",
       "locations": [
         "drive",
         "laptop"
@@ -10013,6 +10559,7 @@
       "rating": 7.472,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Lighthouse (2019)/The.Lighthouse.2019.720p.BluRay.x264-[YTS.LT].mp4",
       "jellyfin_id": "49ba6d65dec8a54f135067d977f53e3b",
+      "tmdb_id": "503919",
       "locations": [
         "drive"
       ],
@@ -10031,6 +10578,7 @@
       "rating": 7.623,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Man From the Earth (2007)/The.Man.From.Earth.2007.720p.x264.YIFY.mp4",
       "jellyfin_id": "9c74c055a29a77becdae203a815ddfcf",
+      "tmdb_id": "13363",
       "locations": [
         "drive"
       ],
@@ -10050,6 +10598,7 @@
       "rating": 7.687,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Man From Nowhere (2010)/The.Man.From.Nowhere.2010.REPACK.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6e1b2fe505a98b48bf16124c77e70de1",
+      "tmdb_id": "51608",
       "locations": [
         "drive"
       ],
@@ -10068,6 +10617,7 @@
       "rating": 7.111,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Man Standing Next (2020)/The.Man.Standing.Next.2020.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "d281d28f27799358f3f90a7ab5bcf401",
+      "tmdb_id": "566397",
       "locations": [
         "drive"
       ],
@@ -10086,6 +10636,7 @@
       "rating": 7.161,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Man Who Knew Infinity (2015)/The Man Who Knew Infinity (2015).mp4",
       "jellyfin_id": "60c9dd0812eea9c53472af3ed088aa3c",
+      "tmdb_id": "353326",
       "locations": [
         "drive"
       ],
@@ -10104,6 +10655,7 @@
       "rating": 4.5,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Mars Canon (2002)/The Mars Canon (2002).mp4",
       "jellyfin_id": "6f688b3aaa2586a1d2e00cbb93f8f7cf",
+      "tmdb_id": "239372",
       "locations": [
         "drive"
       ],
@@ -10123,6 +10675,7 @@
       "rating": 7.7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Martian (2015)/The.Martian.2015.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "b83baf905261825e34be14657cfc5bd3",
+      "tmdb_id": "286217",
       "locations": [
         "drive"
       ],
@@ -10140,6 +10693,7 @@
       "rating": 7.093,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Master (2012) [1080p]/The.Master.2012.1080p.BRrip.x264.GAZ.YIFY.mp4",
       "jellyfin_id": "318f2e624567e2eb2436630b8db30dde",
+      "tmdb_id": "68722",
       "locations": [
         "drive"
       ],
@@ -10158,6 +10712,7 @@
       "rating": 5.969,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Men Who Stare at Goats (2009)/The Men Who Stare at Goats(2009).mp4",
       "jellyfin_id": "931d72a2c7bc7002d191bd5855fe3ed2",
+      "tmdb_id": "10313",
       "locations": [
         "drive"
       ],
@@ -10175,6 +10730,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/Jana Aranya (1976)/Jana Aranya (1976).mp4",
       "jellyfin_id": "e25daee01ae926fc8328fd777a8dd41a",
+      "tmdb_id": "122445",
       "locations": [
         "drive"
       ],
@@ -10194,6 +10750,7 @@
       "rating": 6.952,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Mist (2007)/The.Mist.2007.720p.Bluray.x264.YIFY.mkv",
       "jellyfin_id": "454d5c1322210c1c9b1045b548063dd1",
+      "tmdb_id": "5876",
       "locations": [
         "drive"
       ],
@@ -10211,6 +10768,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/The Namesake (2006)/The Namesake (2006).mp4",
       "jellyfin_id": "2792109a063c897d290cce7ccf8f185f",
+      "tmdb_id": "16727",
       "locations": [
         "drive"
       ],
@@ -10228,6 +10786,7 @@
       "rating": 7.364,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Net (2016)/The.Net.2016.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "888a596b071f111512e725bf3ff2fa3f",
+      "tmdb_id": "412094",
       "locations": [
         "drive"
       ],
@@ -10247,6 +10806,7 @@
       "rating": 7.033,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Northman (2022)/The Northman (2022).mp4",
       "jellyfin_id": "a3057b0b9b0f86157db0379d6ebe0d1f",
+      "tmdb_id": "639933",
       "locations": [
         "drive"
       ],
@@ -10266,6 +10826,7 @@
       "rating": 7.652,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Outlaws (2017)/The Outlaws.mp4",
       "jellyfin_id": "60e7749b77c2070634d3f96f356c226b",
+      "tmdb_id": "479718",
       "locations": [
         "drive"
       ],
@@ -10284,6 +10845,7 @@
       "rating": 8.375,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Pianist (2002)/The.Pianist.720p.BrRip.x264.YIFY.mkv",
       "jellyfin_id": "08e6976af677fa6068924972881816cc",
+      "tmdb_id": "423",
       "locations": [
         "drive"
       ],
@@ -10305,6 +10867,7 @@
       "rating": 7.698,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Princess Bride (1987)/The Princess Bride .1987.720p.BRRip.x264.YIFY.mp4",
       "jellyfin_id": "c0daf1f9121baec9d65d999fb2136a1b",
+      "tmdb_id": "2493",
       "locations": [
         "drive"
       ],
@@ -10324,6 +10887,7 @@
       "rating": 6.852,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Promise (2017)/The Promise.mp4",
       "jellyfin_id": "863039cd03ca7efcb3d0e0771df24ead",
+      "tmdb_id": "470719",
       "locations": [
         "drive"
       ],
@@ -10344,6 +10908,7 @@
       "rating": 7.442,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/The Red Turtle (2016)/The.Red.Turtle.2016.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "0c78a69bd1c9b0e62155ab93f4f96ad0",
+      "tmdb_id": "337703",
       "locations": [
         "drive"
       ],
@@ -10363,6 +10928,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Godzilla-Toho/Godzilla (1984).mkv",
       "jellyfin_id": "74044ffd00d81a39ddd24dfedcb74a04",
+      "tmdb_id": "421467",
       "locations": [
         "drive"
       ],
@@ -10381,6 +10947,7 @@
       "rating": 7.5,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Road Home (1999)/The.Road.Home.1999.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "854f5c61a6ec58b70bdcc837b94bde9b",
+      "tmdb_id": "12276",
       "locations": [
         "drive"
       ],
@@ -10401,6 +10968,7 @@
       "rating": 7.337,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Roundup (2022)/The.Roundup.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "6cf8e5ebef8277823fbd26dc36393d51",
+      "tmdb_id": "619803",
       "locations": [
         "drive"
       ],
@@ -10419,6 +10987,7 @@
       "rating": 7.456,
       "path": "/Volumes/Backup Plus/All Movies/Wes Anderson/The Royal Tenenbaums (2001)/The.Royal.Tenenbaums.2001.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "a9a488ebacb3718cc35986e0f75dd8d4",
+      "tmdb_id": "9428",
       "locations": [
         "drive"
       ],
@@ -10439,6 +11008,7 @@
       "rating": 7.224,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Secret Life of Walter Mitty (2013)/The Secret Life of Walter Mitty.mp4",
       "jellyfin_id": "a8b4d1ff331ad4962601bcaaa7c49aa7",
+      "tmdb_id": "116745",
       "locations": [
         "drive"
       ],
@@ -10458,6 +11028,7 @@
       "rating": 7.668,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/The Secret World of Arrietty/The Secret World of Arrietty.mp4",
       "jellyfin_id": "e363ce304517233ddec0416d2fbccb8f",
+      "tmdb_id": "51739",
       "locations": [
         "drive"
       ],
@@ -10477,6 +11048,7 @@
       "rating": 7.237,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Shape Of Water (2017)/The.Shape.Of.Water.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "5e803fbaba261461a96c19605f9e7440",
+      "tmdb_id": "399055",
       "locations": [
         "drive"
       ],
@@ -10494,6 +11066,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Skeleton Twins (2014)/The.Skeleton.Twins.2014.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "f9996d1966a0e72c3ea672d7616d05d9",
+      "tmdb_id": "244772",
       "locations": [
         "drive"
       ],
@@ -10513,6 +11086,7 @@
       "rating": 7.374,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Spy Gone North (2018)/The.Spy.Gone.North.2018.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "329436ba1af4c1cfe24d5abf113d4076",
+      "tmdb_id": "517991",
       "locations": [
         "drive"
       ],
@@ -10530,6 +11104,7 @@
       "rating": 6.744,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Square (2017)/The.Square.2017.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "db39eb1519a5005efe71f28da4e8ff36",
+      "tmdb_id": "401246",
       "locations": [
         "drive"
       ],
@@ -10548,6 +11123,7 @@
       "rating": 6.954,
       "path": "/Volumes/Backup Plus/All Movies/Wes Anderson/The Squid And The Whale (2005)/The.Squid.And.The.Whale.2005.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "0cac1944bedb89d3d9d808a527421311",
+      "tmdb_id": "10707",
       "locations": [
         "drive"
       ],
@@ -10567,6 +11143,7 @@
       "rating": 7.167,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Terror Live (2013)/The Terror Live 720p.mp4",
       "jellyfin_id": "b172e25cae4d802ea2920aea4fcd936a",
+      "tmdb_id": "209764",
       "locations": [
         "drive"
       ],
@@ -10585,6 +11162,7 @@
       "rating": 6.711,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Thieves (2012)/The.Thieves.2012.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "15a3f7d3e9d250af89accaa80504747e",
+      "tmdb_id": "124157",
       "locations": [
         "drive"
       ],
@@ -10603,6 +11181,7 @@
       "rating": 7.894,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Third Man (1949)/The Third Man (1949).mkv",
       "jellyfin_id": "8e3bd210db78d0b8e18eb5f6f81998c4",
+      "tmdb_id": "1092",
       "locations": [
         "drive"
       ],
@@ -10622,6 +11201,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The.Trial.1962.(Franz.Kafka-Thriller).1080p.BRRip.x264-Classics/The.Trial.1962.(Franz.Kafka-Thriller).1080p.BRRip.x264-Classics.mkv",
       "jellyfin_id": "49b99825e968127bb248b0ce7011c461",
+      "tmdb_id": "3009",
       "locations": [
         "drive"
       ],
@@ -10640,6 +11220,7 @@
       "rating": 7.378,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Wailing/The.Wailing.2016.1080p.BluRay.10bit.HEVC.6CH-MkvCage.ws.mkv",
       "jellyfin_id": "49e3fb15e79708949aedfbda0d78536a",
+      "tmdb_id": "293670",
       "locations": [
         "drive"
       ],
@@ -10659,6 +11240,7 @@
       "rating": 6.989,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Walk (2015)/The.Walk.2015.1080p.BluRay.x264.[YTS.AG].mp4",
       "jellyfin_id": "5cff5bf262caf3a8b11cde6b989b1a0c",
+      "tmdb_id": "285783",
       "locations": [
         "drive"
       ],
@@ -10677,6 +11259,7 @@
       "rating": 7.992,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Way Home (2002)/The.Way.Home.2002.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "5f729029678821e4ca62774b227bf20f",
+      "tmdb_id": "33251",
       "locations": [
         "drive"
       ],
@@ -10695,6 +11278,7 @@
       "rating": 7.138,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Way Way Back (2013)/The.Way.Way.Back.2013.720p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "ed62ca61f13061a9700527fd5c653f27",
+      "tmdb_id": "147773",
       "locations": [
         "drive"
       ],
@@ -10715,6 +11299,7 @@
       "rating": 7.397,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Witch Part 2. The Other One (2022)/The.Witch.Part.2..The.Other.One.2022.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "e5a43bbdfeca0f28f3df2f53c30a7e1d",
+      "tmdb_id": "615173",
       "locations": [
         "drive"
       ],
@@ -10732,6 +11317,7 @@
       "rating": 6.615,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/The Woman Who Ran (2020)/The.Woman.Who.Ran.2020.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "e9970da4a33a8efd8ee66f743aa83e9a",
+      "tmdb_id": "662401",
       "locations": [
         "drive"
       ],
@@ -10749,6 +11335,7 @@
       "rating": 8.102,
       "path": "/Volumes/Backup Plus/All Movies/Satyajit Ray/The World Of Apu (1959)/The.World.Of.Apu.1959.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "c3b333fb65bbf78c768fc2302d0fb8e0",
+      "tmdb_id": "896",
       "locations": [
         "drive"
       ],
@@ -10767,6 +11354,7 @@
       "rating": 7.536,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Wrestler (2008)/400MB the wrestler - BRRIP.mp4",
       "jellyfin_id": "8d4afb1efea9de1837162adf95f42611",
+      "tmdb_id": "12163",
       "locations": [
         "drive"
       ],
@@ -10786,6 +11374,7 @@
       "rating": 7.357,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/The Yellow Sea (2010)/TheYellowSea.brrip.720p.2010.mp4",
       "jellyfin_id": "8db51c292bd9fcc31f23e07124215d16",
+      "tmdb_id": "57361",
       "locations": [
         "drive"
       ],
@@ -10803,6 +11392,7 @@
       "rating": 8.061,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/There Will Be Blood 2007 1080p AV1 10Bit DKong/There Will Be Blood 2007 1080p AV1 10Bit DKong.mkv",
       "jellyfin_id": "5cb939757084ae5d16f3c2f1781a9ef6",
+      "tmdb_id": "7345",
       "locations": [
         "drive"
       ],
@@ -10822,6 +11412,7 @@
       "rating": 7.297,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/They Live (1988) [1080p]/They.Live.1988.1080p.BluRay.x264.YIFY.mp4",
       "jellyfin_id": "512a1d1b0831d464289cbdcd988f017c",
+      "tmdb_id": "8337",
       "locations": [
         "drive"
       ],
@@ -10841,6 +11432,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Thirst (2009)/Thirst (2009).mp4",
       "jellyfin_id": "9185f2d5436b349dd5e7ce2066ed43a3",
+      "tmdb_id": "22536",
       "locations": [
         "drive"
       ],
@@ -10859,6 +11451,7 @@
       "rating": 8.056,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Three Billboards Outside Ebbing, Missouri (2017)/Three.Billboards.Outside.Ebbing,.Missouri.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "50cf552be88ec5c501df440b73f62026",
+      "tmdb_id": "359940",
       "locations": [
         "drive"
       ],
@@ -10878,6 +11471,7 @@
       "rating": 7.291,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Thunderbolts (2025)/Thunderbolts.2025.REPACK.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "2ef34763eb58631ca4eb4b44e3e9d45a",
+      "tmdb_id": "986056",
       "locations": [
         "drive"
       ],
@@ -10893,6 +11487,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/To Jenny (2018)/TO JENNY I 투 제니- Ep.1.mp4",
       "jellyfin_id": "98afb95aaf2f90e2ebc595681823180e",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -10908,6 +11503,7 @@
       "rating": null,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/To Jenny (2018)/TO JENNY I 투 제니- Ep.2.mp4",
       "jellyfin_id": "c0e833ae33c23756b128241587ff2595",
+      "tmdb_id": null,
       "locations": [
         "drive"
       ],
@@ -10927,6 +11523,7 @@
       "rating": 8.1,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/To Live (1994)/To.Live.1994.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "049dad25355b1fcbabd93d0f45f93975",
+      "tmdb_id": "31439",
       "locations": [
         "drive"
       ],
@@ -10944,6 +11541,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Tokyo Story (1953)/Tokyo.Story.1953.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "c8485d93510f03074b19a4b90716bf3c",
+      "tmdb_id": "18148",
       "locations": [
         "drive"
       ],
@@ -10965,6 +11563,7 @@
       "rating": 6.537,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Tokyo Tribe (2014) Sion Sono/Tokyo Tribe (2014) Sion Sono.mp4",
       "jellyfin_id": "15420651e3f40a8fb3db1486cc91519d",
+      "tmdb_id": "240566",
       "locations": [
         "drive"
       ],
@@ -10983,6 +11582,7 @@
       "rating": 7.861,
       "path": "/Volumes/Backup Plus/TV/Tokyo Vice (2022) Season 1 S01 (1080p BluRay x265 HEVC 10bit AAC5.1 Vyndros)",
       "jellyfin_id": "86c9eb0c63c432aea5e8e2ac67c6578a",
+      "tmdb_id": "90296",
       "locations": [
         "drive"
       ],
@@ -11000,6 +11600,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Tokyo.sora (2002)/Tokyo.sora (2002).mp4",
       "jellyfin_id": "f50f15259f4babb3b502ad4b889ef6b5",
+      "tmdb_id": "125858",
       "locations": [
         "drive"
       ],
@@ -11019,6 +11620,7 @@
       "rating": 7.067,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Top Gun (1986)/Top Gun (1986) 720p BrRip x264 YIFY.mp4",
       "jellyfin_id": "f3efac5158228c2b8aff07b6beb15951",
+      "tmdb_id": "744",
       "locations": [
         "drive"
       ],
@@ -11039,6 +11641,7 @@
       "rating": 6.608,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Topsy-Turvy (1999) [1080p] [BluRay] [5.1] [YTS.MX]/Topsy-Turvy.1999.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "d5938afc62c1ed77903d75cc34c7321a",
+      "tmdb_id": "46435",
       "locations": [
         "drive"
       ],
@@ -11058,6 +11661,7 @@
       "rating": 7.739,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Touch Of Evil (1958) [BluRay] [1080p] [YTS.AM]/Touch.Of.Evil.1958.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "8c1e7113b872e7471368e9c67f6bd32b",
+      "tmdb_id": "1480",
       "locations": [
         "drive"
       ],
@@ -11077,6 +11681,7 @@
       "rating": 7.087,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Traffic.2000.720p.BluRay.999MB.HQ.x265.10bit-GalaxyRG[TGx]/Traffic.2000.720p.BluRay.999MB.HQ.x265.10bit-GalaxyRG.mkv",
       "jellyfin_id": "2939326ac2151b5eabb96e06008ffd0d",
+      "tmdb_id": "1900",
       "locations": [
         "drive"
       ],
@@ -11094,6 +11699,7 @@
       "rating": 5.333,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Traffic Signal (2007)/Traffic Signal (2007).mp4",
       "jellyfin_id": "5ccc15a3328ad75ce36abba01f112671",
+      "tmdb_id": "46426",
       "locations": [
         "drive"
       ],
@@ -11112,6 +11718,7 @@
       "rating": 8,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Trainspotting (1996) [1080p]/Trainspotting.1996.1080p.BrRip.x264.BOKUTOX.YIFY.mp4",
       "jellyfin_id": "e6a24e5a90459612e2478b974e25b2bb",
+      "tmdb_id": "627",
       "locations": [
         "drive"
       ],
@@ -11129,6 +11736,7 @@
       "rating": 7.168,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Trumbo (2015)/Trumbo.2015.720p.BluRay.x264-[YTS.AG].mp4",
       "jellyfin_id": "1cad622e193cc7aef6114431a4464898",
+      "tmdb_id": "294016",
       "locations": [
         "drive"
       ],
@@ -11147,6 +11755,7 @@
       "rating": 7.287,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Tunnel (2016)/Tunnel (2016).mp4",
       "jellyfin_id": "7d5f23764ba9e14b4fa01225934ec87f",
+      "tmdb_id": "390497",
       "locations": [
         "drive"
       ],
@@ -11166,6 +11775,7 @@
       "rating": 7.607,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/12 Monkeys (1995)/12.Monkeys.1995.BluRay.x264.720p .YIFY.mp4",
       "jellyfin_id": "1ea4b9a7ec5b7bd5b3e6b021c9133794",
+      "tmdb_id": "63",
       "locations": [
         "drive"
       ],
@@ -11183,6 +11793,7 @@
       "rating": 7.113,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Twenty (2015)/Twenty.2014.720p.WEB-DL.H264.AAC-QUiCKY.mp4",
       "jellyfin_id": "1d261508c79d1a28b3cd3bfae2cc34e2",
+      "tmdb_id": "331251",
       "locations": [
         "drive"
       ],
@@ -11200,6 +11811,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
       "jellyfin_id": "4fbf40fc7b71d91b9943a67b4c8a551b",
+      "tmdb_id": "45316",
       "locations": [
         "drive",
         "laptop"
@@ -11221,6 +11833,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Ugly (2013)/Ugly.2013.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "f8a921ad80963ddbd65a94da321de75c",
+      "tmdb_id": "191726",
       "locations": [
         "drive"
       ],
@@ -11240,6 +11853,7 @@
       "rating": 7.143,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Unbreakable (2000)/Unbreakable.2000.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "7ce15cfaf4c5397723e600ce55345fcc",
+      "tmdb_id": "9741",
       "locations": [
         "drive"
       ],
@@ -11257,6 +11871,7 @@
       "rating": 7.4,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Uncle Vanya (2020)/Uncle.Vanya.2020.HDRip.XviD.AC3-EVO.mkv",
       "jellyfin_id": "d00c041d10141a7bff0cb854224d0e22",
+      "tmdb_id": "743090",
       "locations": [
         "drive"
       ],
@@ -11276,6 +11891,7 @@
       "rating": 6.4,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Under The Silver Lake (2018)/Under.The.Silver.Lake.2018.1080p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "7eb0838b09b8ea3ef8df77c6004b856b",
+      "tmdb_id": "396461",
       "locations": [
         "drive"
       ],
@@ -11294,6 +11910,7 @@
       "rating": 6.907,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Up In The Air (2009) [1080p]/Up.In.The.Air.2009.1080p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "b28747bbea20d575863874eaafda4057",
+      "tmdb_id": "22947",
       "locations": [
         "drive"
       ],
@@ -11312,6 +11929,7 @@
       "rating": 6.947,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Us (2019)/Us.2019.720p.WEBRip.x264-[YTS.AM].mp4",
       "jellyfin_id": "9a69aa15df8e18cbce7eee9a0b1a3d02",
+      "tmdb_id": "458723",
       "locations": [
         "drive"
       ],
@@ -11331,6 +11949,7 @@
       "rating": 7.1,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Vaastav: The Reality (1999)/Vaastav: The Reality (1999).mp4",
       "jellyfin_id": "635288ee432c703ae1ec54bc7a9b8fa4",
+      "tmdb_id": "146270",
       "locations": [
         "drive"
       ],
@@ -11349,6 +11968,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Vanishing Time A Boy Who Returned (2016)/Vanishing.Time.A.Boy.Who.Returned.2016.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "b49596b91a841e92d717451fc98bcf4c",
+      "tmdb_id": "382217",
       "locations": [
         "drive"
       ],
@@ -11367,6 +11987,7 @@
       "rating": 6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Very Ordinary Couple (2013)/Very Ordinary Couple (2013).mp4",
       "jellyfin_id": "3e219a136786deba1b16242a4dd516ae",
+      "tmdb_id": "180252",
       "locations": [
         "drive"
       ],
@@ -11385,6 +12006,7 @@
       "rating": 7.441,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Voice of Silence (2020)/Voice of Silence.mp4",
       "jellyfin_id": "a01f2eb7258d9741b40e9b20abaa82f6",
+      "tmdb_id": "606740",
       "locations": [
         "drive"
       ],
@@ -11404,6 +12026,7 @@
       "rating": 7.48,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Waking Life (2001)/Waking.Life.2001.1080p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "b5e05311810f092bdd89dcc7acfb4313",
+      "tmdb_id": "9081",
       "locations": [
         "drive"
       ],
@@ -11423,6 +12046,7 @@
       "rating": 7.498,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Walk the Line (2005)/Walk.the.Line.EXTENDED.2005.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "e236da5bfe35f2d7a5cc0e62aa099f49",
+      "tmdb_id": "69",
       "locations": [
         "drive"
       ],
@@ -11440,6 +12064,7 @@
       "rating": 6,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Bokura wa aruku, tada soredake (2009)/Bokura wa aruku, tada soredake (2009).mp4",
       "jellyfin_id": "aebffc1a87989560a5b1df327289c99d",
+      "tmdb_id": "371659",
       "locations": [
         "drive"
       ],
@@ -11459,6 +12084,7 @@
       "rating": 8.186,
       "path": "/Volumes/Backup Plus/TV/WandaVision S1",
       "jellyfin_id": "be287e4778070b4a8c20f51031cd46b4",
+      "tmdb_id": "85271",
       "locations": [
         "drive"
       ],
@@ -11476,6 +12102,7 @@
       "rating": 7.6,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Way Back Home (2013)/Way.Back.Home.2013.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "440b9e6ded4f53d32a799db8c08124c1",
+      "tmdb_id": "242458",
       "locations": [
         "drive"
       ],
@@ -11496,6 +12123,7 @@
       "rating": 7.978,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Weathering With You (Tenki no Ko)/Weathering With You (Tenki no Ko).mkv",
       "jellyfin_id": "b5ecc41be0c2d4f864348b19f700b52f",
+      "tmdb_id": "568160",
       "locations": [
         "drive"
       ],
@@ -11515,6 +12143,7 @@
       "rating": 7.455,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Welcome To Dongmakgol (2005)/Welcome To Dongmakgol (2005) 720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "e25e154ade02af031f2e08700769259d",
+      "tmdb_id": "14968",
       "locations": [
         "drive"
       ],
@@ -11532,6 +12161,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/What a Man Wants/What a Man Wants.mp4",
       "jellyfin_id": "494769a19ec1c775b1ac964b1a221ac0",
+      "tmdb_id": "511883",
       "locations": [
         "drive"
       ],
@@ -11551,6 +12181,7 @@
       "rating": 6.7,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/What Happened to Our Nest Egg (2022)/What Happened to Our Nest Egg (2022).mp4",
       "jellyfin_id": "e5e8e59b59dd30bae189ec4ef5178b53",
+      "tmdb_id": "704035",
       "locations": [
         "drive"
       ],
@@ -11571,6 +12202,7 @@
       "rating": 6.5,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Where the Wild Things Are UNRATED (2009) [1080p]/Where.the.Wild.Things.Are.UNRATED.2009.1080p.BrRip.x264.BOKUTOX.YIFY.mp4",
       "jellyfin_id": "a9ea9fa2750f45c039e9011a4b9ce07c",
+      "tmdb_id": "16523",
       "locations": [
         "drive"
       ],
@@ -11590,6 +12222,7 @@
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Why Don't You Play In Hell  (2013) [1080p] [BluRay] [5.1] [YTS.MX]/Why.Don't.You.Play.In.Hell..2013.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
       "jellyfin_id": "1619c9b3743152132c182f0e36049d1a",
+      "tmdb_id": "134350",
       "locations": [
         "drive"
       ],
@@ -11608,6 +12241,7 @@
       "rating": 7.2,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Will You Be There(2016)/Will You Be There(2016).mp4",
       "jellyfin_id": "2201c9cbf1c70cac47ea2f78b65a87de",
+      "tmdb_id": "422576",
       "locations": [
         "drive"
       ],
@@ -11628,6 +12262,7 @@
       "rating": 8.2,
       "path": "/Volumes/Backup Plus/All Movies/Anime movies/Ookami Kodomo no Ame to Yuki (Dub)/Ookami Kodomo no Ame to Yuki (Dub).mp4",
       "jellyfin_id": "1df7f94b3ae12d9fcd4546ebe75f37ff",
+      "tmdb_id": "110420",
       "locations": [
         "drive"
       ],
@@ -11646,6 +12281,7 @@
       "rating": 5.4,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/X Past is Present/X.Past.is.Present.2015.Hindi.720p.HDRiP.900MB.ShAaNiG.mkv",
       "jellyfin_id": "4c3a8b0268b2f07d5ae957cdeae69072",
+      "tmdb_id": "298714",
       "locations": [
         "drive"
       ],
@@ -11666,6 +12302,7 @@
       "rating": 6.686,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Yesterday(2019)/Yesterday.2019.720p.WEBRip.800MB.x264-GalaxyRG.mkv",
       "jellyfin_id": "290a96c205610b0f56b64e120b97f8e7",
+      "tmdb_id": "515195",
       "locations": [
         "drive"
       ],
@@ -11683,6 +12320,7 @@
       "rating": 7.9,
       "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Yi Yi (2000)/Yi.Yi.2000.720p.BluRay.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "8ba884ee3f1c5586c846786b6946cd2e",
+      "tmdb_id": "25538",
       "locations": [
         "drive"
       ],
@@ -11702,6 +12340,7 @@
       "rating": 6.549,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/You Were Never Really Here (2017)/You.Were.Never.Really.Here.2017.720p.BluRay.x264-[YTS.AM].mp4",
       "jellyfin_id": "d65b54d6e95e15efd0a44882c0de6ebd",
+      "tmdb_id": "398181",
       "locations": [
         "drive"
       ],
@@ -11720,6 +12359,7 @@
       "rating": 6.706,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/Youve Got Mail (1998)/Youve.Got.Mail.1998.720p.BrRip.x264.YIFY.mp4",
       "jellyfin_id": "0f0eace6c212ea26b2d09b066943937a",
+      "tmdb_id": "9489",
       "locations": [
         "drive"
       ],
@@ -11737,6 +12377,7 @@
       "rating": 6.8,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Young Adult Matters (2020)/Young.Adult.Matters.2020.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
       "jellyfin_id": "3d459638788d0302d084011ee13c6065",
+      "tmdb_id": "671040",
       "locations": [
         "drive"
       ],
@@ -11755,6 +12396,7 @@
       "rating": 8.527,
       "path": "/Volumes/Backup Plus/All Movies/Asian Movies/Your Eyes Tell (2020)/Your Eyes Tell (Kimi no Me ga Toikaketeiru) (2020).mkv",
       "jellyfin_id": "302087e45fe9269f7413686ea2e9b29f",
+      "tmdb_id": "730154",
       "locations": [
         "drive"
       ],
@@ -11773,6 +12415,7 @@
       "rating": 6.298,
       "path": "/Volumes/Backup Plus/All Movies/Hong Sang Soo Films/Yourself and Yours (2016)/Yourself and Yours.mp4",
       "jellyfin_id": "08b7dcdfbba0146a99e7b36661e4f1f1",
+      "tmdb_id": "410678",
       "locations": [
         "drive"
       ],
