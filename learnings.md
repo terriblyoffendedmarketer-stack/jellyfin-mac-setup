@@ -87,3 +87,4 @@ Remote Jellyfin away from home: no Tailscale on Mac + no sudo | brew tailscale n
 Subtitle batch fix: 85% within 0.5 s bar rejected Before Sunrise word-level (83%, |gap| 0.09 s) | fast overlapping dialogue measures worse | bar = |gap|<=0.15 s & >=80% within 0.5 s, coarse fallback
 English subs on non-English audio: word aligner + Whisper check fail (they listen for English words) | Korean/Japanese/French films all LEFT AS IS | find-subs.py: download release candidates from OpenSubtitles, pick one IN SYNC by speech timing
 pkill -f <script name> also killed my own waiting job | its 'while pgrep -f <same name>' command line contained the pattern | kill by PID, or wait on a pattern the waiter's own command doesn't contain
+Renaming files on the exFAT drive: deleting/renaming ._ AppleDouble files mid-loop raised FileNotFoundError | renaming a file moves its ._ companion with it | skip ._ entries and check exists() before each rename
