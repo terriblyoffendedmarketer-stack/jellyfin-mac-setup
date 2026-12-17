@@ -89,3 +89,4 @@ English subs on non-English audio: word aligner + Whisper check fail (they liste
 pkill -f <script name> also killed my own waiting job | its 'while pgrep -f <same name>' command line contained the pattern | kill by PID, or wait on a pattern the waiter's own command doesn't contain
 Renaming files on the exFAT drive: deleting/renaming ._ AppleDouble files mid-loop raised FileNotFoundError | renaming a file moves its ._ companion with it | skip ._ entries and check exists() before each rename
 find-subs batch 17 Dec: 24 installed (non-English via release-matched files), 27 no candidate fit, 2 skipped as burned-in English | stopper killed caffeinate not python | kill the python PID
+Jellyfin Control shows up as 'applet' in Privacy & Security and asks again after a rebuild | it's ad-hoc signed, so every rebuild is a new identity to macOS | after rebuilding, tell the user to expect one new Allow prompt and to remove the old 'applet' entry
