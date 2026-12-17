@@ -8,6 +8,7 @@
 #
 # Usage: PY=~/Documents/"Claude Code"/Automatic-subtitle-sync/.venv/bin/python
 #        caffeinate -i $PY scripts/fix-subs-batch.py [--only "<film path>"] [--dry]   (--dry = no install)
+#        ... --list <tsv of verdict, film, srt>: those films whatever their verdict (no smooth fix? aligns as-is)
 # Requires: the Automatic-subtitle-sync venv (silero, demucs, torchaudio + wav2vec2 model), ~/.dictation venv
 #   (mlx-whisper) for the check, ffmpeg.
 #
@@ -89,6 +90,8 @@ def one(film, srt, verdict, dry):
     with tempfile.TemporaryDirectory() as tmp:
         mask = mso.speech_mask(film, tmp)
     smooth = mso.corrected(mask, bl)
+    if not smooth and LISTED:                            # --list: try word placement from the file as it is
+        smooth = [(a, b, t) for a, b, t in bl]
     if not smooth:
         return "NEEDS NEW FILE", "doesn't follow one smooth correction (different cut)"
     s1 = os.path.join(work, "stage1-smooth.srt"); mso.write_srt(s1, smooth)
@@ -115,13 +118,25 @@ def one(film, srt, verdict, dry):
     return ("FIXED" if not dry else "WOULD FIX"), "%s, was %s -> %s" % (how, verdict, fmt(w2))
 
 
+LISTED = False
+
+
 def main():
     dry = "--dry" in sys.argv
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     done = set()
     if os.path.exists(OUT) and not only:
         done = {l.split("\t")[2] for l in open(OUT, encoding="utf-8") if l.count("\t") >= 2}
-    rows = [r for r in todo() if r[1] not in done and (not only or r[0] == only)]
+    global LISTED
+    if "--list" in sys.argv:                              # tab file: verdict, film, srt name (any verdict)
+        LISTED = True
+        rows = []
+        for l in open(sys.argv[sys.argv.index("--list") + 1], encoding="utf-8"):
+            st, film, sub = l.rstrip("\n").split("\t")[:3]
+            rows.append((film, os.path.join(os.path.dirname(film), sub), st))
+        rows = [r for r in rows if r[1] not in done]
+    else:
+        rows = [r for r in todo() if r[1] not in done and (not only or r[0] == only)]
     print("%d subtitle files to fix" % len(rows), flush=True)
     prev = None
     for n, (film, srt, verdict) in enumerate(rows, 1):
