@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-17T21:21:49Z",
+  "synced_at": "2026-12-17T21:26:54Z",
   "drive_online": true,
-  "total_count": 643,
+  "total_count": 648,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -529,6 +529,24 @@
       ]
     },
     {
+      "name": "Aaron Sorkin Teaches Screenwriting",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "MasterClass"
+      ],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Aaron Sorkin Teaches Screenwriting",
+      "jellyfin_id": "b63aa7181c3ff2e239b2d966ae811e8b",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Aaron Sorkin Teaches Screenwriting"
+      ]
+    },
+    {
       "name": "Action Drama Cut (Kannada)",
       "year": 20200804,
       "type": "Movie",
@@ -601,6 +619,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Airplane/Airplane.mkv"
+      ]
+    },
+    {
+      "name": "Alan Moore: Storytelling",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "MasterClass"
+      ],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Alan Moore: Storytelling",
+      "jellyfin_id": "fe0e55aee1fd8c6d1da31a2684d20777",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Alan Moore: Storytelling"
       ]
     },
     {
@@ -2405,6 +2441,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Asian Movies/Daisy (2006)/Daisy (2006).mp4"
+      ]
+    },
+    {
+      "name": "Dan Brown Teaches Writing Thrillers",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "MasterClass"
+      ],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Dan Brown Teaches Writing Thrillers",
+      "jellyfin_id": "c7bb972225218b268f75bc51254c9c08",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Dan Brown Teaches Writing Thrillers"
       ]
     },
     {
@@ -5337,6 +5391,24 @@
       ]
     },
     {
+      "name": "James Patterson Teaches Writing",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "MasterClass"
+      ],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/James Patterson Teaches Writing",
+      "jellyfin_id": "3c8fb9f7f0e1c11e1ffad17aad2724cf",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/James Patterson Teaches Writing"
+      ]
+    },
+    {
       "name": "Jersey",
       "year": 2019,
       "type": "Movie",
@@ -6979,6 +7051,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Indian Films/Nayakan (1987)/Nayakan (1987).mp4"
+      ]
+    },
+    {
+      "name": "Neil Gaiman Teaches the Art of Storytelling",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "MasterClass"
+      ],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Neil Gaiman Teaches the Art of Storytelling",
+      "jellyfin_id": "dbb59bf4c5ff5ea6ed4beb003f4918be",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/MasterClasses and Webinars/Writing Classes/Neil Gaiman Teaches the Art of Storytelling"
       ]
     },
     {
