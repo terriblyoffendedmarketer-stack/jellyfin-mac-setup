@@ -64,7 +64,7 @@ log "Fetching library..."
 # ("Argument list too long"), library.json silently stopped updating and new films never showed.
 RAW_FILE=$(mktemp -t jellyfin-items)
 trap 'rm -f "$RAW_FILE"' EXIT
-curl -sf "$JELLYFIN_URL/Users/$USER_ID/Items?Recursive=true&IncludeItemTypes=Movie,Series&Fields=Path,Genres,CommunityRating,ProductionYear,Overview&SortBy=SortName&SortOrder=Ascending&Limit=10000" \
+curl -sf "$JELLYFIN_URL/Users/$USER_ID/Items?Recursive=true&IncludeItemTypes=Movie,Series&Fields=Path,Genres,CommunityRating,ProductionYear,Overview,ProviderIds&SortBy=SortName&SortOrder=Ascending&Limit=10000" \
     -H "X-Emby-Token: $ACCESS_TOKEN" -o "$RAW_FILE" 2>/dev/null
 
 if [ ! -s "$RAW_FILE" ]; then
@@ -94,6 +94,8 @@ fresh = [{
     "name": i.get("Name", ""), "year": i.get("ProductionYear"), "type": i.get("Type", ""),
     "genres": i.get("Genres", []), "rating": i.get("CommunityRating"), "path": i.get("Path", ""),
     "jellyfin_id": i.get("Id", ""), "location": loc(i.get("Path", "")),
+    # TMDB id as set by Jellyfin / its Identify button. FilmLog trusts this over title guessing.
+    "tmdb_id": (i.get("ProviderIds") or {}).get("Tmdb") or None,
 } for i in items]
 
 prev = []
