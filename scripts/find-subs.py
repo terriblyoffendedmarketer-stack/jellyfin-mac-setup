@@ -82,8 +82,11 @@ def fetch(x, d):
 
 def main():
     install = "--install" in sys.argv
+    burned = "/Volumes/Backup Plus/.embed-holding/burned-in-english.txt"   # English burned into the picture: no .srt
     args = [a for a in sys.argv[1:] if a != "--install"]
     film = args[0]
+    if os.path.exists(burned) and film in {l.strip() for l in open(burned, encoding="utf-8")}:
+        print("  RESULT: English subtitles are burned into the picture; no file needed"); return
     existing = args[1] if len(args) > 1 else None
     work = os.path.join(os.path.expanduser("~/Documents/Claude Code/Automatic-subtitle-sync/work"),
                         re.sub(r"[^\w() .-]", "_", os.path.basename(os.path.dirname(film))), "candidates")
