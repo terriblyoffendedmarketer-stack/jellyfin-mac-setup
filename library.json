@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-17T11:52:47Z",
+  "synced_at": "2026-12-17T11:57:51Z",
   "drive_online": true,
   "total_count": 643,
   "items": [
@@ -6522,12 +6522,14 @@
       "year": 2017,
       "type": "Movie",
       "genres": [
-        "Drama"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "rating": 4,
+      "rating": 7.476,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Mom (2017)/Mom 2017 Hindi 720p HDTvRip x264 - LOKI - M2Tv.mkv",
       "jellyfin_id": "95c9beb4ce6161035293732af2d488c5",
-      "tmdb_id": "441889",
+      "tmdb_id": "404604",
       "locations": [
         "drive"
       ],
@@ -8944,15 +8946,16 @@
     },
     {
       "name": "Shahid",
-      "year": 2024,
+      "year": 2013,
       "type": "Movie",
       "genres": [
-        "Comedy"
+        "Drama",
+        "Crime"
       ],
-      "rating": 5.2,
+      "rating": 7.361,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Shahid/Shahid.mkv",
       "jellyfin_id": "14f71e6457ef92d1b5d0fa3935c3d1ef",
-      "tmdb_id": "1233297",
+      "tmdb_id": "128206",
       "locations": [
         "drive"
       ],
