@@ -9,6 +9,9 @@
 #   have subtitle-like text with >= 4 different texts; MAYBE at 3-4 frames.
 # Requires: ffmpeg; ~/.local/bin/ocr-text-boxes (swiftc -O scripts/ocr-text-boxes.swift -o ~/.local/bin/ocr-text-boxes).
 # Gotchas:
+# - REPORT ONLY. Never delete a subtitle file because of it: films with a foreign-language scene often have only
+#   THOSE lines burned in, and the full .srt is still needed. Run it on the films whose subtitles are unresolved,
+#   not the whole library (the first run scanned 600+ films for no reason).
 # - Frames land on dialogue only part of the time, so a burned-in film shows text in roughly a third to half of them.
 # - Opening/closing credits are text too: sample 12%..88% of the runtime, never the ends.
 import os, re, subprocess, sys, tempfile
