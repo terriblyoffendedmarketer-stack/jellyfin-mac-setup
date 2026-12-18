@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-18T14:59:01Z",
+  "synced_at": "2026-12-18T15:04:08Z",
   "drive_online": true,
-  "total_count": 648,
+  "total_count": 656,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -954,6 +954,24 @@
       ]
     },
     {
+      "name": "Automate the Boring Stuff with Python",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Coding"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Automate the Boring Stuff with Python",
+      "jellyfin_id": "bea3b8847ae7ef5f6016a4299186fc8c",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Automate the Boring Stuff with Python"
+      ]
+    },
+    {
       "name": "Baraka",
       "year": 1992,
       "type": "Movie",
@@ -1650,6 +1668,24 @@
       ]
     },
     {
+      "name": "Build Responsive Websites with HTML5 and CSS3",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Coding"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Build Responsive Websites with HTML5 and CSS3",
+      "jellyfin_id": "46bd31c65827023941ffdb711e4677fb",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Build Responsive Websites with HTML5 and CSS3"
+      ]
+    },
+    {
       "name": "Burning",
       "year": 2018,
       "type": "Movie",
@@ -1898,6 +1934,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Indian Films/Chintu Ka Birthday (2020)/Chintu.Ka.Birthday.2020.1080p.Zee5.WEB-DL.AAC.x264.Esub-BonsaiHD.mkv"
+      ]
+    },
+    {
+      "name": "Chris Voss Teaches The Art of Negotiation",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "MasterClass"
+      ],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/MasterClasses and Webinars/Merged Classes/Chris Voss Teaches The Art of Negotiation",
+      "jellyfin_id": "4f7329cd34b2e59286d878bee535b657",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/MasterClasses and Webinars/Merged Classes/Chris Voss Teaches The Art of Negotiation"
       ]
     },
     {
@@ -2748,6 +2802,24 @@
       ]
     },
     {
+      "name": "Digital Marketing Foundations",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Marketing"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Digital Marketing Foundations",
+      "jellyfin_id": "b7d9dc553daecd2a8bc8c5af44f2c83b",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Digital Marketing Foundations"
+      ]
+    },
+    {
       "name": "Dinner for Schmucks",
       "year": 2010,
       "type": "Movie",
@@ -2842,6 +2914,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Donnie Darko (2001)/Donnie.Darko.DIRECTORS.CUT.2001.720p.BrRip.x264.YIFY.mp4"
+      ]
+    },
+    {
+      "name": "Dr K's Guide to Mental Health",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Mental Health"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Dr K's Guide to Mental Health",
+      "jellyfin_id": "2b351334d5301362a4cd1ca40885ed5e",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Dr K's Guide to Mental Health"
       ]
     },
     {
@@ -6384,6 +6474,24 @@
       ]
     },
     {
+      "name": "Marketing Talks",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Marketing"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Marketing Talks",
+      "jellyfin_id": "444764cdcddd6c08fe96b1a816930fda",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Marketing Talks"
+      ]
+    },
+    {
       "name": "Masaan",
       "year": 2015,
       "type": "Movie",
@@ -8899,6 +9007,24 @@
       ]
     },
     {
+      "name": "Screenwriting Fundamentals (Lynda)",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Writing"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Screenwriting Fundamentals (Lynda)",
+      "jellyfin_id": "4618038b7ac38deb0b21a78d84c3cc15",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Screenwriting Fundamentals (Lynda)"
+      ]
+    },
+    {
       "name": "Scum's Wish",
       "year": 2017,
       "type": "Series",
@@ -10986,6 +11112,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Asian Movies/The Promise (2017)/The Promise.mp4"
+      ]
+    },
+    {
+      "name": "The Python Mega Course",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Coding"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/The Python Mega Course",
+      "jellyfin_id": "d04f9adff12a686779613a5f4375b659",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/The Python Mega Course"
       ]
     },
     {
