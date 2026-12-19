@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-19T09:18:54Z",
+  "synced_at": "2026-12-19T09:23:59Z",
   "drive_online": true,
-  "total_count": 654,
+  "total_count": 653,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -3497,24 +3497,6 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Fight Club (1999) [1080p]/Fight.Club.10th.Anniversary.Edition.1999.1080p.BrRip.x264.YIFY.mp4"
-      ]
-    },
-    {
-      "name": "Filmmaking & Content Course",
-      "year": null,
-      "type": "Series",
-      "genres": [
-        "Education"
-      ],
-      "rating": null,
-      "path": "/Users/apple/jellyfin-classes/Saved Reels Course",
-      "jellyfin_id": "e2d50df01befea0e6a2fa4f644069117",
-      "tmdb_id": null,
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/jellyfin-classes/Saved Reels Course"
       ]
     },
     {
