@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-19T07:52:14Z",
-  "drive_online": false,
-  "total_count": 649,
+  "synced_at": "2026-12-19T07:57:22Z",
+  "drive_online": true,
+  "total_count": 657,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -954,6 +954,24 @@
       ]
     },
     {
+      "name": "Automate the Boring Stuff with Python",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Coding"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Automate the Boring Stuff with Python",
+      "jellyfin_id": "bea3b8847ae7ef5f6016a4299186fc8c",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Automate the Boring Stuff with Python"
+      ]
+    },
+    {
       "name": "Baraka",
       "year": 1992,
       "type": "Movie",
@@ -1647,6 +1665,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Indian Films/Shuruaat Ka Interval (2014)/Bubbles & Stars (2014).mp4"
+      ]
+    },
+    {
+      "name": "Build Responsive Websites with HTML5 and CSS3",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Coding"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Build Responsive Websites with HTML5 and CSS3",
+      "jellyfin_id": "46bd31c65827023941ffdb711e4677fb",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Build Responsive Websites with HTML5 and CSS3"
       ]
     },
     {
@@ -2766,6 +2802,24 @@
       ]
     },
     {
+      "name": "Digital Marketing Foundations",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Marketing"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Digital Marketing Foundations",
+      "jellyfin_id": "b7d9dc553daecd2a8bc8c5af44f2c83b",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Digital Marketing Foundations"
+      ]
+    },
+    {
       "name": "Dinner for Schmucks",
       "year": 2010,
       "type": "Movie",
@@ -2860,6 +2914,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Donnie Darko (2001)/Donnie.Darko.DIRECTORS.CUT.2001.720p.BrRip.x264.YIFY.mp4"
+      ]
+    },
+    {
+      "name": "Dr K's Guide to Mental Health",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Mental Health"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Dr K's Guide to Mental Health",
+      "jellyfin_id": "2b351334d5301362a4cd1ca40885ed5e",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Dr K's Guide to Mental Health"
       ]
     },
     {
@@ -5662,16 +5734,14 @@
         "Action & Adventure",
         "Drama"
       ],
-      "rating": 7.287,
+      "rating": 7.297,
       "path": "/Volumes/Backup Plus/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER",
-      "jellyfin_id": "0bff0679762c5b1e59dd1d105ac9bc19",
+      "jellyfin_id": "79711d4640d6a66ae7cede33123643c6",
       "tmdb_id": "46374",
       "locations": [
-        "laptop",
         "drive"
       ],
       "paths": [
-        "/Users/apple/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER",
         "/Volumes/Backup Plus/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER"
       ]
     },
@@ -6401,6 +6471,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Indian Films/Manto (2018)/Manto (2018).mp4"
+      ]
+    },
+    {
+      "name": "Marketing Talks",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Marketing"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Marketing Talks",
+      "jellyfin_id": "444764cdcddd6c08fe96b1a816930fda",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Marketing Talks"
       ]
     },
     {
@@ -8899,6 +8987,24 @@
       ]
     },
     {
+      "name": "Saved Reels Course",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Education"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Saved Reels Course",
+      "jellyfin_id": "e2d50df01befea0e6a2fa4f644069117",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Saved Reels Course"
+      ]
+    },
+    {
       "name": "Schindler's List",
       "year": 1993,
       "type": "Movie",
@@ -8916,6 +9022,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Schindlers List (1993)/Schindlers.List.1993.720p.BrRip.x264.BOKUTOX.YIFY.mp4"
+      ]
+    },
+    {
+      "name": "Screenwriting Fundamentals (Lynda)",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Writing"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Screenwriting Fundamentals (Lynda)",
+      "jellyfin_id": "4618038b7ac38deb0b21a78d84c3cc15",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Screenwriting Fundamentals (Lynda)"
       ]
     },
     {
@@ -10510,17 +10634,17 @@
         "Drama",
         "Romance"
       ],
-      "rating": 7.205,
+      "rating": 7.194,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-      "jellyfin_id": "98f976bafe2da154cce191bd01e0b0b7",
+      "jellyfin_id": "46d0d63cd3406421e33388d9013f0933",
       "tmdb_id": "950028",
       "locations": [
-        "laptop",
-        "drive"
+        "drive",
+        "laptop"
       ],
       "paths": [
-        "/Users/apple/Movies/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-        "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4"
+        "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+        "/Users/apple/Movies/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4"
       ]
     },
     {
@@ -10649,15 +10773,15 @@
       ],
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
-      "jellyfin_id": "bf4a8ce1648098fee0c577fd0b0bb3ca",
+      "jellyfin_id": "a464c1022410f98e47f966fe8e8ca7bd",
       "tmdb_id": "842924",
       "locations": [
-        "laptop",
-        "drive"
+        "drive",
+        "laptop"
       ],
       "paths": [
-        "/Users/apple/Movies/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
-        "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv"
+        "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
+        "/Users/apple/Movies/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv"
       ]
     },
     {
@@ -11006,6 +11130,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Asian Movies/The Promise (2017)/The Promise.mp4"
+      ]
+    },
+    {
+      "name": "The Python Mega Course",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Coding"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/The Python Mega Course",
+      "jellyfin_id": "d04f9adff12a686779613a5f4375b659",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/The Python Mega Course"
       ]
     },
     {
@@ -11921,17 +12063,17 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.278,
+      "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
-      "jellyfin_id": "9d8b3fe90b277fd37f004bec695b025e",
+      "jellyfin_id": "4fbf40fc7b71d91b9943a67b4c8a551b",
       "tmdb_id": "45316",
       "locations": [
-        "laptop",
-        "drive"
+        "drive",
+        "laptop"
       ],
       "paths": [
-        "/Users/apple/Movies/Udaan (2010)/Udaan (2010).mp4",
-        "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4"
+        "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
+        "/Users/apple/Movies/Udaan (2010)/Udaan (2010).mp4"
       ]
     },
     {
