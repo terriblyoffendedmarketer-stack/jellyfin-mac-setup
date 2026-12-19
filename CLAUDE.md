@@ -173,7 +173,7 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 ### Drive / travel modes — AUTOMATIC (2026-10-15)
 - `jellyfin-mode [auto|drive|travel|status]` swaps three matched sets together (Jellyfin stopped first):
   data (DB), config, root (= which libraries exist). Drive: `/Volumes/Backup Plus/.jellyfin-{data,config,root}`.
-  Travel: `~/Library/Application Support/jellyfin/{data,config,root}.travel` (libraries: Travel = ~/Movies, TV (laptop), Classes (laptop) = ~/jellyfin-travel-classes, the Instagram course's Mac copy, added 2026-12-19).
+  Travel: `~/Library/Application Support/jellyfin/{data,config,root}.travel` (libraries: Travel = ~/Movies, TV (laptop), Classes (laptop) = ~/Classes, the Instagram course's Mac copy, added 2026-12-19).
 - Why: libraries used to be ONE local folder shared by both modes; travel mode pointed at a missing drive and the drive
   libraries got removed/re-added → full re-import of ~520 films (the slow "recreating"). Now neither mode's libraries change.
 - `~/jellyfin-start` (login launcher; source = repo `jellyfin-start`) runs `jellyfin-mode auto`, scans (incremental), syncs
