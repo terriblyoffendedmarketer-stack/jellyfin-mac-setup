@@ -131,7 +131,7 @@ If git push from the LaunchAgent fails, the Mac keychain may need to have the gi
 - **Measure/tune tools:** `scripts/mix-compare.py`, `immersion-test.py`, `loudness_estimate.py`,
   `find-dynamic-scene.py`, `make-ab-clips.sh` (clips at ONE fixed level, -24.8 LUFS, every round).
 - **Old sidecar tools:** archived in `archive/2026-12-13 sidecar era/` (+ the older clone's `scripts/`); old drive app
-  + command in `/Volumes/Backup Plus/Archive/Jellyfin tools until 2026-12-13/`. `scripts/process-downloads.sh` and
+  + command in `archive/2026-12-13 drive tools/` (moved off the drive root 2026-12-19). `scripts/process-downloads.sh` and
   `scripts/auto-normalize.sh` (LaunchAgent com.jellyfin.normalize; finds nothing since the path has a space) are
   still sidecar-era.
 - **Known:** .avi is repacked to .mkv first (lossless, 2026-12-14); .ts/.wmv/.mpg still skipped. Incomplete files
