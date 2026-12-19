@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-19T05:13:03Z",
+  "synced_at": "2026-12-19T05:18:11Z",
   "drive_online": true,
-  "total_count": 656,
+  "total_count": 657,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -8984,6 +8984,24 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Indian Films/Sarkar Raj (2008)/Sarkar Raj (2008).mp4"
+      ]
+    },
+    {
+      "name": "Saved Reels Course",
+      "year": null,
+      "type": "Series",
+      "genres": [
+        "Education"
+      ],
+      "rating": null,
+      "path": "/Users/apple/jellyfin-classes/Saved Reels Course",
+      "jellyfin_id": "e2d50df01befea0e6a2fa4f644069117",
+      "tmdb_id": null,
+      "locations": [
+        "laptop"
+      ],
+      "paths": [
+        "/Users/apple/jellyfin-classes/Saved Reels Course"
       ]
     },
     {
