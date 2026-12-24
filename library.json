@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-24T06:04:19Z",
+  "synced_at": "2026-12-24T06:14:28Z",
   "drive_online": true,
-  "total_count": 654,
+  "total_count": 660,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -694,6 +694,22 @@
       ]
     },
     {
+      "name": "Aloners (2021) [720p] [WEBRip] [YTS.MX]",
+      "year": 2021,
+      "type": "Movie",
+      "genres": [],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Aloners (2021) [720p] [WEBRip] [YTS.MX]/Aloners.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4",
+      "jellyfin_id": "cd4282c159a252d7139bd871b4cef882",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/All Movies/Parallel cinema/Aloners (2021) [720p] [WEBRip] [YTS.MX]/Aloners.2021.720p.WEBRip.x264.AAC-[YTS.MX].mp4"
+      ]
+    },
+    {
       "name": "Always",
       "year": 2011,
       "type": "Movie",
@@ -1147,6 +1163,22 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Being John Malkovich (1999)/Being John Malkovich 1999 Criterion 1080p BluRay DD5.1 HEVC x265-RMTeam.mkv"
+      ]
+    },
+    {
+      "name": "Beyond The Black Rainbow (2010) [BluRay] [1080p] [YTS.AM]",
+      "year": 2010,
+      "type": "Movie",
+      "genres": [],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Beyond The Black Rainbow (2010) [BluRay] [1080p] [YTS.AM]/Beyond.The.Black.Rainbow.2010.1080p.BluRay.x264-[YTS.AM].mp4",
+      "jellyfin_id": "9dd2fdcdfeaaf51dc8f5cb986edd156f",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/All Movies/Parallel cinema/Beyond The Black Rainbow (2010) [BluRay] [1080p] [YTS.AM]/Beyond.The.Black.Rainbow.2010.1080p.BluRay.x264-[YTS.AM].mp4"
       ]
     },
     {
@@ -2126,6 +2158,22 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Parallel cinema/Cleo From 5 To 7/Cleo From 5 To 7.mkv"
+      ]
+    },
+    {
+      "name": "Code Unknown (2000) [1080p] [BluRay] [5.1] [YTS.MX]",
+      "year": 2000,
+      "type": "Movie",
+      "genres": [],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/Code Unknown (2000) [1080p] [BluRay] [5.1] [YTS.MX]/Code.Unknown.2000.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4",
+      "jellyfin_id": "362cd6dc552fa9a3c87e036c7f8879c9",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/All Movies/Parallel cinema/Code Unknown (2000) [1080p] [BluRay] [5.1] [YTS.MX]/Code.Unknown.2000.1080p.BluRay.x264.AAC5.1-[YTS.MX].mp4"
       ]
     },
     {
@@ -6246,6 +6294,23 @@
       ]
     },
     {
+      "name": "Loki",
+      "year": null,
+      "type": "Series",
+      "genres": [],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/TV/Loki.S01.1080p.WEBRip.x265-RARBG[eztv.re]",
+      "jellyfin_id": "ab289a26b7ff5a8b0dbcce6377cf5210",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/TV/Loki.S02.PROPER.1080p.WEBRip.x265-KONTRAST",
+        "/Volumes/Backup Plus/TV/Loki.S01.1080p.WEBRip.x265-RARBG[eztv.re]"
+      ]
+    },
+    {
       "name": "Look Who's Back",
       "year": 2015,
       "type": "Movie",
@@ -9865,6 +9930,22 @@
       ]
     },
     {
+      "name": "The Adventures of Tintin (2011) [1080p]",
+      "year": 2011,
+      "type": "Movie",
+      "genres": [],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/All Movies/Parallel cinema/The Adventures of Tintin (2011) [1080p]/The.Adventures.of.Tintin.2011.1080p.BluRay.x264.YIFY.mp4",
+      "jellyfin_id": "3b24862fb24f429868493d5f4ebede2d",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/All Movies/Parallel cinema/The Adventures of Tintin (2011) [1080p]/The.Adventures.of.Tintin.2011.1080p.BluRay.x264.YIFY.mp4"
+      ]
+    },
+    {
       "name": "The Adversary",
       "year": 1970,
       "type": "Movie",
@@ -12469,6 +12550,22 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Anime movies/Ookami Kodomo no Ame to Yuki (Dub)/Ookami Kodomo no Ame to Yuki (Dub).mp4"
+      ]
+    },
+    {
+      "name": "Wonder Man",
+      "year": null,
+      "type": "Series",
+      "genres": [],
+      "rating": null,
+      "path": "/Volumes/Backup Plus/TV/Wonder Man - Season 1",
+      "jellyfin_id": "0e82be0a8e4cc683080995e21801ec1c",
+      "tmdb_id": null,
+      "locations": [
+        "drive"
+      ],
+      "paths": [
+        "/Volumes/Backup Plus/TV/Wonder Man - Season 1"
       ]
     },
     {
