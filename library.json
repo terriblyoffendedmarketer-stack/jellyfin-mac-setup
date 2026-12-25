@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-24T06:14:28Z",
-  "drive_online": true,
-  "total_count": 660,
+  "synced_at": "2026-12-25T03:05:52Z",
+  "drive_online": false,
+  "total_count": 655,
   "items": [
     {
       "name": "(500) Days of Summer",
@@ -2333,24 +2333,6 @@
       ]
     },
     {
-      "name": "Content Marketing Talks",
-      "year": null,
-      "type": "Series",
-      "genres": [
-        "Marketing"
-      ],
-      "rating": null,
-      "path": "/Users/apple/jellyfin-classes/Marketing Talks",
-      "jellyfin_id": "444764cdcddd6c08fe96b1a816930fda",
-      "tmdb_id": null,
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/jellyfin-classes/Marketing Talks"
-      ]
-    },
-    {
       "name": "Coraline",
       "year": 2009,
       "type": "Movie",
@@ -2832,24 +2814,6 @@
       ]
     },
     {
-      "name": "Digital Marketing Foundations",
-      "year": null,
-      "type": "Series",
-      "genres": [
-        "Marketing"
-      ],
-      "rating": null,
-      "path": "/Users/apple/jellyfin-classes/Digital Marketing Foundations",
-      "jellyfin_id": "b7d9dc553daecd2a8bc8c5af44f2c83b",
-      "tmdb_id": null,
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/jellyfin-classes/Digital Marketing Foundations"
-      ]
-    },
-    {
       "name": "Dinner for Schmucks",
       "year": 2010,
       "type": "Movie",
@@ -2944,24 +2908,6 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Donnie Darko (2001)/Donnie.Darko.DIRECTORS.CUT.2001.720p.BrRip.x264.YIFY.mp4"
-      ]
-    },
-    {
-      "name": "Dr K's Guide to Mental Health",
-      "year": null,
-      "type": "Series",
-      "genres": [
-        "Mental Health"
-      ],
-      "rating": null,
-      "path": "/Users/apple/jellyfin-classes/Dr K's Guide to Mental Health",
-      "jellyfin_id": "2b351334d5301362a4cd1ca40885ed5e",
-      "tmdb_id": null,
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/jellyfin-classes/Dr K's Guide to Mental Health"
       ]
     },
     {
@@ -3545,24 +3491,6 @@
       ],
       "paths": [
         "/Volumes/Backup Plus/All Movies/Movies in General/Fight Club (1999) [1080p]/Fight.Club.10th.Anniversary.Edition.1999.1080p.BrRip.x264.YIFY.mp4"
-      ]
-    },
-    {
-      "name": "Filmmaking & Content Course",
-      "year": null,
-      "type": "Series",
-      "genres": [
-        "Education"
-      ],
-      "rating": null,
-      "path": "/Users/apple/jellyfin-classes/Saved Reels Course",
-      "jellyfin_id": "e2d50df01befea0e6a2fa4f644069117",
-      "tmdb_id": null,
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/jellyfin-classes/Saved Reels Course"
       ]
     },
     {
@@ -5782,14 +5710,16 @@
         "Action & Adventure",
         "Drama"
       ],
-      "rating": 7.297,
+      "rating": 7.287,
       "path": "/Volumes/Backup Plus/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER",
-      "jellyfin_id": "79711d4640d6a66ae7cede33123643c6",
+      "jellyfin_id": "0bff0679762c5b1e59dd1d105ac9bc19",
       "tmdb_id": "46374",
       "locations": [
+        "laptop",
         "drive"
       ],
       "paths": [
+        "/Users/apple/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER",
         "/Volumes/Backup Plus/TV/Katanagatari S01 1080p BDRip 10 bits DD x265-EMBER"
       ]
     },
@@ -9054,24 +8984,6 @@
       ]
     },
     {
-      "name": "Screenwriting Fundamentals (Lynda)",
-      "year": null,
-      "type": "Series",
-      "genres": [
-        "Writing"
-      ],
-      "rating": null,
-      "path": "/Users/apple/jellyfin-classes/Screenwriting Fundamentals (Lynda)",
-      "jellyfin_id": "4618038b7ac38deb0b21a78d84c3cc15",
-      "tmdb_id": null,
-      "locations": [
-        "laptop"
-      ],
-      "paths": [
-        "/Users/apple/jellyfin-classes/Screenwriting Fundamentals (Lynda)"
-      ]
-    },
-    {
       "name": "Scum's Wish",
       "year": 2017,
       "type": "Series",
@@ -10679,17 +10591,17 @@
         "Drama",
         "Romance"
       ],
-      "rating": 7.194,
+      "rating": 7.205,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-      "jellyfin_id": "46d0d63cd3406421e33388d9013f0933",
+      "jellyfin_id": "98f976bafe2da154cce191bd01e0b0b7",
       "tmdb_id": "950028",
       "locations": [
-        "drive",
-        "laptop"
+        "laptop",
+        "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-        "/Users/apple/Movies/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4"
+        "/Users/apple/Movies/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+        "/Volumes/Backup Plus/All Movies/Movies in General/The Invite (2026)/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4"
       ]
     },
     {
@@ -10818,15 +10730,15 @@
       ],
       "rating": 7.3,
       "path": "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
-      "jellyfin_id": "a464c1022410f98e47f966fe8e8ca7bd",
+      "jellyfin_id": "bf4a8ce1648098fee0c577fd0b0bb3ca",
       "tmdb_id": "842924",
       "locations": [
-        "drive",
-        "laptop"
+        "laptop",
+        "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
-        "/Users/apple/Movies/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv"
+        "/Users/apple/Movies/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv",
+        "/Volumes/Backup Plus/All Movies/Movies in General/The Life of Chuck (2024)/The Life of Chuck 2024 1080p WEB-DL HEVC x265 5.1 BONE.mkv"
       ]
     },
     {
@@ -12090,17 +12002,17 @@
       "genres": [
         "Drama"
       ],
-      "rating": 7.3,
+      "rating": 7.278,
       "path": "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
-      "jellyfin_id": "4fbf40fc7b71d91b9943a67b4c8a551b",
+      "jellyfin_id": "9d8b3fe90b277fd37f004bec695b025e",
       "tmdb_id": "45316",
       "locations": [
-        "drive",
-        "laptop"
+        "laptop",
+        "drive"
       ],
       "paths": [
-        "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4",
-        "/Users/apple/Movies/Udaan (2010)/Udaan (2010).mp4"
+        "/Users/apple/Movies/Udaan (2010)/Udaan (2010).mp4",
+        "/Volumes/Backup Plus/All Movies/Indian Films/Udaan (2010)/Udaan (2010).mp4"
       ]
     },
     {
